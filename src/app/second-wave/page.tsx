@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { essay } from "@/data/second-wave";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: `${essay.title} — ${site.name}`,
   description: essay.subtitle,
-  // Unlisted until every chapter is written; then this line comes out.
-  robots: "noindex, nofollow",
+  // Hidden until the admin switch publishes it.
+  robots: essay.published ? "index, follow" : "noindex, nofollow",
   openGraph: {
     type: "article",
     title: essay.title,
@@ -17,6 +18,9 @@ export const metadata: Metadata = {
 };
 
 export default function SecondWavePage() {
+  // The switch lives in /admin/essay; until it's on, this route is a 404.
+  if (!essay.published && !process.env.ESSAY_PREVIEW) notFound();
+
   const written = essay.chapters.filter((c) => c.blocks.length > 0);
 
   return (
@@ -124,7 +128,6 @@ export default function SecondWavePage() {
       </section>
 
       <footer className="mt-10 border-t border-black/10 pt-8 font-sans text-sm text-zinc-500">
-        More chapters are on the way.{" "}
         <Link href="/blog" className="text-zinc-300 underline underline-offset-4">
           Other writing
         </Link>

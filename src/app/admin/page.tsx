@@ -172,6 +172,11 @@ export default function AdminHome() {
           desc="Tagline, bio, projects, about cards, skills and what you're currently on."
         />
         <Tool
+          href="/admin/essay"
+          name="The Second Wave"
+          desc="Publish switch for the essay, and the ready-to-post X post for each chapter."
+        />
+        <Tool
           href="/admin/comments"
           name="Discussion & FAQ"
           desc={
