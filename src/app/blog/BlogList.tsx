@@ -39,13 +39,13 @@ export default function BlogList({
         <button
           type="button"
           onClick={() => setOrder((o) => (o === "desc" ? "asc" : "desc"))}
-          className="shrink-0 rounded-full border border-white/20 px-4 py-2 text-xs font-semibold text-zinc-300 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+          className="shrink-0 rounded-full border border-black/20 px-4 py-2 text-xs font-semibold text-zinc-300 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
         >
           {order === "desc" ? t.sortDesc : t.sortAsc}
         </button>
       </div>
 
-      <div className="mt-6 grid grid-cols-2 border-b border-white/10">
+      <div className="mt-6 grid grid-cols-2 border-b border-black/10">
         {tabs.map(({ id, label }) => (
           <button
             key={id}
@@ -68,7 +68,7 @@ export default function BlogList({
           <Link
             key={post.slug}
             href={localePath(`/blog/${post.slug}`, lang)}
-            className="group block rounded-2xl border border-white/10 p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
+            className="group block rounded-2xl border border-black/10 p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
           >
             <p className="text-xs font-medium uppercase tracking-widest text-zinc-500">
               {post.date}

@@ -65,7 +65,7 @@ export default function NotFound() {
         {t.tagline}
       </p>
 
-      <div className="scanlines relative mt-8 overflow-hidden rounded-2xl border border-white/10 bg-card p-6">
+      <div className="scanlines relative mt-8 overflow-hidden rounded-2xl border border-black/10 bg-card p-6">
         <div className="overflow-x-auto">
           <pre className="font-mono text-sm leading-relaxed text-term">
             <code>
@@ -163,7 +163,7 @@ export default function NotFound() {
           <Link
             key={post.slug}
             href={localePath(`/blog/${post.slug}`, lang)}
-            className="group block rounded-2xl border border-white/10 p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
+            className="group block rounded-2xl border border-black/10 p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
           >
             <p className="text-xs font-medium uppercase tracking-widest text-zinc-500">
               {post.date}

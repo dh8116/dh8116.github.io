@@ -33,12 +33,12 @@
     {
       "period": "2026 – 2028 · 奥克兰",
       "title": "11 年级学生",
-      "description": "2028 年毕业——修 IB Math AA HL 和 NCEA Level 1，明年计划考 AP 微积分和计算机科学——课余做 AI 产品。"
+      "description": "2028 年毕业。IB：Math AA HL、Physics HL、Computer Science HL、English A、Chinese A。课程：CS50 和 Evan Chen 的数学奥赛课。"
     },
     {
       "period": "竞赛",
       "title": "数学与建模",
-      "description": "HiMCM 和 IMMC 区域赛荣誉奖，在竞赛时限内与队友合作完成建模论文。AIME 10/15，AMC 12 Honor Roll（前 5%），澳大利亚数学竞赛 High Distinction。"
+      "description": "HiMCM 和 IMMC 荣誉奖，在截止时间内合写建模论文。AIME 10/15，AMC 12 Honor Roll（前 5%），澳大利亚数学竞赛 High Distinction。"
     },
     {
       "period": "持续进行",
@@ -77,17 +77,17 @@
     {
       "label": "在读",
       "title": "Kimi K3 技术报告",
-      "detail": "逐节读到第 10 部分——过了 KDA 与注意力残差、Stable LatentMoE，进入后训练。第 11 部分讲怎么构建可信的奖励，正好接上下面那项研究。"
+      "detail": "逐节读到第 10 部分。"
     },
     {
       "label": "在写",
       "title": "Triton GPU kernel",
-      "detail": "每周一个 kernel，每个都和 PyTorch 对比基准并公开数据。最新：flash attention 前向加反向在 T4 上用 Triton 3.1 比 torch SDPA 快 1.39-1.57 倍；按 Triton 版本二分后发现，第 3 周的慢是编译器版本造成的，不是卡。"
+      "detail": "第 10 周：flash attention，比 torch SDPA 快 1.39-1.57 倍。"
     },
     {
       "label": "在研究",
       "title": "RLVR 验证器研究",
-      "detail": "带领五人团队写一篇论文，研究「持续出错的验证器何时会真正损害 GRPO 训练」——固定错误率和不对称性，扫描持续性。初稿预计 2026 年底完成，目标投稿 COLM / TMLR。"
+      "detail": "持续出错的验证器何时会伤害 GRPO 训练。"
     }
   ]
 }

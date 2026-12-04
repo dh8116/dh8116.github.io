@@ -124,7 +124,7 @@ export default function DiscussPage({ lang, kind }: { lang: Lang; kind: CommentK
           roots.map((c) => (
             <div
               key={c.id}
-              className="rounded-2xl border border-white/10 bg-card p-6 transition-all duration-200 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
+              className="rounded-2xl border border-black/10 bg-card p-6 transition-all duration-200 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
             >
               <Thread
                 lang={lang}
@@ -182,7 +182,7 @@ function Thread({
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <Byline comment={comment} lang={lang} />
         {comment.hidden && (
-          <span className="rounded-full border border-white/20 px-2.5 py-0.5 text-xs text-zinc-400">
+          <span className="rounded-full border border-black/20 px-2.5 py-0.5 text-xs text-zinc-400">
             {t.hidden}
           </span>
         )}
@@ -261,7 +261,7 @@ function Thread({
       {replies.length > 0 && (
         <div
           className={`mt-4 flex flex-col gap-4 ${
-            depth < MAX_DEPTH ? "border-l border-white/10 pl-4 sm:pl-6" : ""
+            depth < MAX_DEPTH ? "border-l border-black/10 pl-4 sm:pl-6" : ""
           }`}
         >
           {replies.map((r) => (

@@ -104,7 +104,7 @@ export default function BlogPostPage({
         ))}
       </div>
       {post.image && (
-        <div className="mt-8 overflow-hidden rounded-2xl border border-white/10 bg-card">
+        <div className="mt-8 overflow-hidden rounded-2xl border border-black/10 bg-card">
           <Image
             src={post.image}
             alt={post.imageAlt ?? ""}

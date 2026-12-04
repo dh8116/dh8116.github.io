@@ -13,7 +13,7 @@ export default function Header() {
   const lang = langFromPath(pathname);
 
   return (
-    <header className="border-b border-white/10">
+    <header className="border-b border-black/10">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-5">
         <Link
           href={localePath("/", lang)}
@@ -25,7 +25,7 @@ export default function Header() {
         <nav className="flex items-center gap-3 text-sm font-medium">
           <Link
             href={localePath("/blog", lang)}
-            className="rounded-full border border-white/10 bg-card px-4 py-1.5 text-zinc-300 transition-colors hover:text-brand-blue-light lg:hidden"
+            className="rounded-full border border-black/10 bg-card px-4 py-1.5 text-zinc-300 transition-colors hover:text-brand-blue-light lg:hidden"
           >
             {ui[lang].nav.blog}
           </Link>

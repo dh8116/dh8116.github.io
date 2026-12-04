@@ -25,7 +25,7 @@ export default function LanguageToggle() {
     <div
       role="group"
       aria-label={ui[current].toggleLabel}
-      className="flex items-center gap-0.5 rounded-full border border-white/10 bg-card p-0.5 text-xs font-semibold"
+      className="flex items-center gap-0.5 rounded-full border border-black/10 bg-card p-0.5 text-xs font-semibold"
     >
       {LANGS.map((lang) => {
         const isActive = lang === current;

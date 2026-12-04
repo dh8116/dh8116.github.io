@@ -93,7 +93,7 @@ export default function ResumePage({ lang, version }: { lang: Lang; version?: st
         <a
           href={pdf}
           download={filename}
-          className="rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-black"
+          className="rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-white"
         >
           {t.resume.download}
         </a>

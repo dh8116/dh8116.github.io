@@ -61,7 +61,7 @@ export default function DiscussPreview({ lang, kind }: { lang: Lang; kind: Comme
         ) : failed ? (
           <p className="text-zinc-500">{t.errors.network}</p>
         ) : roots.length === 0 ? (
-          <p className="rounded-2xl border border-dashed border-white/15 p-6 text-zinc-400">
+          <p className="rounded-2xl border border-dashed border-black/15 p-6 text-zinc-400">
             {t.preview.empty[kind]}
           </p>
         ) : (
@@ -69,7 +69,7 @@ export default function DiscussPreview({ lang, kind }: { lang: Lang; kind: Comme
             <Link
               key={c.id}
               href={href}
-              className="group block rounded-2xl border border-white/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
+              className="group block rounded-2xl border border-black/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
             >
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <Byline comment={c} lang={lang} />

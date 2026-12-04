@@ -91,7 +91,7 @@ export default function CommentsAdmin() {
 
   const page = KINDS.find((k) => k.kind === kind)!.page;
   const btn =
-    "rounded-lg border border-white/15 px-2.5 py-1 text-xs text-foreground/70 transition hover:border-brand-blue/50 hover:text-foreground disabled:opacity-30";
+    "rounded-lg border border-black/15 px-2.5 py-1 text-xs text-foreground/70 transition hover:border-brand-blue/50 hover:text-foreground disabled:opacity-30";
 
   function Actions({ c }: { c: Comment }) {
     return confirming === c.id ? (
@@ -134,7 +134,7 @@ export default function CommentsAdmin() {
             className={`rounded-full px-4 py-2 text-sm font-semibold ${
               kind === k.kind
                 ? "bg-brand-blue text-white"
-                : "border border-white/20 text-foreground/70 hover:text-foreground"
+                : "border border-black/20 text-foreground/70 hover:text-foreground"
             }`}
           >
             {k.name}
@@ -167,7 +167,7 @@ export default function CommentsAdmin() {
             return (
               <li
                 key={c.id}
-                className={`rounded-xl border border-white/10 bg-card p-4 ${c.hidden ? "opacity-60" : ""}`}
+                className={`rounded-xl border border-black/10 bg-card p-4 ${c.hidden ? "opacity-60" : ""}`}
               >
                 <div className="flex gap-4">
                   <div className="flex flex-col gap-1">
@@ -199,7 +199,7 @@ export default function CommentsAdmin() {
                         {formatDate(c.createdAt, "en")}
                       </span>
                       {c.hidden && (
-                        <span className="rounded-full border border-white/20 px-2 py-0.5 text-xs text-foreground/50">
+                        <span className="rounded-full border border-black/20 px-2 py-0.5 text-xs text-foreground/50">
                           Hidden
                         </span>
                       )}
@@ -215,7 +215,7 @@ export default function CommentsAdmin() {
                         <summary className="cursor-pointer text-xs text-brand-blue-light">
                           {replies.length} {replies.length === 1 ? "reply" : "replies"}
                         </summary>
-                        <ul className="mt-2 flex flex-col gap-2 border-l border-white/10 pl-4">
+                        <ul className="mt-2 flex flex-col gap-2 border-l border-black/10 pl-4">
                           {replies.map((r) => (
                             <li key={r.id} className={r.hidden ? "opacity-60" : ""}>
                               <div className="flex flex-wrap items-center gap-x-3 text-xs">

@@ -1,15 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0b0d12;
-  --foreground: #f2f2ee;
-  --color-card: #14161d;
-  --color-brand-blue: #3b82f6;
-  --color-brand-blue-light: #60a5fa;
-  --color-brand-yellow: #facc15;
-  /* Terminal green, used only by the 404 page. */
-  --color-term: #4ade80;
-  --color-term-dim: #22c55e;
+  --background: #ffffff;
+  --foreground: #18181b;
+  --color-card: #f4f4f5;
+  --color-brand-blue: #18181b;
+  --color-brand-blue-light: #3f3f46;
+  --color-brand-yellow: #52525b;
+  /* Terminal ink, used only by the 404 page (plain, no green). */
+  --color-term: #18181b;
+  --color-term-dim: #71717a;
+}
+
+/* The site is black text on white. Pages were written for a dark theme, so the
+   zinc scale is flipped here: zinc-50 is now the darkest ink and zinc-800 the
+   lightest line, and every existing class keeps its relative meaning. */
+@theme {
+  --color-zinc-50: #18181b;
+  --color-zinc-100: #1f1f23;
+  --color-zinc-200: #27272a;
+  --color-zinc-300: #3f3f46;
+  --color-zinc-400: #52525b;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #a1a1aa;
+  --color-zinc-700: #d4d4d8;
+  --color-zinc-800: #e4e4e7;
+  --color-zinc-900: #f4f4f5;
+  --color-zinc-950: #fafafa;
 }
 
 @theme inline {
@@ -22,6 +39,7 @@
   --color-term: var(--color-term);
   --color-term-dim: var(--color-term-dim);
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-serif-head);
   --font-mono: var(--font-geist-mono);
   --font-hacker: var(--font-hacker);
   --animate-drift-a: drift-a 22s ease-in-out infinite;
@@ -33,9 +51,18 @@ body {
   color: var(--foreground);
 }
 
+/* Headings in a serif, body in Geist: reads like a document. */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif-head), Georgia, serif;
+  }
+}
+
 ::selection {
-  background: var(--color-brand-yellow);
-  color: #050505;
+  background: #18181b;
+  color: #ffffff;
 }
 
 @keyframes drift-a {
@@ -61,13 +88,12 @@ body {
 /* --- 404 terminal treatment ------------------------------------------- */
 
 .crt-glow {
-  text-shadow:
-    0 0 18px rgba(74, 222, 128, 0.55),
-    0 0 60px rgba(74, 222, 128, 0.2);
+  text-shadow: none;
 }
 
 /* Scanline sheet over the terminal card. */
 .scanlines::after {
+  display: none;
   content: "";
   position: absolute;
   inset: 0;

@@ -297,7 +297,7 @@ export default function PostsAdmin() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Filter posts…"
-              className="mb-3 w-full rounded-lg border border-white/10 bg-card px-3 py-1.5 text-sm outline-none focus:border-brand-blue"
+              className="mb-3 w-full rounded-lg border border-black/10 bg-card px-3 py-1.5 text-sm outline-none focus:border-brand-blue"
             />
 
             <ul className="max-h-[60vh] space-y-1 overflow-y-auto pr-1">
@@ -312,8 +312,8 @@ export default function PostsAdmin() {
                     onClick={() =>
                       guarded(() => openDraft(draftFrom(post, zh[post.slug])))
                     }
-                    className={`w-full rounded-md px-2 py-2 text-left text-sm transition hover:bg-white/5 ${
-                      draft?.editing === post.slug ? "bg-white/10" : ""
+                    className={`w-full rounded-md px-2 py-2 text-left text-sm transition hover:bg-black/5 ${
+                      draft?.editing === post.slug ? "bg-black/10" : ""
                     }`}
                   >
                     <span className="block truncate">{post.title}</span>
@@ -402,7 +402,7 @@ export default function PostsAdmin() {
                   />
                 </div>
 
-                <div className="mt-8 border-t border-white/10 pt-6">
+                <div className="mt-8 border-t border-black/10 pt-6">
                   <h2 className="mb-4 text-sm uppercase tracking-wider text-foreground/50">
                     中文 — required
                   </h2>

@@ -47,6 +47,7 @@ export type CurrentlyItem = {
   label: string;
   title: string;
   detail: string;
+  href?: string;
 };
 
 export const currentlyLearning: CurrentlyItem[] = raw.currentlyLearning;

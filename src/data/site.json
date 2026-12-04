@@ -10,7 +10,10 @@
     "email": "huangd6666@gmail.com",
     "github": "https://github.com/dh8116/",
     "x": "https://x.com/RicaV42",
-    "avatar": "/avatar.jpeg"
+    "avatar": "/avatar.jpeg",
+    "linkedin": "https://www.linkedin.com/in/richael-v/",
+    "call": "https://cal.com/dh-8116/chat",
+    "coffee": "https://buymeacoffee.com/ricav42"
   },
   "projects": [
     {
@@ -42,12 +45,12 @@
     {
       "period": "2026 – 2028 · Auckland",
       "title": "Year 11 Student",
-      "description": "Graduating 2028 — IB Math AA HL and NCEA Level 1, planning AP Calculus and Computer Science exams next year — while building AI products on the side."
+      "description": "Graduating 2028. IB: Math AA HL, Physics HL, Computer Science HL, English A, Chinese A. Courses: CS50 and Evan Chen's math olympiad course."
     },
     {
       "period": "Competition",
       "title": "Mathematics & Modelling",
-      "description": "Honorable Mention at HiMCM and the IMMC regional round, co-authoring modelling papers with a team under competition deadlines. AIME 10/15, AMC 12 Honor Roll (top 5%), and High Distinction in the Australian Mathematics Competition."
+      "description": "HiMCM and IMMC Honorable Mentions, co-writing modelling papers on deadline. AIME 10/15, AMC 12 Honor Roll (top 5%), AMC High Distinction."
     },
     {
       "period": "Ongoing",
@@ -86,17 +89,19 @@
     {
       "label": "Reading",
       "title": "Kimi K3 technical report",
-      "detail": "At Part 10 of a part-by-part read — through KDA and attention residuals, Stable LatentMoE, and into post-training. Part 11 is on building trustworthy rewards, which runs straight into the research below."
+      "detail": "Part 10 of a part-by-part read.",
+      "href": "https://dh8116.github.io/blog"
     },
     {
       "label": "Building",
       "title": "Triton GPU kernels",
-      "detail": "One kernel a week, each benchmarked against PyTorch and published with its numbers. Latest: flash attention forward + backward beats torch SDPA 1.39-1.57x on a T4 with Triton 3.1, and a Triton-version bisect showed week 3's slowdown was the compiler version, not the card."
+      "detail": "Week 10: flash attention, 1.39-1.57x torch SDPA.",
+      "href": "https://dh8116.github.io/blog/flash-attention-revisited"
     },
     {
       "label": "Researching",
       "title": "RLVR verifier research",
-      "detail": "Leading a five-person paper on when a persistently wrong verifier actually harms GRPO training — holding error rate and asymmetry fixed and sweeping persistence. Draft due by the end of 2026, targeting COLM / TMLR."
+      "detail": "When a persistently wrong verifier hurts GRPO."
     }
   ]
 }

@@ -38,7 +38,7 @@ export function Byline({ comment, lang }: { comment: Comment; lang: Lang }) {
 }
 
 export const fieldClass =
-  "w-full rounded-xl border border-white/10 bg-background/60 px-4 py-2.5 text-zinc-200 outline-none transition-colors placeholder:text-zinc-500 focus:border-brand-blue";
+  "w-full rounded-xl border border-black/10 bg-background/60 px-4 py-2.5 text-zinc-200 outline-none transition-colors placeholder:text-zinc-500 focus:border-brand-blue";
 
 export function storedToken(): string {
   try {
@@ -111,7 +111,7 @@ export function OwnerLabelPicker({
           className={`rounded-full px-3 py-1 text-xs font-medium ${
             label === l
               ? "border border-brand-yellow/60 text-brand-yellow"
-              : "border border-white/15 text-zinc-400 hover:text-zinc-200"
+              : "border border-black/15 text-zinc-400 hover:text-zinc-200"
           }`}
         >
           {l}
@@ -125,7 +125,7 @@ export function OwnerLabelPicker({
           rememberLabel(v);
         }}
         placeholder="…"
-        className="w-28 rounded-full border border-white/15 bg-transparent px-3 py-1 text-xs text-zinc-200 outline-none focus:border-brand-yellow/60"
+        className="w-28 rounded-full border border-black/15 bg-transparent px-3 py-1 text-xs text-zinc-200 outline-none focus:border-brand-yellow/60"
       />
     </div>
   );
