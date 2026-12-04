@@ -33,7 +33,7 @@ export const essay = {
     {
       id: "introduction",
       label: "Introduction",
-      title: "Three months late",
+      title: "Outside SF, the wave arrives late",
       blocks: [
         {
           headline:

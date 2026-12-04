@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/data/site";
 
 export default function Footer() {
@@ -12,7 +13,7 @@ export default function Footer() {
             href={site.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-brand-yellow"
+            className="transition-colors hover:text-zinc-50"
           >
             GitHub
           </a>
@@ -20,10 +21,21 @@ export default function Footer() {
             href={site.x}
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-brand-yellow"
+            className="transition-colors hover:text-zinc-50"
           >
             X
           </a>
+          <Link
+            href="/admin"
+            aria-label="Admin sign in"
+            title="Admin sign in"
+            className="transition-colors hover:text-zinc-50"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <rect x="4" y="11" width="16" height="10" rx="2" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+          </Link>
         </div>
       </div>
     </footer>

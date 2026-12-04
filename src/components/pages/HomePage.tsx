@@ -111,7 +111,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
         <section id="about" className="scroll-mt-24 py-16">
           <SectionHeading lang={lang} heading={t.home.about} />
           <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_320px]">
-            <div className="grid content-start gap-6 sm:grid-cols-2">
+            <div className="grid self-start auto-rows-fr gap-6 sm:grid-cols-2">
               {aboutCards.map((card) => (
                 <div
                   key={card.title}
