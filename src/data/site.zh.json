@@ -82,7 +82,7 @@
     {
       "label": "在写",
       "title": "Triton GPU kernel",
-      "detail": "第 10 周：flash attention，比 torch SDPA 快 1.39-1.57 倍。"
+      "detail": "第 11 周：融合成一个 kernel 的 flash attention 反向，比第 10 周的三个 kernel 慢 2.1-2.6 倍（三 kernel 版仍比 SDPA 快 1.39-1.57 倍）。"
     },
     {
       "label": "在研究",

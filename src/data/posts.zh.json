@@ -208,5 +208,16 @@
       "下一个是融合的反向，FlashAttention-2 那样，三个 kernel 合成一个：现在 dK/dV 和 dQ 各自又把 Q、K、V 读一遍。"
     ],
     "imageAlt": "两张图，同一个 Triton flash attention kernel，Tesla T4，B=4、H=8、D=64、fp16，只看前向。左图是 TFLOPs（对数坐标）随序列长度 512 到 4096 的变化：Triton 3.1.0 下这个 kernel 在 512 约 9.5 TFLOPs、1024 约 11.4、4096 约 20，高于 torch 2.5.1 的 SDPA（约 5.7、12.9、13.4），两次运行不一致的点被去掉了；同一个 kernel 在 Triton 3.8.0 下是一条平线，约 0.4 到 0.56 TFLOPs。右图是 N=4096 时按 Triton 版本的柱状图：3.1.0 为 20.1，3.2.0 为 20.3，3.3.1 编译失败，3.4.0 到 3.8.0 依次为 0.46、0.53、0.51、0.52、0.50。"
+  },
+  "fused-flash-attention-backward": {
+    "title": "融合的 Flash Attention 反向：一个 kernel，慢了一倍",
+    "excerpt": "第十一个 kernel：把 flash attention 的反向融合成一个 kernel，FlashAttention-2 的做法。在 T4 上用 Triton 3.1，它比第 10 周的三个 kernel 慢 2.1-2.6 倍，多用 31.5 MiB，dQ 也不再可复现。",
+    "paragraphs": [
+      "第十一个 kernel：把第 10 周 flash attention 的反向融合成一个 kernel，FlashAttention-2 的做法。第 10 周用了三个 kernel，QKᵀ 和 dO·Vᵀ 各算了两遍。这一版按 K 块划分 grid，每对 tile 只算一次，dK 和 dV 留在寄存器里，自己那份 dQ 用 atomic add 累加进一个 fp32 缓冲区。每对 tile 的块矩阵乘从七次降到五次，launch 从三次降到一次。梯度和 fp32 参考的相对误差约 4e-4，和第 10 周一样。",
+      "在 Colab 的 T4 上，Triton 3.1.0 加 torch 2.5.1，跑两次：它更慢。N=512 到 4096，前向加反向的时间是用第 10 周反向时的 2.07-2.35 倍，是 SDPA 的 1.43-1.59 倍。只看反向，2.23-2.56 倍。N=4096 时峰值显存从 65.0 MiB 涨到 96.5 MiB，多出来的就是 fp32 的 dQ 缓冲区。我找到的最好块大小 32x64，仍然慢约 1.7 倍。而且 dQ 不再可复现：同样的输入跑两次，最多差 7.6e-6。",
+      "代价是 atomic，和第 5 周付过的一样：最多 64 个 program 往同一批 dQ 行里加。FlashAttention-2 在 Ampere 上扛得住，这张 T4 扛不住。换成 Colab 默认的 Triton 3.8.0，结果反过来：单 kernel 的反向比三个 kernel 快 4.9-5.1 倍，但两者都只有约 1 TFLOP 或更低，所以这说明的是那个慢的编译器，不是 kernel。为什么它对三个 kernel 的拖累大五倍，我还没弄清楚。",
+      "下一个是不用 atomic 的单次 launch 反向，也就是 Triton 教程的写法：每个 program 先算自己的 dK/dV，再用第二个循环算一个 dQ 块。这样能把“一次 launch”值多少和 atomic 花多少分开。"
+    ],
+    "imageAlt": "两张图，flash attention 前向加反向，Tesla T4，B=4、H=8、D=64、fp16。左图是时间（ms，对数坐标）随序列长度 512 到 4096 的变化，取两次运行的平均，两次相差超过 5% 的点被去掉：Triton 3.1.0 下单 kernel 反向（蓝色实线）从约 1.4 ms 升到 75 ms，高于 torch 2.5.1 的 SDPA（橙色，512 约 0.9 ms、1024 约 3.4、4096 约 47）和第 10 周的三 kernel 反向（蓝色虚线，512 约 0.6 ms、2048 约 8.9、4096 约 35）；Triton 3.8.0 下两条线都高得多，单 kernel 从约 9.6 ms 到 590 ms，三 kernel 从约 30 ms 到 1,900 ms。右图是 N=4096、Triton 3.1.0 下一次前向加反向在输入之外的峰值显存柱状图：三个 kernel 65.0 MiB，一个 kernel 96.5 MiB，SDPA 113.0 MiB。"
   }
 }

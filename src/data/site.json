@@ -95,8 +95,8 @@
     {
       "label": "Building",
       "title": "Triton GPU kernels",
-      "detail": "Week 10: flash attention, 1.39-1.57x torch SDPA.",
-      "href": "https://dh8116.github.io/blog/flash-attention-revisited"
+      "detail": "Week 11: one fused flash attention backward, 2.1-2.6x slower than week 10's three kernels (which still beat SDPA 1.39-1.57x).",
+      "href": "https://dh8116.github.io/blog/fused-flash-attention-backward"
     },
     {
       "label": "Researching",
