@@ -36,6 +36,30 @@
     {
       "label": "TypeSafe: Introducing System One models and Jev",
       "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
+    },
+    {
+      "label": "NVCA 2026 Yearbook (PitchBook data): fund concentration, first-time funds, number of VC firms",
+      "url": "https://nvca.org/wp-content/uploads/2026/04/NVCA-2026-Yearbook-4.9.26.pdf"
+    },
+    {
+      "label": "Carta, Solo Founders Report 2025",
+      "url": "https://carta.com/data/solo-founders-report"
+    },
+    {
+      "label": "TechCrunch, six-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash",
+      "url": "https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash"
+    },
+    {
+      "label": "TechCrunch, eight months in, Swedish unicorn Lovable crosses the $100M ARR milestone",
+      "url": "https://techcrunch.com/2025/07/23/eight-months-in-swedish-unicorn-lovable-crosses-the-100m-arr-milestone"
+    },
+    {
+      "label": "TechCrunch, as Lovable hits $200M ARR, its CEO credits staying in Europe",
+      "url": "https://finance.yahoo.com/news/lovable-hits-200m-arr-ceo-120950232.html"
+    },
+    {
+      "label": "GitHub, Octoverse 2025",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/"
     }
   ],
   "chapters": [
@@ -54,7 +78,7 @@
           "headline": "Outside SF, three delays stack up.",
           "paragraphs": [
             "You get the workflows late, long after they became normal. You get the picture of the world late, because your feed is full of people selling courses while the real builders stay out of view. And you get the predictions late, so you plan for a world that's already ending. This is as true in Toronto, Berlin, Lagos or Auckland as in most of the United States.",
-            "In the first quarter of 2026, four companies raised about two-thirds of all the venture capital in the world, and AI took roughly 80% of it. The AI economy is one loop of companies, investors and talent, and it still runs mostly in one city. This essay is about what happens when that first loop breaks, and why the second wave can be built from anywhere."
+            "In the first quarter of 2026, four companies raised about two-thirds of all the venture capital in the world, and AI took roughly 80% of it. The AI economy is one loop of companies, investors and talent, and it still runs mostly in one city. This essay is about what happens when that first loop breaks, and why the second wave can be built from anywhere, even while it's still funded from a few places."
           ]
         }
       ]
@@ -210,32 +234,35 @@
       "title": "The real gap: feeds, people, mindset",
       "blocks": [
         {
-          "headline": "SF still has one thing you can't download.",
+          "headline": "Money stays central. Building doesn't.",
           "paragraphs": [
-            "People there work together in person. They're neighbours. They meet new people every week and hear new opinions over dinner. Investors still lean on personal connections. That doesn't move online easily."
+            "The second wave won't spread the money out. In 2025 the ten biggest US venture funds took 32.9% of all the capital raised, up from 13% in 2021. Only 101 first-time funds closed, the fewest since 2007, and the number of VC firms fell for the first time on record, from 3,054 to 2,984. Fewer funds, bigger funds, the same few winners. I don't expect that to change for as far ahead as anyone can see.",
+            "What changes is who builds. Solo founders started 36% of new startups on Carta in the first half of 2025, up from 24% in 2019, even though solo-led companies got only 14.7% of the money raised in priced rounds. Base44 started as one person in an apartment in Israel, with AI as the engineering team. Wix bought it for $80 million when it was six months old. Lovable reached $100 million a year in revenue in eight months from Stockholm. Its CEO was told to move to Silicon Valley and said no: \"you can build a global AI company from this country.\""
+          ]
+        },
+        {
+          "headline": "SF is an accelerator, not a gate.",
+          "paragraphs": [
+            "People there work together in person. They're neighbours. They meet new people every week and hear new opinions over dinner. Investors still lean on personal connections. That speeds things up, and it doesn't move online easily. But it isn't what lets you in. You don't need it to start. You need to go looking for better information on purpose."
           ]
         },
         {
           "headline": "Outside SF, your feed is your city.",
           "paragraphs": [
-            "You find people through what you see online, and most of what you find is second tier: amateurs, course sellers, advice that misleads. My own posts reach New Zealand and Australian viewers first. The beginner advice I grew up on (copy one viral hook, plug brands that don't fit, auto-post trial reels) gets accounts shadowbanned. Tier-one builders never see that advice."
+            "You find people through what you see online, and most of what you find is second tier: amateurs, course sellers, advice that misleads. My own posts reach New Zealand and Australian viewers first. The beginner advice I grew up on (copy one viral hook, plug brands that don't fit, auto-post trial reels) gets accounts shadowbanned. Tier-one builders never see that advice.",
+            "The feed is fixable. Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap. X closes the niche one. It takes effort most people won't spend, and that effort is the whole difference."
           ]
         },
         {
-          "headline": "The feed is fixable.",
+          "headline": "What's missing is one place for every builder.",
           "paragraphs": [
-            "Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap. X closes the niche one. It takes effort most people won't spend, and that effort is the whole difference."
-          ]
-        },
-        {
-          "headline": "What's missing is a GitHub for every field.",
-          "paragraphs": [
-            "Developers have one worldwide place to meet great people and see current work. Most fields don't. A worldwide community per field, where you meet the best people and get current information, would close most of the gap. It will never be fully open, because people inside keep some things secret. Building it is part of the second wave."
+            "Developers already have one. More than 180 million developers build on GitHub, and 36 million joined in 2025 alone. India added over 5 million and now has the largest open source contributor base in the world. One worldwide place, open to anyone, where your work is your introduction. Most builders have nothing like it.",
+            "What they have instead is thousands of small Discords, Slacks and group chats, each talking to the same few hundred people, so a new one struggles to get anyone to join. YC founders have Bookface, and it works because it's closed. An open version needs a different filter: anyone can join, and you earn your way into the best rooms by showing your work, not by having raised money. It will never be fully open, because people keep some things secret. Building it is part of the second wave."
           ]
         }
       ],
       "x": {
-        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe real gap isn't compute or money. The Second Wave, part 5.",
+        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe money stays central. The building doesn't have to. The Second Wave, part 5.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
         "postedUrl": ""
       }
@@ -308,7 +335,7 @@
           "headline": "The builders, 2029.",
           "paragraphs": [
             "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it.",
-            "10. A worldwide community for a field other than software, a GitHub for that field, passes a million members.",
+            "10. A worldwide community for builders in every field, not just software developers, passes a million members.",
             "I'll post a scorecard for these every year."
           ]
         }
