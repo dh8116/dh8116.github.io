@@ -1,0 +1,323 @@
+{
+  "published": false,
+  "title": "The Second Wave",
+  "subtitle": "The first AI wave is breaking. The second one can be built from anywhere.",
+  "date": "2027-01-05",
+  "note": "These are my own views. They're built from public reporting, talks and interviews, what I've seen building products and running research from outside San Francisco, and conversations with people I know. None of it comes from inside information. Where I give a number, the source is listed below.",
+  "sources": [
+    {
+      "label": "Crunchbase News: global venture funding concentrated in AI, Q1 2026",
+      "url": "https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026/"
+    },
+    {
+      "label": "SiliconANGLE: PitchBook-NVCA Venture Monitor, H1 2026",
+      "url": "https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/"
+    },
+    {
+      "label": "TechCrunch: Wispr raises $280M at a $2B valuation",
+      "url": "https://techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation/"
+    },
+    {
+      "label": "AI Graveyard: AI tool and agent shutdowns since 2023",
+      "url": "https://gravity.fast/data/ai-tool-shutdown-tracker/"
+    },
+    {
+      "label": "Funded AI wrapper startups: revenue and profit tracker",
+      "url": "https://www.brandbakery.tech/pulse/ai-wrapper-startups-revenue-funding-tracker"
+    },
+    {
+      "label": "Garry Tan: Personal AGI is how you stay under your own power",
+      "url": "https://www.ycrootaccess.com/p/garry-tan-own-your-intelligence"
+    },
+    {
+      "label": "YC: Building and structuring an AI-native company",
+      "url": "https://www.youtube.com/watch?v=Z3JyAqh4ixg"
+    },
+    {
+      "label": "TypeSafe: Introducing System One models and Jev",
+      "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "label": "Introduction",
+      "title": "Outside SF, the wave arrives late",
+      "blocks": [
+        {
+          "headline": "You can use the same AI as San Francisco. You just find out what to do with it months later.",
+          "paragraphs": [
+            "Everyone gets the same AI on the same day. ChatGPT, Claude, the newest open model: they ship worldwide at once. What doesn't ship worldwide is everything around them. How the best builders use these tools, which ideas are already dead, where the money is going, what the people closest to the frontier expect next year. That knowledge lives in a few square miles of San Francisco and leaks out slowly, through podcasts, X threads and talks most people never see. By the time it reaches everyone else, it's at least three months old."
+          ]
+        },
+        {
+          "headline": "Outside SF, three delays stack up.",
+          "paragraphs": [
+            "You get the workflows late, long after they became normal. You get the picture of the world late, because your feed is full of people selling courses while the real builders stay out of view. And you get the predictions late, so you plan for a world that's already ending. This is as true in Toronto, Berlin, Lagos or Auckland as in most of the United States.",
+            "In the first quarter of 2026, four companies raised about two-thirds of all the venture capital in the world, and AI took roughly 80% of it. The AI economy is one loop of companies, investors and talent, and it still runs mostly in one city. This essay is about what happens when that first loop breaks, and why the second wave can be built from anywhere."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "label": "I",
+      "title": "The first wave is breaking",
+      "blocks": [
+        {
+          "headline": "The money has already chosen.",
+          "paragraphs": [
+            "In the first half of 2026, OpenAI and Anthropic alone took 43% of all startup funding on Earth. In the first quarter, four companies took about two-thirds. What's left gets split across thousands of startups, and most of it goes to founders investors already know. Less money for small companies means fewer of them start and more of them die. A wave with that shape doesn't spread. It narrows."
+          ]
+        },
+        {
+          "headline": "Everyone is building the same five apps.",
+          "paragraphs": [
+            "Most founders start from where they stand. Students build edtech. Developers build dev tools. People who scroll all day build a calmer Instagram. So the same ideas show up again and again. AI dictation has Wispr Flow at a $2 billion valuation, chased by Willow, Monologue, Aqua and Superwhisper. I've seen three \"Instagram without Reels\" apps in one month. A crowded market with the same idea is the first place a crash hits."
+          ]
+        },
+        {
+          "headline": "The platform ships your feature for free.",
+          "paragraphs": [
+            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025, with a median life of 14 months. Of 23 well-funded AI wrapper startups, only two say they make a profit."
+          ]
+        },
+        {
+          "headline": "What falls first.",
+          "paragraphs": [
+            "Classic AI edtech goes first: flashcards, tutors and course apps that Claude, meeting agents and note takers already replace. Then thin wrappers, small website builders and generic dev tools. Many won't even be bought. They'll just stop.",
+            "The leaders of the first wave stay big, the way Yahoo stayed big, but they become the ground everyone builds on, and the next leaders come from somewhere else. The internet didn't lose in 2001. The first wave of internet companies did. Google took over after the crash, and Facebook started three years later."
+          ]
+        }
+      ],
+      "x": {
+        "text": "The first AI wave is breaking. Four companies took two-thirds of the world's venture money, and everyone else is building the same five apps.\n\nThe Second Wave, part 1.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-1",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-2",
+      "label": "II",
+      "title": "Why builders survive the crash",
+      "blocks": [
+        {
+          "headline": "Building got cheap.",
+          "paragraphs": [
+            "Agents now write most of the code. Garry Tan says a quarter of YC's Winter 2025 batch had codebases that were 95% AI-generated. Retell reached $100 million a year in revenue on a $4.6 million seed and is profitable. A product that needed a team of ten in 2023 now needs one person who knows how to direct agents."
+          ]
+        },
+        {
+          "headline": "Compute is rentable.",
+          "paragraphs": [
+            "You don't need a server room. Anyone can rent a GPU by the hour. Every kernel I've written ran on a free Colab T4 or a few dollars on Modal. The hardware gap is shrinking into a know-how gap: which machine to rent, which tools to use, how to set them up, how to prompt them."
+          ]
+        },
+        {
+          "headline": "You don't need the money that's missing.",
+          "paragraphs": [
+            "The crash hits companies that needed a big raise just to exist. Builders who don't need one keep going. Emergent passed $15 million a year in revenue with 15 people. That kind of revenue per person didn't exist before. When money narrows to a few companies, cheap building is what lets everyone else stay in."
+          ]
+        },
+        {
+          "headline": "Every gap becomes an info gap.",
+          "paragraphs": [
+            "Compute is rentable. Code is cheap. Connections are moving online. What's left is knowing what to build, how the best people build it, and who to build it with. That gap is the subject of the rest of this essay."
+          ]
+        }
+      ],
+      "x": {
+        "text": "The crash takes out companies that needed a big raise to exist. Builders who don't need one keep going.\n\nWhy building cheap is the way through. The Second Wave, part 2.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-3",
+      "label": "III",
+      "title": "The second wave belongs to new workflows",
+      "blocks": [
+        {
+          "headline": "Ideas from your job are the ones everyone has.",
+          "paragraphs": [
+            "There are millions of students, teachers and developers, and they all know their own work well. So they all see the same problem in it and build the same tool. That's why chapter one's markets are so crowded."
+          ]
+        },
+        {
+          "headline": "Ideas from what you love are rarer.",
+          "paragraphs": [
+            "Music, painting, photography, landscapes, customer feedback, the human side of a company. When someone who cares about one of these also knows what models can do, they build things nobody else would think of. Like small music or small writing, these ideas come from daily inspiration, not a job description. It's harder: it takes creativity and real knowledge of what AI and engineering can do. It's also what doesn't turn into slop."
+          ]
+        },
+        {
+          "headline": "An idea can be copied. A workflow can't.",
+          "paragraphs": [
+            "The iPhone wasn't the first touchscreen phone. It changed how people used phones every day. If someone copies your idea, they get the feature, not your understanding of how people work. The builder who designs the whole workflow, for people who have never had it before, keeps the lead."
+          ]
+        },
+        {
+          "headline": "What the second wave looks like.",
+          "paragraphs": [
+            "Companies that publish their numbers and show how they use AI. Agents with access to whole processes and several roles, not a chat box, reachable from a phone or anywhere. Funding that starts with agents pitching and introducing people to each other, once they filter for real fit and talk like humans. YC partners say an AI could run their whole loop, from reading applications to demo day, by early 2027."
+          ]
+        }
+      ],
+      "x": {
+        "text": "Ideas from your job are the ones everyone has. Ideas from what you love are rarer.\n\nAn idea can be copied. A workflow can't. The Second Wave, part 3.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-3",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-4",
+      "label": "IV",
+      "title": "Learning flips",
+      "blocks": [
+        {
+          "headline": "Chatbots can make studying worse.",
+          "paragraphs": [
+            "Ask a chatbot for the answer and you skip the part where you learn. I've watched it happen to classmates and to myself. The tool is fine. The order is wrong."
+          ]
+        },
+        {
+          "headline": "Most AI edtech teaches the old way, faster.",
+          "paragraphs": [
+            "Course apps, AI tutors and interactive classes keep the same loop: teach, then test. They speed it up. They don't change it. That's why they're first in line in chapter one."
+          ]
+        },
+        {
+          "headline": "Learn by building, with AI beside you.",
+          "paragraphs": [
+            "Flip the order. Start a real project, or work in a real business, and learn what it demands as it demands it. Use AI to fill gaps, explain what broke and check your work. You learn faster, and you learn what's current, because the project is current."
+          ]
+        },
+        {
+          "headline": "Schools have to change too.",
+          "paragraphs": [
+            "Traditional schools, the new online schools and session-based tutoring are all built on the old loop. As pure coding jobs shrink into checking AI's work, what people need most is judgement: knowing when the output is wrong. That's learned by doing, and it's what I'm building toward."
+          ]
+        }
+      ],
+      "x": {
+        "text": "Asking a chatbot for the answer skips the part where you learn.\n\nLearning has to flip: build first, learn what the project demands. The Second Wave, part 4.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-4",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-5",
+      "label": "V",
+      "title": "The real gap: feeds, people, mindset",
+      "blocks": [
+        {
+          "headline": "SF still has one thing you can't download.",
+          "paragraphs": [
+            "People there work together in person. They're neighbours. They meet new people every week and hear new opinions over dinner. Investors still lean on personal connections. That doesn't move online easily."
+          ]
+        },
+        {
+          "headline": "Outside SF, your feed is your city.",
+          "paragraphs": [
+            "You find people through what you see online, and most of what you find is second tier: amateurs, course sellers, advice that misleads. My own posts reach New Zealand and Australian viewers first. The beginner advice I grew up on (copy one viral hook, plug brands that don't fit, auto-post trial reels) gets accounts shadowbanned. Tier-one builders never see that advice."
+          ]
+        },
+        {
+          "headline": "The feed is fixable.",
+          "paragraphs": [
+            "Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap. X closes the niche one. It takes effort most people won't spend, and that effort is the whole difference."
+          ]
+        },
+        {
+          "headline": "What's missing is a GitHub for every field.",
+          "paragraphs": [
+            "Developers have one worldwide place to meet great people and see current work. Most fields don't. A worldwide community per field, where you meet the best people and get current information, would close most of the gap. It will never be fully open, because people inside keep some things secret. Building it is part of the second wave."
+          ]
+        }
+      ],
+      "x": {
+        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe real gap isn't compute or money. The Second Wave, part 5.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-6",
+      "label": "VI",
+      "title": "Meaning, not tokens",
+      "blocks": [
+        {
+          "headline": "Today's models write one token at a time.",
+          "paragraphs": [
+            "Even the best reasoning models produce text one piece after another, each piece based on the last. That's how they were built, and a lot of their cost and slowness comes from it."
+          ]
+        },
+        {
+          "headline": "My hypothesis: models should work on meaning.",
+          "paragraphs": [
+            "Read the input in chunks. Pull out the focus, the summary and what the person is trying to do, the way people notice what's repeated and what matters. Do it across text, sound, voice and images. A chatbot built like this answers what you're focused on and your next step, not just the literal question."
+          ]
+        },
+        {
+          "headline": "There are early signs.",
+          "paragraphs": [
+            "TypeSafe's Jev, released in September 2026, returns typed decisions in one parallel pass instead of generating text, trained with a method they call Reinforcement Learning for Calibrated Decisions. Meta's Large Concept Models predict whole sentence-level ideas. The Byte Latent Transformer groups bytes into patches. Yann LeCun's JEPA predicts in a space of meaning. None of them is the whole picture yet."
+          ]
+        },
+        {
+          "headline": "Small models per area, wired in.",
+          "paragraphs": [
+            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. My own RLVR research points the same way: reinforcement learning only scales as far as we can check the answers."
+          ]
+        }
+      ],
+      "x": {
+        "text": "Today's models write one token at a time. My hypothesis: the next ones work on meaning.\n\nEarly signs are already here. The Second Wave, part 6.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-6",
+        "postedUrl": ""
+      }
+    },
+    {
+      "id": "chapter-7",
+      "label": "VII",
+      "title": "Ten calls for 2027 to 2029",
+      "blocks": [
+        {
+          "headline": "The crash, 2027.",
+          "paragraphs": [
+            "1. More AI products shut down in 2027 than in 2026. Check: the public shutdown trackers.",
+            "2. At least half of today's funded AI dictation apps shut down, get sold or pivot by the end of 2027.",
+            "3. Classic AI edtech (flashcards, tutors, course apps) is the first category to see a wave of shutdowns."
+          ]
+        },
+        {
+          "headline": "The leaders, 2028.",
+          "paragraphs": [
+            "4. ChatGPT is still huge but no longer clearly first in consumer AI. The Yahoo of this wave.",
+            "5. A company with fewer than 10 people reaches $100 million a year in revenue.",
+            "6. Entry-level jobs that turn specs into code shrink. Junior developer postings are lower in 2028 than in 2025."
+          ]
+        },
+        {
+          "headline": "The frontier, 2029.",
+          "paragraphs": [
+            "7. A frontier lab ships a product built on a model that doesn't generate one token at a time.",
+            "8. The leading AI-first personal device isn't made by Apple."
+          ]
+        },
+        {
+          "headline": "The builders, 2029.",
+          "paragraphs": [
+            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it.",
+            "10. A worldwide community for a field other than software, a GitHub for that field, passes a million members.",
+            "I'll post a scorecard for these every year."
+          ]
+        }
+      ],
+      "x": {
+        "text": "Ten calls for 2027 to 2029, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 7.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-7",
+        "postedUrl": ""
+      }
+    }
+  ]
+}
