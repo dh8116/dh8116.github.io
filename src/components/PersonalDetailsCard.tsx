@@ -58,6 +58,19 @@ export default function PersonalDetailsCard({ lang }: { lang: Lang }) {
             </a>
           </dd>
         </div>
+        <div className="flex justify-between gap-4">
+          <dt className="text-zinc-500">LinkedIn</dt>
+          <dd className="text-right">
+            <a
+              href={site.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-blue-light hover:underline"
+            >
+              richael-v
+            </a>
+          </dd>
+        </div>
       </dl>
     </div>
   );

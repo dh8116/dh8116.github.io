@@ -52,10 +52,12 @@ body {
 }
 
 /* Headings in a serif, body in Geist: reads like a document. */
-h1,
-h2,
-h3 {
-  font-family: var(--font-serif-head), Georgia, serif;
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif-head), Georgia, serif;
+  }
 }
 
 ::selection {

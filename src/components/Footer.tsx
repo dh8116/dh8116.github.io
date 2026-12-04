@@ -8,7 +8,7 @@ export default function Footer() {
         <p>
           &copy; {new Date().getFullYear()} {site.name}
         </p>
-        <div className="flex gap-4">
+        <div className="flex items-center gap-4">
           <a
             href={site.github}
             target="_blank"
@@ -24,6 +24,22 @@ export default function Footer() {
             className="transition-colors hover:text-zinc-50"
           >
             X
+          </a>
+          <a
+            href={site.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-zinc-50"
+          >
+            LinkedIn
+          </a>
+          <a
+            href={site.coffee}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-black/15 px-3 py-0.5 transition-colors hover:border-zinc-50 hover:text-zinc-50"
+          >
+            Buy me a coffee
           </a>
           <Link
             href="/admin"

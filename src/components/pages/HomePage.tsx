@@ -93,6 +93,22 @@ export default function HomePage({ lang }: { lang: Lang }) {
             >
               {t.home.email}
             </a>
+            <a
+              href={site.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+            >
+              LinkedIn
+            </a>
+            <a
+              href={site.call}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+            >
+              {lang === "zh" ? "约个通话" : "Book a call"}
+            </a>
           </div>
         </FadeInSection>
         <div className="group relative h-56 w-56 overflow-hidden rounded-3xl border border-black/10 bg-card transition-all duration-200 hover:-translate-y-1 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:h-64 sm:w-64">
@@ -137,11 +153,18 @@ export default function HomePage({ lang }: { lang: Lang }) {
                       <p className="text-xs font-medium uppercase tracking-widest text-brand-blue-light">
                         {item.label}
                       </p>
-                      <h4 className="mt-1 text-sm font-semibold">
-                        {item.title}
-                      </h4>
-                      <p className="mt-1 text-sm text-zinc-400">
-                        {item.detail}
+                      <p className="mt-1 text-sm">
+                        {item.href ? (
+                          <a
+                            href={item.href}
+                            className="font-semibold underline-offset-4 hover:underline"
+                          >
+                            {item.title}
+                          </a>
+                        ) : (
+                          <span className="font-semibold">{item.title}</span>
+                        )}
+                        <span className="text-zinc-400"> · {item.detail}</span>
                       </p>
                     </div>
                   ))}

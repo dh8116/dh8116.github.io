@@ -198,35 +198,42 @@ export default function AdminGate({ children }: { children: React.ReactNode }) {
 
   if (!session) {
     return (
-      <div className="mx-auto max-w-lg px-6 py-20">
-        <h1 className="text-2xl font-bold">Admin</h1>
-        <p className="mt-3 text-sm leading-relaxed text-foreground/70">
-          Sign in with GitHub to write posts and edit the site. Only{" "}
-          <span className="text-brand-blue-light">{ALLOWED_LOGIN}</span>{" "}
-          can get in, and every edit is committed as you.
+      <div className="mx-auto max-w-3xl px-6 pb-24 pt-16">
+        <p className="font-mono text-sm font-medium uppercase tracking-widest text-zinc-500">
+          HTTP/1.1 401 Unauthorized
+        </p>
+        <h1 className="mt-4 font-hacker text-[5rem] leading-none tracking-tight sm:text-[7rem]">
+          Admin
+        </h1>
+        <p className="mt-4 text-2xl font-medium text-zinc-400 sm:text-3xl">
+          Owner only.
         </p>
 
-        <button
-          onClick={signIn}
-          className="mt-8 flex w-full items-center justify-center gap-2.5 rounded-lg bg-brand-blue px-4 py-3 text-sm font-semibold text-background transition hover:bg-brand-blue-light"
-        >
-          <svg viewBox="0 0 16 16" aria-hidden="true" className="h-4 w-4 fill-current">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-          </svg>
-          Sign in with GitHub
-        </button>
+        <div className="relative mt-8 rounded-2xl border border-black/10 bg-card p-6 pb-14">
+          <pre className="overflow-x-auto font-mono text-sm leading-relaxed text-term">
+            <span className="text-term-dim">{"$ "}</span>whoami{"\n"}
+            {"  visitor\n\n"}
+            <span className="text-term-dim">{"$ "}</span>sudo edit-site{"\n"}
+            {`  permission denied: only ${ALLOWED_LOGIN} can sign in\n`}
+            {"  every edit is committed as you; nothing is stored but your browser"}
+          </pre>
+          <button
+            onClick={signIn}
+            aria-label="Sign in with GitHub"
+            title="Sign in with GitHub"
+            className="absolute right-4 bottom-4 flex h-9 w-9 items-center justify-center rounded-full border border-black/15 text-zinc-400 transition hover:border-zinc-50 hover:text-zinc-50"
+          >
+            <svg viewBox="0 0 16 16" aria-hidden="true" className="h-4 w-4 fill-current">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+            </svg>
+          </button>
+        </div>
 
         {error && (
-          <p className="mt-4 rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm text-red-300">
+          <p className="mt-4 rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm text-red-700">
             {error}
           </p>
         )}
-
-        <p className="mt-8 text-xs leading-relaxed text-foreground/40">
-          GitHub will ask for access to your repositories — that is what lets
-          this page commit a post. Nothing is stored anywhere but your own
-          browser.
-        </p>
       </div>
     );
   }
