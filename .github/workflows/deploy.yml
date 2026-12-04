@@ -43,6 +43,24 @@ jobs:
           pip install --quiet pymupdf
           python scripts/resume-sync.py build
 
+      # The Second Wave's X images are screenshots of /second-wave/cards. When
+      # the essay changes (usually a save in /admin/essay), build once with the
+      # hidden pages, re-take them, and throw that build away, so the real build
+      # below still hides the essay until it's published. Like the resume, the
+      # new images exist only in this workspace; nothing is committed back.
+      - name: Re-take The Second Wave X images
+        run: |
+          before="${{ github.event.before }}"
+          if [ -n "$before" ] && git cat-file -e "$before" 2>/dev/null \
+            && git diff --quiet "$before" HEAD -- src/data/second-wave.json src/lib/essay.ts src/components/essay; then
+            echo "Essay unchanged; keeping the committed images"
+            exit 0
+          fi
+          npx playwright install --with-deps chromium-headless-shell
+          ESSAY_PREVIEW=1 npm run build
+          node scripts/essay-shots.mjs
+          rm -rf out .next
+
       - name: Build
         run: npm run build
 
