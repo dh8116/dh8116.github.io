@@ -21,6 +21,14 @@ export const essay = {
   subtitle:
     "The first AI wave is breaking. The second one can be built from anywhere.",
   date: "2026-12-04",
+  note: "These are my own views. They're built from public reporting, talks and interviews, what I've seen building products and running research from outside San Francisco, and conversations with people I know. None of it comes from inside information. Where I give a number, the source is listed below.",
+  sources: [
+    { label: "Crunchbase News: global venture funding concentrated in AI, Q1 2026", url: "https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026/" },
+    { label: "SiliconANGLE: PitchBook-NVCA Venture Monitor, H1 2026", url: "https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/" },
+    { label: "TechCrunch: Wispr raises $280M at a $2B valuation", url: "https://techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation/" },
+    { label: "AI Graveyard: AI tool and agent shutdowns since 2023", url: "https://gravity.fast/data/ai-tool-shutdown-tracker/" },
+    { label: "Funded AI wrapper startups: revenue and profit tracker", url: "https://www.brandbakery.tech/pulse/ai-wrapper-startups-revenue-funding-tracker" },
+  ],
   chapters: [
     {
       id: "introduction",

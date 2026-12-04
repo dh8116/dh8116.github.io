@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Source_Serif_4 } from "next/font/google";
 import { essay } from "@/data/second-wave";
 import { site } from "@/data/site";
-
-// Self-hosted at build time, so the export's font-src 'self' CSP covers it.
-const serif = Source_Serif_4({ subsets: ["latin"], weight: ["400", "600", "700"] });
 
 export const metadata: Metadata = {
   title: `${essay.title} — ${site.name}`,
@@ -22,7 +18,7 @@ export default function SecondWavePage() {
   const written = essay.chapters.filter((c) => c.blocks.length > 0);
 
   return (
-    <article className={`${serif.className} mx-auto max-w-3xl px-6 py-20`}>
+    <article className="font-serif mx-auto max-w-3xl px-6 py-20">
       <header data-shot="cover" className="pb-12">
         <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
           {site.name} · December 2026
@@ -104,6 +100,26 @@ export default function SecondWavePage() {
           ))}
         </section>
       ))}
+
+      <section className="mt-10 border-t border-black/10 pt-10">
+        <h2 className="text-2xl font-bold text-zinc-50">About this essay</h2>
+        <p className="mt-4 text-lg leading-8 text-zinc-300">{essay.note}</p>
+        <h2 className="mt-10 text-2xl font-bold text-zinc-50">Sources</h2>
+        <ol className="mt-4 list-decimal pl-6 font-sans text-sm leading-7 text-zinc-400">
+          {essay.sources.map((source) => (
+            <li key={source.url}>
+              <a
+                href={source.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-zinc-50"
+              >
+                {source.label}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
 
       <footer className="mt-10 border-t border-black/10 pt-8 font-sans text-sm text-zinc-500">
         More chapters are on the way.{" "}

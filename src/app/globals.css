@@ -7,9 +7,9 @@
   --color-brand-blue: #18181b;
   --color-brand-blue-light: #3f3f46;
   --color-brand-yellow: #52525b;
-  /* Terminal green, used only by the 404 page. */
-  --color-term: #4ade80;
-  --color-term-dim: #22c55e;
+  /* Terminal ink, used only by the 404 page (plain, no green). */
+  --color-term: #18181b;
+  --color-term-dim: #71717a;
 }
 
 /* The site is black text on white. Pages were written for a dark theme, so the
@@ -39,6 +39,7 @@
   --color-term: var(--color-term);
   --color-term-dim: var(--color-term-dim);
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-serif-head);
   --font-mono: var(--font-geist-mono);
   --font-hacker: var(--font-hacker);
   --animate-drift-a: drift-a 22s ease-in-out infinite;
@@ -48,6 +49,13 @@
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+/* Headings in a serif, body in Geist: reads like a document. */
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif-head), Georgia, serif;
 }
 
 ::selection {
@@ -78,13 +86,12 @@ body {
 /* --- 404 terminal treatment ------------------------------------------- */
 
 .crt-glow {
-  text-shadow:
-    0 0 18px rgba(74, 222, 128, 0.55),
-    0 0 60px rgba(74, 222, 128, 0.2);
+  text-shadow: none;
 }
 
 /* Scanline sheet over the terminal card. */
 .scanlines::after {
+  display: none;
   content: "";
   position: absolute;
   inset: 0;
