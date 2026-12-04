@@ -71,7 +71,7 @@ export function SaveBar({
 }) {
   const line = publishLine(state);
   return (
-    <div className="sticky bottom-0 z-20 -mx-6 mt-10 border-t border-white/10 bg-background/95 px-6 py-4 backdrop-blur">
+    <div className="sticky bottom-0 z-20 -mx-6 mt-10 border-t border-black/10 bg-background/95 px-6 py-4 backdrop-blur">
       {problem && (
         <p className="mb-3 rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm text-red-300">
           {problem}
@@ -127,7 +127,7 @@ export function Field({
   hint?: string;
   limit?: number;
 }) {
-  const cls = `mt-2 w-full rounded-lg border border-white/10 bg-card px-3 py-2 text-sm outline-none focus:border-brand-blue`;
+  const cls = `mt-2 w-full rounded-lg border border-black/10 bg-card px-3 py-2 text-sm outline-none focus:border-brand-blue`;
   const over = limit !== undefined && value.length > limit;
   return (
     <label className="block">

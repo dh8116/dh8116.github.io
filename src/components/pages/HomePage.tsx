@@ -75,7 +75,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               href={site.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-black"
+              className="rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-white"
             >
               GitHub
             </a>
@@ -83,19 +83,19 @@ export default function HomePage({ lang }: { lang: Lang }) {
               href={site.x}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
             >
               X
             </a>
             <a
               href={`mailto:${site.email}`}
-              className="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
             >
               {t.home.email}
             </a>
           </div>
         </FadeInSection>
-        <div className="group relative h-56 w-56 overflow-hidden rounded-3xl border border-white/10 bg-card transition-all duration-200 hover:-translate-y-1 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:h-64 sm:w-64">
+        <div className="group relative h-56 w-56 overflow-hidden rounded-3xl border border-black/10 bg-card transition-all duration-200 hover:-translate-y-1 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:h-64 sm:w-64">
           <Image
             src={site.avatar}
             alt={site.name}
@@ -115,7 +115,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               {aboutCards.map((card) => (
                 <div
                   key={card.title}
-                  className="rounded-2xl border border-white/10 bg-card p-6"
+                  className="rounded-2xl border border-black/10 bg-card p-6"
                 >
                   <p className="text-xs font-medium uppercase tracking-widest text-brand-blue-light">
                     {card.period}
@@ -129,7 +129,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             </div>
             <div className="flex flex-col gap-6">
               <PersonalDetailsCard lang={lang} />
-              <div className="rounded-2xl border border-white/10 bg-card p-6">
+              <div className="rounded-2xl border border-black/10 bg-card p-6">
                 <h3 className="text-lg font-semibold">{t.currently}</h3>
                 <div className="mt-4 flex flex-col gap-4">
                   {currentlyLearning.map((item) => (
@@ -166,7 +166,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             {projects.map((project) => (
               <div
                 key={project.slug}
-                className="flex flex-col rounded-2xl border border-white/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
+                className="flex flex-col rounded-2xl border border-black/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
               >
                 <div className="flex items-center justify-between">
                   <h3 className="text-xl font-semibold">{project.name}</h3>
@@ -223,7 +223,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
           <Link
             href={localePath("/resume", lang)}
             aria-label={t.resume.view}
-            className="group relative mt-8 block overflow-hidden rounded-2xl border border-white/10 bg-card p-2 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:p-3"
+            className="group relative mt-8 block overflow-hidden rounded-2xl border border-black/10 bg-card p-2 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:p-3"
           >
             <Image
               src="/resume-preview.png"
@@ -243,7 +243,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <a
               href={RESUME_PDF}
               download={RESUME_FILENAME}
-              className="inline-block rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-black"
+              className="inline-block rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-white"
             >
               {t.resume.download}
             </a>
@@ -267,7 +267,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               <Link
                 key={post.slug}
                 href={localePath(`/blog/${post.slug}`, lang)}
-                className="group block rounded-2xl border border-white/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
+                className="group block rounded-2xl border border-black/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-yellow/50 hover:shadow-xl hover:shadow-brand-yellow/10"
               >
                 <p className="text-xs font-medium uppercase tracking-widest text-zinc-500">
                   {post.date}

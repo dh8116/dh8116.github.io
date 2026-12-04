@@ -6,7 +6,7 @@ export default function PersonalDetailsCard({ lang }: { lang: Lang }) {
   const t = ui[lang].details;
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-card p-6">
+    <div className="rounded-2xl border border-black/10 bg-card p-6">
       <h3 className="text-lg font-semibold">{t.heading}</h3>
       <dl className="mt-4 flex flex-col gap-3 text-sm">
         <div className="flex justify-between gap-4">

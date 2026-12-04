@@ -80,7 +80,7 @@ export default function SideNav() {
               className={`h-px transition-all duration-300 ${
                 isActive
                   ? "w-8 bg-brand-blue-light"
-                  : "w-4 bg-white/25 group-hover:w-6 group-hover:bg-white/60"
+                  : "w-4 bg-black/25 group-hover:w-6 group-hover:bg-black/60"
               }`}
             />
           </Link>

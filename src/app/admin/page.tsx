@@ -198,7 +198,7 @@ export default function AdminHome() {
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-xl border border-white/10 bg-card px-4 py-3">
+    <div className="rounded-xl border border-black/10 bg-card px-4 py-3">
       <div className="text-xs uppercase tracking-wider text-foreground/40">
         {label}
       </div>
@@ -228,7 +228,7 @@ function Tool({
     </>
   );
   const cls =
-    "rounded-xl border border-white/10 bg-card p-5 transition hover:border-brand-blue/50";
+    "rounded-xl border border-black/10 bg-card p-5 transition hover:border-brand-blue/50";
   return external ? (
     <a href={href} target="_blank" rel="noreferrer" className={cls}>
       {body}

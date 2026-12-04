@@ -1,15 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0b0d12;
-  --foreground: #f2f2ee;
-  --color-card: #14161d;
-  --color-brand-blue: #3b82f6;
-  --color-brand-blue-light: #60a5fa;
-  --color-brand-yellow: #facc15;
+  --background: #ffffff;
+  --foreground: #18181b;
+  --color-card: #f4f4f5;
+  --color-brand-blue: #18181b;
+  --color-brand-blue-light: #3f3f46;
+  --color-brand-yellow: #52525b;
   /* Terminal green, used only by the 404 page. */
   --color-term: #4ade80;
   --color-term-dim: #22c55e;
+}
+
+/* The site is black text on white. Pages were written for a dark theme, so the
+   zinc scale is flipped here: zinc-50 is now the darkest ink and zinc-800 the
+   lightest line, and every existing class keeps its relative meaning. */
+@theme {
+  --color-zinc-50: #18181b;
+  --color-zinc-100: #1f1f23;
+  --color-zinc-200: #27272a;
+  --color-zinc-300: #3f3f46;
+  --color-zinc-400: #52525b;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #a1a1aa;
+  --color-zinc-700: #d4d4d8;
+  --color-zinc-800: #e4e4e7;
+  --color-zinc-900: #f4f4f5;
+  --color-zinc-950: #fafafa;
 }
 
 @theme inline {
@@ -34,8 +51,8 @@ body {
 }
 
 ::selection {
-  background: var(--color-brand-yellow);
-  color: #050505;
+  background: #18181b;
+  color: #ffffff;
 }
 
 @keyframes drift-a {

@@ -2,7 +2,7 @@ import { site } from "@/data/site";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10">
+    <footer className="border-t border-black/10">
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-6 py-8 text-sm text-zinc-500 sm:flex-row">
         <p>
           &copy; {new Date().getFullYear()} {site.name}

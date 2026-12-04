@@ -93,7 +93,7 @@ export default function PostBox({
               role="dialog"
               aria-modal="true"
               aria-labelledby={`postbox-${kind}`}
-              className="w-full max-w-lg rounded-2xl border border-white/10 bg-card p-6"
+              className="w-full max-w-lg rounded-2xl border border-black/10 bg-card p-6"
             >
               <h3 id={`postbox-${kind}`} className="text-lg font-semibold">
                 {t.form.legend[kind]}
@@ -141,7 +141,7 @@ export default function PostBox({
                   <button
                     type="button"
                     onClick={close}
-                    className="ml-auto rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+                    className="ml-auto rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
                   >
                     {t.cancel}
                   </button>

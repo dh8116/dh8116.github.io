@@ -85,7 +85,7 @@ const unlines = (s: string) =>
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="mt-10 border-t border-white/10 pt-6">
+    <section className="mt-10 border-t border-black/10 pt-6">
       <h2 className="mb-5 text-sm uppercase tracking-wider text-foreground/50">
         {title}
       </h2>
@@ -275,7 +275,7 @@ export default function HomeAdmin() {
               projectsZh: { ...zh.projectsZh, [project.slug]: { ...copy, ...p } },
             });
           return (
-            <div key={project.slug} className="rounded-xl border border-white/10 p-4">
+            <div key={project.slug} className="rounded-xl border border-black/10 p-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <Field
                   label="Name"
@@ -339,7 +339,7 @@ export default function HomeAdmin() {
               ),
             });
           return (
-            <div key={i} className="rounded-xl border border-white/10 p-4">
+            <div key={i} className="rounded-xl border border-black/10 p-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <Field label="Period" rows={1} value={card.period} onChange={(v) => setCard({ period: v })} />
                 <Field label="时间" rows={1} value={zhCard.period} onChange={(v) => setZhCard({ period: v })} />
@@ -371,7 +371,7 @@ export default function HomeAdmin() {
               ),
             });
           return (
-            <div key={i} className="rounded-xl border border-white/10 p-4">
+            <div key={i} className="rounded-xl border border-black/10 p-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <Field label="Label" rows={1} value={item.label} onChange={(v) => setItem({ label: v })} />
                 <Field label="标签" rows={1} value={zhItem.label} onChange={(v) => setZhItem({ label: v })} />
@@ -425,7 +425,7 @@ export default function HomeAdmin() {
             type="file"
             accept="application/pdf"
             onChange={(e) => setPdf(e.target.files?.[0] ?? null)}
-            className="mt-2 block w-full text-sm text-foreground/70 file:mr-4 file:rounded-lg file:border-0 file:bg-card file:px-4 file:py-2 file:text-sm file:text-foreground hover:file:bg-white/10"
+            className="mt-2 block w-full text-sm text-foreground/70 file:mr-4 file:rounded-lg file:border-0 file:bg-card file:px-4 file:py-2 file:text-sm file:text-foreground hover:file:bg-black/10"
           />
         </label>
       </Section>
