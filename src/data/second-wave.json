@@ -319,5 +319,134 @@
         "postedUrl": ""
       }
     }
+  ],
+  "teaser": {
+    "date": "2027-01-02",
+    "text": "Four companies took two-thirds of all the venture money in the world in Q1 2026.\n\nEveryone else is building the same five apps.\n\nWriting up what this looks like from outside SF. Out Tuesday.",
+    "postedUrl": ""
+  },
+  "checklist": [
+    {
+      "id": "teaser",
+      "date": "2027-01-02",
+      "label": "Post the plain-text teaser on @RicaV42 (no images, no 'coming soon')",
+      "done": false
+    },
+    {
+      "id": "replies",
+      "date": "2027-01-04",
+      "label": "Reply under 1-2 big AI-funding posts with a line from chapter I",
+      "done": false
+    },
+    {
+      "id": "warm",
+      "date": "2027-01-04",
+      "label": "DM warm contacts (Jason Freedman, Craig Weiss): one personal line, no ask",
+      "done": false
+    },
+    {
+      "id": "outreach",
+      "date": "2027-01-04",
+      "label": "Run 'continue-outreach: Second Wave launch' to fill and send the outreach list",
+      "done": false
+    },
+    {
+      "id": "public",
+      "date": "2027-01-05",
+      "label": "07:00 switch the essay public, wait for 'live', check /second-wave",
+      "done": false
+    },
+    {
+      "id": "part1",
+      "date": "2027-01-05",
+      "label": "07:20 post part 1 with both images, reply with the chapter link, paste the URL",
+      "done": false
+    },
+    {
+      "id": "cited",
+      "date": "2027-01-05",
+      "label": "Send part 1 to the people it cites (tracker authors)",
+      "done": false
+    },
+    {
+      "id": "linkedin",
+      "date": "2027-01-05",
+      "label": "LinkedIn version of part 1, formal, no emoji",
+      "done": false
+    }
+  ],
+  "outreach": [
+    {
+      "name": "Nikolas Sapalidis",
+      "handle": "@NikolasSapa · nikolas.sapalidis@gmail.com",
+      "group": "warm",
+      "chapter": "chapter-1",
+      "draft": "Launched the essay I mentioned building toward: why the AI wave reaches builders outside SF late, from Athens to Auckland. Part 1 is here:",
+      "status": "todo"
+    },
+    {
+      "name": "Jason Freedman",
+      "handle": "",
+      "group": "warm",
+      "chapter": "chapter-1",
+      "draft": "Launching a 7-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
+      "status": "todo"
+    },
+    {
+      "name": "Craig Weiss",
+      "handle": "",
+      "group": "warm",
+      "chapter": "chapter-1",
+      "draft": "Launching a 7-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
+      "status": "todo"
+    },
+    {
+      "name": "Aryan Agarwal (AI Graveyard tracker)",
+      "handle": "",
+      "group": "cited",
+      "chapter": "chapter-1",
+      "draft": "I cited your AI shutdown tracker in part 1 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
+      "status": "todo"
+    },
+    {
+      "name": "Author of the AI wrapper revenue tracker (brandbakery)",
+      "handle": "",
+      "group": "cited",
+      "chapter": "chapter-1",
+      "draft": "I cited your wrapper revenue tracker in part 1 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
+      "status": "todo"
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "@garrytan",
+      "group": "sf",
+      "chapter": "chapter-2",
+      "draft": "Your point about the W25 batch and 95% AI-generated codebases anchors part 2 of my essay on why builders outside SF survive the crash:",
+      "status": "todo"
+    },
+    {
+      "name": "Diana Hu",
+      "handle": "",
+      "group": "sf",
+      "chapter": "chapter-3",
+      "draft": "Your Startup School episode on AI-native companies is in part 3 of my essay on what the second AI wave looks like from outside SF:",
+      "status": "todo"
+    },
+    {
+      "name": "Diogo Almeida (TypeSafe)",
+      "handle": "",
+      "group": "cited",
+      "chapter": "chapter-6",
+      "draft": "Jev is my main early sign in part 6 of my essay, on models that work on meaning instead of tokens. Would value your read:",
+      "status": "todo"
+    },
+    {
+      "name": "Dinos Papargyriou",
+      "handle": "@deepdinos",
+      "group": "sf",
+      "chapter": "chapter-5",
+      "draft": "Part 5 of my essay is about the gap you're closing for Greeks in SF: outside SF, your feed is your city.",
+      "status": "todo"
+    }
   ]
 }
