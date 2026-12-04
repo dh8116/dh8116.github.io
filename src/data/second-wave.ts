@@ -13,8 +13,21 @@ export type EssayChapter = {
   blocks: EssayBlock[];
   x?: XPost;
 };
+export type ChecklistItem = { id: string; date: string; label: string; done: boolean };
+export type OutreachRow = {
+  name: string;
+  handle: string;
+  // warm: already know me · cited: named in a chapter · sf: SF amplifiers.
+  group: string;
+  chapter: string;
+  draft: string;
+  status: string;
+};
 export type Essay = {
   published: boolean;
+  teaser: { date: string; text: string; postedUrl: string };
+  checklist: ChecklistItem[];
+  outreach: OutreachRow[];
   title: string;
   subtitle: string;
   date: string;
