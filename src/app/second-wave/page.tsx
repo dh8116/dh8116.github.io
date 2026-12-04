@@ -6,6 +6,8 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: `${essay.title} — ${site.name}`,
   description: essay.subtitle,
+  // Unlisted until every chapter is written; then this line comes out.
+  robots: "noindex, nofollow",
   openGraph: {
     type: "article",
     title: essay.title,
