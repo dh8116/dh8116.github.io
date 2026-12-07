@@ -68,6 +68,14 @@
     {
       "label": "Progress (Fifty Years): Justin Kan on the Coming Backlash Against Silicon Valley",
       "url": "https://www.youtube.com/watch?v=Tgu09luvHHw"
+    },
+    {
+      "label": "Gravity, AI tool and agent shutdown tracker: data.csv (CC BY 4.0), counted 13 Nov 2026",
+      "url": "https://gravity.fast/data/ai-tool-shutdown-tracker/data.csv"
+    },
+    {
+      "label": "Silicon Valley Investclub: TypeSafe AI raises $870 million at a $7.5 billion valuation",
+      "url": "https://siliconvalleyinvestclub.com/2026/10/09/typesafe-ai-raises-870-million-at-a-7-5-billion-valuation/"
     }
   ],
   "chapters": [
@@ -111,7 +119,7 @@
         {
           "headline": "The platform ships your feature for free.",
           "paragraphs": [
-            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025, with a median life of 14 months. Of 23 well-funded AI wrapper startups, only two say they make a profit."
+            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One public tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025. Read the rows and 12 of the 18 are big companies retiring their own products. The six startups that died or pivoted sat in crowded spaces: an assistant, a coding agent, developer search, an audio app, a workflow tool, a model-comparison app. Ollie's founder said they \"couldn't keep up\" with newer rivals. It's a small, hand-checked list, but the pattern is the one this chapter describes. Of 23 well-funded AI wrapper startups, only two say they make a profit."
           ]
         },
         {
@@ -296,6 +304,12 @@
           "headline": "There are early signs.",
           "paragraphs": [
             "TypeSafe's Jev, released in September 2026, returns typed decisions in one parallel pass instead of generating text, trained with a method they call Reinforcement Learning for Calibrated Decisions. Meta's Large Concept Models predict whole sentence-level ideas. The Byte Latent Transformer groups bytes into patches. Yann LeCun's JEPA predicts in a space of meaning. None of them is the whole picture yet."
+          ]
+        },
+        {
+          "headline": "The money already believes it.",
+          "paragraphs": [
+            "Jev's founder, Diogo Almeida, worked on the research behind ChatGPT at OpenAI. TypeSafe says Jev answers in 70 to 500 milliseconds, where frontier LLMs take seconds to minutes, and that on its own workflow tests it ran 194 times faster and 445 times cheaper. Those are the company's numbers, on tests its own team built, and it says so itself. In October, a16z led an $870 million Series A in TypeSafe at a $7.5 billion valuation, less than a month after its seed round. Investors are betting on decision models. Whether they beat text models on everyday work is still an open question, and an easy one for anyone to test."
           ]
         },
         {

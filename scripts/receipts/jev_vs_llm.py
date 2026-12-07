@@ -122,13 +122,18 @@ def main():
     out = {"task": f"Banking77 test, {N} random rows, seed {SEED}, 77 labels", "run_at": time.strftime("%Y-%m-%d %H:%M"),
            "summary": {}, "rows": []}
     jev, llm = [], []
+    # Without a TypeSafe key, run the LLM side alone and add Jev later.
+    use_jev = bool(os.environ.get("TYPESAFE_API_KEY"))
     for i, (text, g) in enumerate(data):
-        jev.append(ask_jev(text, labels))
+        if use_jev:
+            jev.append(ask_jev(text, labels))
         llm.append(ask_llm(text, labels))
-        out["rows"].append({"text": text, "gold": g, "jev": jev[-1], "llm": llm[-1]})
+        out["rows"].append({"text": text, "gold": g, "jev": jev[-1] if use_jev else None, "llm": llm[-1]})
         if (i + 1) % 20 == 0:
             print(f"{i + 1}/{N}")
-    out["summary"] = {"jev": summarise("jev", jev, gold), "llm": summarise("llm", llm, gold)}
+    out["summary"] = {"llm": summarise("llm", llm, gold)}
+    if use_jev:
+        out["summary"]["jev"] = summarise("jev", jev, gold)
     OUT.write_text(json.dumps(out, indent=1))
     for k, s in out["summary"].items():
         print(f"\n{k} ({s['model']}): accuracy {s['accuracy']:.1%}, parse failures {s['parse_failures']}, "
