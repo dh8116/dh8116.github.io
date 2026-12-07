@@ -60,6 +60,14 @@
     {
       "label": "GitHub, Octoverse 2025",
       "url": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/"
+    },
+    {
+      "label": "Triton kernels: fused cross-entropy and other kernels, code and T4 benchmarks",
+      "url": "https://github.com/dh8116/triton-kernels"
+    },
+    {
+      "label": "Progress (Fifty Years): Justin Kan on the Coming Backlash Against Silicon Valley",
+      "url": "https://www.youtube.com/watch?v=Tgu09luvHHw"
     }
   ],
   "chapters": [
@@ -128,13 +136,13 @@
         {
           "headline": "Building got cheap.",
           "paragraphs": [
-            "Agents now write most of the code. Garry Tan says a quarter of YC's Winter 2025 batch had codebases that were 95% AI-generated. Retell reached $100 million a year in revenue on a $4.6 million seed and is profitable. A product that needed a team of ten in 2023 now needs one person who knows how to direct agents."
+            "Agents now write most of the code. Garry Tan says a quarter of YC's Winter 2025 batch had codebases that were 95% AI-generated. Retell reached $100 million a year in revenue on a $4.6 million seed and is profitable. A product that needed a team of ten in 2023 now needs one person who knows how to direct agents. That's true for the first version. Reliability, support and the trust big customers want still take people, and that's where most small teams get stuck."
           ]
         },
         {
           "headline": "Compute is rentable.",
           "paragraphs": [
-            "You don't need a server room. Anyone can rent a GPU by the hour. Every kernel I've written ran on a free Colab T4 or a few dollars on Modal. The hardware gap is shrinking into a know-how gap: which machine to rent, which tools to use, how to set them up, how to prompt them."
+            "You don't need a server room. Anyone can rent a GPU by the hour. Every kernel I've written ran on a free Colab T4 or a few dollars on Modal. My fused cross-entropy kernel runs in 15.9 ms where PyTorch takes 24.0 ms, with 1.67x less memory, on that free T4. The code and the numbers are public, so you can rerun them. The hardware gap is shrinking into a know-how gap: which machine to rent, which tools to use, how to set them up, how to prompt them."
           ]
         },
         {
@@ -250,7 +258,7 @@
           "headline": "Outside SF, your feed is your city.",
           "paragraphs": [
             "You find people through what you see online, and most of what you find is second tier: amateurs, course sellers, advice that misleads. My own posts reach New Zealand and Australian viewers first. The beginner advice I grew up on (copy one viral hook, plug brands that don't fit, auto-post trial reels) gets accounts shadowbanned. Tier-one builders never see that advice.",
-            "The feed is fixable. Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap. X closes the niche one. It takes effort most people won't spend, and that effort is the whole difference."
+            "The feed is fixable. Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap, and it may soon close more of it: Scott Phoenix, talking with Justin Kan, described an AI that reads 400 sources and tells you what's going on, instead of one algorithm choosing what you see. X closes the niche gap. It takes effort most people won't spend, and that effort is the whole difference."
           ]
         },
         {
@@ -311,32 +319,32 @@
         {
           "headline": "The crash, 2027.",
           "paragraphs": [
-            "1. More AI products shut down in 2027 than in 2026. Check: the public shutdown trackers.",
-            "2. At least half of today's funded AI dictation apps shut down, get sold or pivot by the end of 2027.",
-            "3. Classic AI edtech (flashcards, tutors, course apps) is the first category to see a wave of shutdowns."
+            "1. More AI products shut down in 2027 than in 2026. Check: the public shutdown trackers. (80%)",
+            "2. At least half of today's funded AI dictation apps shut down, get sold or pivot by the end of 2027. (55%)",
+            "3. Classic AI edtech (flashcards, tutors, course apps) is the first category to see a wave of shutdowns. (60%)"
           ]
         },
         {
           "headline": "The leaders, 2028.",
           "paragraphs": [
-            "4. ChatGPT is still huge but no longer clearly first in consumer AI. The Yahoo of this wave.",
-            "5. A company with fewer than 10 people reaches $100 million a year in revenue.",
-            "6. Entry-level jobs that turn specs into code shrink. Junior developer postings are lower in 2028 than in 2025."
+            "4. ChatGPT is still huge but no longer clearly first in consumer AI. The Yahoo of this wave. (40%)",
+            "5. A company with fewer than 10 people reaches $100 million a year in revenue. (35%)",
+            "6. Entry-level jobs that turn specs into code shrink. Junior developer postings are lower in 2028 than in 2025. (75%)"
           ]
         },
         {
           "headline": "The frontier, 2029.",
           "paragraphs": [
-            "7. A frontier lab ships a product built on a model that doesn't generate one token at a time.",
-            "8. The leading AI-first personal device isn't made by Apple."
+            "7. A frontier lab ships a product built on a model that doesn't generate one token at a time. (40%)",
+            "8. The leading AI-first personal device isn't made by Apple. (50%)"
           ]
         },
         {
           "headline": "The builders, 2029.",
           "paragraphs": [
-            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it.",
-            "10. A worldwide community for builders in every field, not just software developers, passes a million members.",
-            "I'll post a scorecard for these every year."
+            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it. (30%)",
+            "10. A worldwide community for builders in every field, not just software developers, passes a million members. (25%)",
+            "The number after each call is how sure I am. If I'm calibrated, about half of the 50% calls come true, so I expect to miss some. I'll post a scorecard for these every year."
           ]
         }
       ],
