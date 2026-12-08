@@ -76,6 +76,18 @@
     {
       "label": "Silicon Valley Investclub: TypeSafe AI raises $870 million at a $7.5 billion valuation",
       "url": "https://siliconvalleyinvestclub.com/2026/10/09/typesafe-ai-raises-870-million-at-a-7-5-billion-valuation/"
+    },
+    {
+      "label": "Plesner, Guzmán and Athalye, An Imperfect Verifier is Good Enough: Learning with Noisy Rewards (arXiv 2604.07666)",
+      "url": "https://arxiv.org/abs/2604.07666"
+    },
+    {
+      "label": "Egashira et al., Delay, Plateau, or Collapse: Evaluating the Impact of Systematic Verification Error on RLVR (arXiv 2605.02909)",
+      "url": "https://arxiv.org/abs/2605.02909"
+    },
+    {
+      "label": "Zhang, When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in RLVR (arXiv 2607.11022)",
+      "url": "https://arxiv.org/abs/2607.11022"
     }
   ],
   "chapters": [
@@ -315,7 +327,8 @@
         {
           "headline": "Small models per area, wired in.",
           "paragraphs": [
-            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. The RLVR research I'm doing with four others points the same way: reinforcement learning only scales as far as we can check the answers."
+            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. The RLVR research I'm doing with four others points the same way: reinforcement learning only scales as far as we can check the answers.",
+            "The papers that work builds on show why. On coding tasks, a checker that made random mistakes up to 20% of the time left training within about a point of a perfect one. On arithmetic, a checker that always accepted the same kinds of wrong answers caused anything from a plateau to a collapse, and the overall error rate didn't predict which. On a real leaky test suite, held-out scores moved by only 0.2 points, yet about half of the wrong programs the reward paid for were genuine bugs. How often a checker is wrong matters less than how it's wrong."
           ]
         }
       ],
