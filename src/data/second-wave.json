@@ -352,21 +352,21 @@
           "paragraphs": [
             "1. More AI products shut down in 2027 than in 2026. Check: the public shutdown trackers. (80%)",
             "2. At least half of today's funded AI dictation apps shut down, get sold or pivot by the end of 2027. (55%)",
-            "3. Classic AI edtech (flashcards, tutors, course apps) is the first category to see a wave of shutdowns. (60%)"
+            "3. Most of today's AI edtech apps that only wrap a chatbot (flashcards, tutors, course apps) shut down, get sold or pivot by the end of 2027, and AI education gets rebuilt around doing. (75%)"
           ]
         },
         {
           "headline": "The leaders, 2028.",
           "paragraphs": [
-            "4. ChatGPT is still huge but no longer clearly first in consumer AI. The Yahoo of this wave. (40%)",
-            "5. A company with fewer than 10 people reaches $100 million a year in revenue. (35%)",
-            "6. Entry-level jobs that turn specs into code shrink. Junior developer postings are lower in 2028 than in 2025. (75%)"
+            "4. ChatGPT is still the default for everyday conversation, but no longer leads in business use, developer use or revenue. The Yahoo of this wave. (60%)",
+            "5. The share of companies making several million dollars a year with fewer than 10 people at least doubles from 2025 to 2028. (75%)",
+            "6. Junior and general full-stack developer postings fall close to zero by 2028, and nine in ten developer jobs ask for senior experience. (55%)"
           ]
         },
         {
           "headline": "The frontier, 2029.",
           "paragraphs": [
-            "7. A frontier lab ships a product built on a model that doesn't generate one token at a time. (40%)",
+            "7. A frontier lab ships a product built, as its main model, on a model that doesn't generate one token at a time. (60%)",
             "8. The leading AI-first personal device isn't made by Apple. (50%)"
           ]
         },
