@@ -283,5 +283,18 @@
     ],
     "image": "/blog/triton-fused-flash-attention-backward-benchmark.png",
     "imageAlt": "Two charts for flash attention forward plus backward on a Tesla T4, B=4, H=8, D=64, fp16. Left, time in ms on a log scale against sequence length 512 to 4096, mean of two runs, with points dropped where the runs disagreed by more than 5%: on Triton 3.1.0 the one-kernel backward (solid blue) rises from about 1.4 ms to 75 ms and sits above both torch SDPA on torch 2.5.1 (orange, about 0.9 ms at 512, 3.4 at 1024, 47 at 4096) and week 10's three-kernel backward (dashed blue, about 0.6 ms at 512, 8.9 at 2048, 35 at 4096); on Triton 3.8.0 both lines are far higher, the one-kernel version from about 9.6 ms to 590 ms and the three-kernel version from about 30 ms to 1,900 ms. Right, bars of peak memory above the inputs for one forward plus backward at N=4096 on Triton 3.1.0: three kernels 65.0 MiB, one kernel 96.5 MiB, SDPA 113.0 MiB."
+  },
+  {
+    "slug": "specialists-end-up-in-one-model",
+    "title": "Specialists Still Win. They Just End Up in One Model.",
+    "date": "2026-12-08",
+    "excerpt": "In August I said the future is specialist models. Post-training went half that way: with MOPD, specialists are trained per field, then distilled into one student model.",
+    "paragraphs": [
+      "In August I wrote that LLMs are dead and the future is small models built deep in one field, with a big model there just to wire them up (https://dh8116.github.io/blog/small-models-are-the-future). Three months later, post-training went half that way. The recipe several big labs now use, MOPD (multi-teacher on-policy distillation, first used in Xiaomi's MiMo-V2-Flash), starts where I said: train a separate specialist for each field, like maths, instruction following and software engineering, each with its own RL.",
+      "But the specialists don't stay separate. They become teachers. One student model writes its own answers, each answer goes to the teacher for its field, and the student is pushed, token by token, towards what that teacher would have written. In the paper, the student keeps nearly all of every teacher's skill and beats training all fields in one mixed RL run (0.937 vs 0.882 on their normalised score, Qwen3-30B-A3B). Nathan Lambert's latest talk calls it the 2026 recipe, and says DeepSeek V4 and Nemotron 3 Ultra use it too.",
+      "So I was right that depth comes from specialists, and wrong about where they live. Specialists are now a training stage, not the product. There's a catch: when the paper swapped in a stronger maths teacher from a different base model, training collapsed, so teachers have to start from the same model as the student. For small teams that's good news. You can build one specialist at a time, in parallel, and merge them later.",
+      "It also makes my own research more relevant. Every teacher is trained with RL against an automatic checker, so if the checker is wrong in the same way every time, the teacher learns that mistake and hands it to the student. That's what our paper studies: when a reward checker's errors are persistent instead of random, does RL training just slow down, or collapse?",
+      "I'm Richael. I'm doing RLVR research with a team of five and building Soulor. If you're interested, check out my website or follow for more. Thanks for reading!"
+    ]
   }
 ]
