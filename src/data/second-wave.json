@@ -315,7 +315,7 @@
         {
           "headline": "Small models per area, wired in.",
           "paragraphs": [
-            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. My own RLVR research points the same way: reinforcement learning only scales as far as we can check the answers."
+            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. The RLVR research I'm doing with four others points the same way: reinforcement learning only scales as far as we can check the answers."
           ]
         }
       ],
