@@ -197,12 +197,40 @@ function CopyButton({ text, label }: { text: string; label: string }) {
   );
 }
 
+const DRAFT_KEY = "admin:essay-draft";
+
+function readDraft(): { base: string; draft: Essay } | null {
+  try {
+    const raw = window.localStorage.getItem(DRAFT_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeDraft(value: { base: string; draft: Essay }) {
+  try {
+    window.localStorage.setItem(DRAFT_KEY, JSON.stringify(value));
+  } catch {
+    /* storage full or blocked; the edit still lives on the page */
+  }
+}
+
+function clearDraft() {
+  try {
+    window.localStorage.removeItem(DRAFT_KEY);
+  } catch {
+    /* nothing to clean up */
+  }
+}
+
 export default function EssayAdmin() {
   const { token } = useAdminSession();
   const { state, publish, reset } = usePublish();
   const [essay, setEssay] = useState<Essay | null>(null);
   const [loaded, setLoaded] = useState("");
   const [problem, setProblem] = useState("");
+  const [notice, setNotice] = useState("");
   const [tab, setTab] = useState<Tab>("launch");
   // The X images are rebuilt on every deploy, so skip the browser's cached copy.
   const [imageVersion] = useState(() => Date.now());
@@ -213,8 +241,18 @@ export default function EssayAdmin() {
       try {
         const data = await readJson<Essay>(token, ESSAY_PATH);
         if (cancelled) return;
-        setEssay(data);
-        setLoaded(JSON.stringify(data));
+        const base = JSON.stringify(data);
+        const kept = readDraft();
+        // Only restore edits made on top of what is on main now; a draft based
+        // on an older copy would quietly undo whatever changed since.
+        if (kept && kept.base === base) {
+          setEssay(kept.draft);
+          setNotice("Restored your unsaved edits from last time.");
+        } else {
+          if (kept) clearDraft();
+          setEssay(data);
+        }
+        setLoaded(base);
       } catch (e) {
         if (!cancelled) setProblem(`Could not load the essay: ${String(e)}`);
       }
@@ -223,6 +261,14 @@ export default function EssayAdmin() {
       cancelled = true;
     };
   }, [token]);
+
+  // Unsaved edits live in this browser until they are published, so having to
+  // sign in again (which leaves the page) does not throw them away.
+  useEffect(() => {
+    if (!essay || !loaded) return;
+    if (JSON.stringify(essay) === loaded) clearDraft();
+    else writeDraft({ base: loaded, draft: essay });
+  }, [essay, loaded]);
 
   const busy = state.phase === "saving" || state.phase === "deploying";
 
@@ -269,6 +315,22 @@ export default function EssayAdmin() {
           </button>
         ))}
       </nav>
+
+      {notice && (
+        <p className="mb-6 flex items-center justify-between gap-3 rounded-lg border border-black/10 bg-card px-3 py-2 text-sm text-zinc-500">
+          {notice}
+          <button
+            onClick={() => {
+              clearDraft();
+              setEssay(JSON.parse(loaded) as Essay);
+              setNotice("");
+            }}
+            className="rounded-full border border-black/15 px-3 py-1 text-xs font-semibold"
+          >
+            Discard
+          </button>
+        </p>
+      )}
 
       {tab === "text" && <TextEditor essay={essay} onChange={setEssay} />}
 

@@ -28,6 +28,54 @@ export const AUTH_ORIGIN = "https://dh8116-auth.vercel.app";
 export const ALLOWED_LOGIN = OWNER;
 
 export const TOKEN_KEY = "admin:gh-token";
+export const REFRESH_KEY = "admin:gh-refresh";
+
+// The sign-in is a GitHub App, whose user tokens expire after about 8 hours.
+// Pages hold on to the token they were given at load, so a long edit session
+// ends in a 401 on Save. Instead, a 401 trades the stored refresh token for a
+// new pair (through the proxy, which has the secret) and retries once. GitHub
+// rotates the refresh token on every use, so concurrent 401s share one trade,
+// and `renewed` maps each stale token to its replacement so callers still
+// holding the old one go straight to the new one.
+const renewed = new Map<string, string>();
+let renewing: Promise<string | null> | null = null;
+
+export function currentToken(token: string): string {
+  let t = token;
+  while (renewed.has(t)) t = renewed.get(t) as string;
+  return t;
+}
+
+function renew(stale: string): Promise<string | null> {
+  renewing ??= (async () => {
+    try {
+      const refresh = window.localStorage.getItem(REFRESH_KEY);
+      if (!refresh) return null;
+      const res = await fetch(`${AUTH_ORIGIN}/api/refresh`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ refresh }),
+      });
+      if (!res.ok) {
+        // A refresh token that failed once will fail again.
+        if (res.status === 401 || res.status === 403) window.localStorage.removeItem(REFRESH_KEY);
+        return null;
+      }
+      const body = (await res.json()) as { token: string; refresh: string };
+      window.localStorage.setItem(TOKEN_KEY, body.token);
+      if (body.refresh) window.localStorage.setItem(REFRESH_KEY, body.refresh);
+      return body.token;
+    } catch {
+      return null;
+    } finally {
+      renewing = null;
+    }
+  })();
+  return renewing.then((fresh) => {
+    if (fresh && fresh !== stale) renewed.set(stale, fresh);
+    return fresh;
+  });
+}
 
 export type Identity = { login: string; canPush: boolean };
 
@@ -41,8 +89,10 @@ export type DeployRun = {
 async function gh<T>(
   token: string,
   path: string,
-  init?: { method?: string; body?: unknown }
+  init?: { method?: string; body?: unknown },
+  retried = false
 ): Promise<T> {
+  token = currentToken(token);
   const res = await fetch(`${API}${path}`, {
     method: init?.method ?? "GET",
     headers: {
@@ -54,6 +104,11 @@ async function gh<T>(
     body: init?.body ? JSON.stringify(init.body) : undefined,
   });
 
+  if (res.status === 401 && !retried) {
+    const fresh = await renew(token);
+    if (fresh) return gh<T>(fresh, path, init, true);
+  }
+
   if (!res.ok) {
     // GitHub's error bodies are JSON with a `message`, except when they aren't
     // (rate limiting can return HTML), so fall back to the status line.
@@ -64,7 +119,8 @@ async function gh<T>(
     } catch {
       /* keep the status line */
     }
-    if (res.status === 401) throw new Error("Token rejected — it may have expired.");
+    if (res.status === 401)
+      throw new Error("Your sign-in expired. Sign out and back in; unsaved essay edits are kept.");
     if (res.status === 403) throw new Error(`Token lacks permission: ${detail}`);
     if (res.status === 409)
       throw new Error("The repo moved on since you loaded this. Reload and redo the edit.");

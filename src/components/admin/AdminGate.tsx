@@ -17,7 +17,9 @@ import { createContext, useCallback, useContext, useEffect, useState } from "rea
 import {
   ALLOWED_LOGIN,
   AUTH_ORIGIN,
+  REFRESH_KEY,
   TOKEN_KEY,
+  currentToken,
   verifyIdentity,
   type Identity,
 } from "@/lib/github";
@@ -86,6 +88,7 @@ export default function AdminGate({ children }: { children: React.ReactNode }) {
   const signOut = useCallback(() => {
     try {
       window.localStorage.removeItem(TOKEN_KEY);
+      window.localStorage.removeItem(REFRESH_KEY);
     } catch {
       /* the in-memory sign-out below is what matters */
     }
@@ -138,6 +141,8 @@ export default function AdminGate({ children }: { children: React.ReactNode }) {
           failure = hash.get("error") as string;
         } else {
           token = hash?.get("token") ?? null;
+          const refresh = hash?.get("refresh");
+          if (refresh) writeStored(REFRESH_KEY, refresh);
         }
         try {
           window.sessionStorage.removeItem(STATE_KEY);
@@ -153,6 +158,9 @@ export default function AdminGate({ children }: { children: React.ReactNode }) {
         : Promise.resolve(null));
 
       if (cancelled) return;
+
+      // verifyIdentity renews an expired token on its own; keep the new one.
+      if (token) token = currentToken(token);
 
       if (token && identity?.canPush && identity.login.toLowerCase() === ALLOWED_LOGIN) {
         writeStored(TOKEN_KEY, token);
