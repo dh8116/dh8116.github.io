@@ -118,7 +118,7 @@
     {
       "id": "chapter-1",
       "label": "I",
-      "title": "The first wave is breaking",
+      "title": "The claim: what the second wave is",
       "blocks": [
         {
           "headline": "The money has already chosen.",
@@ -155,7 +155,7 @@
     {
       "id": "chapter-2",
       "label": "II",
-      "title": "Why builders survive the crash",
+      "title": "What I saw: six months inside the first wave, ending in a shutdown",
       "blocks": [
         {
           "headline": "Building got cheap.",
@@ -191,7 +191,7 @@
     {
       "id": "chapter-3",
       "label": "III",
-      "title": "The second wave belongs to new workflows",
+      "title": "Why the first wave stops: same categories, same architecture",
       "blocks": [
         {
           "headline": "Ideas from your job are the ones everyone has.",
@@ -227,7 +227,7 @@
     {
       "id": "chapter-4",
       "label": "IV",
-      "title": "Learning flips",
+      "title": "What changes: where people build, what they build, who funds it",
       "blocks": [
         {
           "headline": "Chatbots can make studying worse.",
@@ -263,7 +263,7 @@
     {
       "id": "chapter-5",
       "label": "V",
-      "title": "The real gap: feeds, people, mindset",
+      "title": "Who loses: the Yahoo call",
       "blocks": [
         {
           "headline": "Money stays central. Building doesn't.",
@@ -302,7 +302,7 @@
     {
       "id": "chapter-6",
       "label": "VI",
-      "title": "Meaning, not tokens",
+      "title": "What to do if you're outside SF",
       "blocks": [
         {
           "headline": "Today's models write one token at a time.",
@@ -345,7 +345,7 @@
     {
       "id": "chapter-7",
       "label": "VII",
-      "title": "Ten calls for 2027 to 2029",
+      "title": "Predictions with percentages",
       "blocks": [
         {
           "headline": "The crash, 2027.",
