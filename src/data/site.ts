@@ -41,6 +41,10 @@ export type AboutCard = {
 
 export const aboutCards: AboutCard[] = raw.aboutCards;
 
+export type TimelineItem = { date: string; title: string; detail: string };
+
+export const timeline: TimelineItem[] = raw.timeline;
+
 export const skills: string[] = raw.skills;
 
 export type CurrentlyItem = {

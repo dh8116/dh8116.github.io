@@ -1,37 +1,36 @@
 {
   "hello-world": {
     "title": "你好，世界",
-    "excerpt": "把这个站点建起来，用来放我的项目和写的东西。",
+    "excerpt": "欢迎来到我的博客。",
     "paragraphs": [
-      "嗨，我是 Richael——这里是我放正在做的东西、以及边做边写下的想法的地方，省得它们一直散在笔记和写了一半的文档里。",
-      "内容会比较杂：数学建模、AI 工具、我当下正扎进去的项目，大概还会有一些跑题的东西。"
+      "嗨，我是 Richael。欢迎来到我的博客，我在这里写我的项目和想法。"
     ]
   },
   "what-is-soulor-ai": {
-    "title": "Soulor AI 是什么",
-    "excerpt": "Soulor AI 是一个陪伴与社交模拟平台——不只是一个聊天搭子，而是一个建立关系、也排练关系的地方。",
+    "title": "Soulor 是什么",
+    "excerpt": "一个从不同视角解读社交情境、在艰难的对话发生之前先排练的应用。",
     "paragraphs": [
-      "Soulor AI 是一个陪伴与社交模拟平台——不只是一个聊天搭子，而是一个建立关系、也排练关系的地方。",
-      "陪伴的那一半会记住你：你的名字、你的心情、反复出现的梗、你生活里的人——自然地、不用你提醒就浮出来。每个角色都有自己的性格和形象，关系会随着好感、信任和亲密度的累积，走过从陌生人到灵魂伴侣的五个阶段。",
-      "模拟的那一半更实用：Simulate 模式让你和完全自定义的角色（名字、性格、背景故事）对戏；Storytelling 模式把一件真实处境同时交给 7 个不同的 AI 视角——可以用来排练一场难开口的对话，或者单纯看看自己漏掉的角度。再加上带实时动画面孔的语音／视频通话、用于情绪检查的 Support 模式，以及一层 wellness 功能（写日记、习惯打卡、引导呼吸），整体是照着每天都能用来做的，而不是一次性的噱头。",
-      "可用的版本在 soulor.app。"
+      "Soulor 帮你从多个视角解读社交情境，并通过模拟对方来排练艰难的对话。",
+      "描述发生了什么，七个视角会分别解读，并按证据排序，让你看到自己漏掉的角度。然后和模拟人设练习这场对话，结束时得到评分和建议。另外还有了解上下文的教练和陪伴角色。;)",
+      "已上线：https://soulor.app。",
+      "2026 年 12 月更新。这篇文章七月的第一版把 Soulor 描述成一个陪伴应用。"
     ]
   },
   "writing-my-first-gpu-kernel": {
     "title": "写下我的第一个 GPU Kernel",
-    "excerpt": "今天跟着官方教程写完了第一个 Triton kernel（向量加法）。正确性没问题，在 T4 上的吞吐几乎和 PyTorch 完全一致。",
+    "excerpt": "我的第一个 Triton kernel：向量加法。结果正确，在 T4 上和 PyTorch 差不多。",
     "paragraphs": [
-      "今天跟着官方教程写完了第一个 Triton kernel（向量加法）。正确性确认无误（与 PyTorch 的最大差值 = 0.0），在 T4 GPU 上的吞吐也几乎和 PyTorch 完全重合。",
-      "下一个：一个真正有空间超过基线的 kernel（softmax）。"
+      "今天跟着官方教程写完了我的第一个 Triton kernel（向量加法）。结果正确，在 T4 GPU 上的吞吐几乎和 PyTorch 完全一致。",
+      "下一个：softmax，那里才真正有超过基线的空间。"
     ],
     "imageAlt": "折线图，比较 Triton 与 PyTorch 在 10^4 到 10^8 个元素的向量规模上的吞吐（GB/s），两条线基本重合，并在 240 GB/s 附近趋于平缓。"
   },
   "fused-softmax-kernel": {
     "title": "在 Triton 里融合 Softmax",
-    "excerpt": "朴素 softmax 要在内存上走三趟——融成一趟后从约 55 GB/s 提到约 230 GB/s，快了 4 倍，而且比 PyTorch 自己的 kernel 更稳。",
+    "excerpt": "独立的 softmax 要读三次内存，一趟做完能快 4 倍。",
     "paragraphs": [
-      "本周中段的第二个 kernel：融合 softmax。朴素 softmax 需要在内存上走三趟（求最大值、exp 加求和、做除法）——融成一趟后从约 55 GB/s 提到约 230 GB/s，快了 4 倍。",
-      "Triton 这条线在不同 block size 下也比 PyTorch 更紧、更稳定。",
+      "第 2 个 kernel：融合 softmax。独立的 softmax 需要在内存上走三趟（求最大值、exp 加求和、做除法）。融成一趟后从约 55 GB/s 提到约 230 GB/s，大约 4 倍。",
+      "和 PyTorch 自己的 softmax 相比：Triton 是 225-230 GB/s，PyTorch 在 210 到 245 之间。",
       "下一个：flash attention。"
     ],
     "imageAlt": "折线图，比较 Triton、PyTorch 和朴素 softmax 在约 250 到约 12500 列宽下的吞吐（GB/s）。Triton 稳定在 225–230 GB/s 的窄带内，Torch 在 210–245 GB/s 之间波动并有几次下陷，朴素 softmax 一直平在 50–60 GB/s。"

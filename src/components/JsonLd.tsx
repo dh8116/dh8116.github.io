@@ -33,7 +33,13 @@ export function personSchema() {
       "@type": "Place",
       name: site.location,
     },
-    sameAs: [site.github.replace(/\/$/, ""), site.x],
+    sameAs: [
+      site.github.replace(/\/$/, ""),
+      site.x,
+      site.linkedin,
+      site.tiktok,
+      site.instagram,
+    ],
     knowsAbout: [
       "GPU kernels",
       "Triton",

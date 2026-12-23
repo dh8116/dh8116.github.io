@@ -9,10 +9,12 @@ import {
   projects,
   aboutCards,
   skills,
+  timeline,
   currentlyLearning,
   type AboutCard,
   type CurrentlyItem,
   type Project,
+  type TimelineItem,
 } from "./site";
 import {
   siteZh,
@@ -20,6 +22,7 @@ import {
   projectStatusZh,
   aboutCardsZh,
   skillsZh,
+  timelineZh,
   currentlyLearningZh,
 } from "./site.zh";
 import { posts, type Post } from "./posts";
@@ -57,6 +60,10 @@ export function getStatusLabel(
 
 export function getAboutCards(lang: Lang): AboutCard[] {
   return lang === "zh" ? aboutCardsZh : aboutCards;
+}
+
+export function getTimeline(lang: Lang): TimelineItem[] {
+  return lang === "zh" ? timelineZh : timeline;
 }
 
 export function getSkills(lang: Lang): string[] {

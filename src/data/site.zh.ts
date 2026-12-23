@@ -5,7 +5,7 @@
 // The copy itself lives in site.zh.json — see site.ts for why.
 
 import raw from "./site.zh.json";
-import type { AboutCard, CurrentlyItem, Project } from "./site";
+import type { AboutCard, CurrentlyItem, Project, TimelineItem } from "./site";
 
 export const siteZh = raw.siteZh;
 
@@ -17,6 +17,8 @@ type ProjectCopy = { description: string; tags: string[] };
 export const projectsZh: Record<string, ProjectCopy> = raw.projectsZh;
 
 export const aboutCardsZh: AboutCard[] = raw.aboutCardsZh;
+
+export const timelineZh: TimelineItem[] = raw.timelineZh;
 
 export const skillsZh: string[] = raw.skillsZh;
 

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: `${site.name} (dh8116)`,
     images: [site.avatar],
   },
-  twitter: { card: "summary", creator: "@RicaV42" },
+  twitter: { card: "summary", creator: "@ricv_build" },
   alternates: alternates("/", "en"),
 };
 

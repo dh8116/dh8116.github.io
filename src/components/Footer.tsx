@@ -34,6 +34,22 @@ export default function Footer() {
             LinkedIn
           </a>
           <a
+            href={site.tiktok}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-zinc-50"
+          >
+            TikTok
+          </a>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-zinc-50"
+          >
+            Instagram
+          </a>
+          <a
             href={site.coffee}
             target="_blank"
             rel="noopener noreferrer"

@@ -3,22 +3,21 @@
     "slug": "hello-world",
     "title": "Hello, world",
     "date": "2026-07-25",
-    "excerpt": "Starting this site as a place to put my projects and writing.",
+    "excerpt": "Welcome to my blogs.",
     "paragraphs": [
-      "Hi, I'm Richael — this is a spot for me to put what I'm working on and write down thoughts as I go, instead of letting them stay scattered across notes and half-finished docs.",
-      "Expect a mix of things here: math modelling, AI tools, whatever project I'm currently deep in, and probably some tangents too."
+      "Hi, I'm Richael. Welcome to my blogs, where I write about my projects and my thoughts."
     ]
   },
   {
     "slug": "what-is-soulor-ai",
-    "title": "What Is Soulor AI",
+    "title": "What is Soulor",
     "date": "2026-07-25",
-    "excerpt": "Soulor AI is a companion and social simulation platform — not just a chat buddy, but a space to build relationships and rehearse them.",
+    "excerpt": "An app to read social situations from different perspectives and rehearse hard conversations before you have them.",
     "paragraphs": [
-      "Soulor AI is a companion and social simulation platform — not just a chat buddy, but a space to build relationships and rehearse them.",
-      "The companion side remembers you: your name, your mood, running jokes, the people in your life — surfaced naturally, unprompted. Each companion has its own personality and avatar, and the relationship evolves through five stages, from Stranger to Soulmate, as affection, trust, and intimacy build over time.",
-      "The simulation side is further useful: Simulate mode lets you roleplay with fully custom agents (name, personality, backstory), and Storytelling mode takes one real situation and runs it through 7 different AI perspectives simultaneously — useful for rehearsing a hard conversation or just seeing an angle you missed. Voice/video calls with a live animated face, a Support mode for emotional check-ins, and a wellness layer (journaling, habits, guided breathing) round it into something built for daily use, not a one-off gimmick.",
-      "A working version is available at soulor.app."
+      "Soulor helps you read social situations from multiple perspectives, and rehearse hard conversations by simulating the other person.",
+      "Describe what happened, and seven perspectives read it separately, ranked by evidence, so you can see what angle you missed. Then practise the conversation with a simulated persona, get a score and suggestions at the end. There are also context-aware coaches and companions aside. ;)",
+      "It's live at https://soulor.app.",
+      "Updated December 2026. The first version of this post, from July, described Soulor as a companion app."
     ]
   },
   {
@@ -26,10 +25,10 @@
     "category": "kernel",
     "title": "Writing My First GPU Kernel",
     "date": "2026-07-26",
-    "excerpt": "Built my first Triton kernel today (vector add), following the official tutorial. Correctness confirmed, and it matches PyTorch's throughput almost exactly on a T4 GPU.",
+    "excerpt": "My first Triton kernel, vector add. Correct, and similar to PyTorch on a T4.",
     "paragraphs": [
-      "Built my first Triton kernel today (vector add), following the official tutorial. Correctness confirmed (max diff = 0.0 vs PyTorch), and it matches PyTorch's throughput almost exactly on a T4 GPU.",
-      "Next: a kernel where there's actual room to beat the baseline (softmax)."
+      "Built my first Triton kernel today (vector add), following the official tutorial. It's correct, and matches PyTorch's throughput almost exactly on a T4 GPU.",
+      "Next up: softmax, where there's actual room to pass the baseline."
     ],
     "image": "/blog/triton-vector-add-benchmark.png",
     "imageAlt": "Line chart comparing Triton and PyTorch throughput (GB/s) across vector sizes from 10^4 to 10^8 elements, showing the two lines closely overlapping and plateauing around 240 GB/s."
@@ -39,11 +38,11 @@
     "category": "kernel",
     "title": "Fused Softmax in Triton",
     "date": "2026-07-29",
-    "excerpt": "Naive softmax needs 3 passes over memory — fusing them into one pass takes it from ~55 GB/s to ~230 GB/s, a 4x jump, and holds a tighter line than PyTorch's own kernel.",
+    "excerpt": "Independent softmax reads memory 3 times, doing it in one pass goes 4x.",
     "paragraphs": [
-      "Mid-week 2nd kernel: fused softmax. Naive softmax needs 3 passes over memory (max, exp+sum, divide) — fusing into one pass takes it from ~55 GB/s to ~230 GB/s, a 4x jump.",
-      "Triton's line is also tighter and more consistent than PyTorch's across block sizes.",
-      "Next: flash attention."
+      "2nd kernel: fused softmax. Independent softmax needs 3 passes over memory (max, exp+sum, divide). Fusing them into one speeds up from ~55 GB/s to ~230 GB/s, about 4x.",
+      "Against PyTorch's own softmax: Triton's 225-230 GB/s against PyTorch's 210 and 245.",
+      "Next up: flash attention."
     ],
     "image": "/blog/triton-softmax-benchmark.png",
     "imageAlt": "Line chart comparing Triton, PyTorch, and naive softmax throughput (GB/s) across row widths from ~250 to ~12,500 columns. Triton holds a tight band around 225-230 GB/s, Torch fluctuates between 210-245 GB/s with several dips, and naive softmax stays flat around 50-60 GB/s."
