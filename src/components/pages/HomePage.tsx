@@ -5,6 +5,7 @@ import {
   getProjects,
   getAboutCards,
   getSkills,
+  getTimeline,
   getCurrentlyLearning,
   getPosts,
   getStatusLabel,
@@ -29,6 +30,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
   const projects = getProjects(lang);
   const aboutCards = getAboutCards(lang);
   const skills = getSkills(lang);
+  const timeline = getTimeline(lang);
   const currentlyLearning = getCurrentlyLearning(lang);
   const latestPosts = getPosts(lang).slice(0, 2);
 
@@ -100,6 +102,22 @@ export default function HomePage({ lang }: { lang: Lang }) {
               className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
             >
               LinkedIn
+            </a>
+            <a
+              href={site.tiktok}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+            >
+              TikTok
+            </a>
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+            >
+              Instagram
             </a>
             <a
               href={site.call}
@@ -237,6 +255,28 @@ export default function HomePage({ lang }: { lang: Lang }) {
               </div>
             ))}
           </div>
+        </section>
+      </FadeInSection>
+
+      <FadeInSection>
+        <section id="timeline" className="scroll-mt-24 py-16">
+          <SectionHeading lang={lang} heading={t.home.timeline} />
+          <ol className="mt-10 border-l border-black/10">
+            {timeline.map((item) => (
+              <li
+                key={`${item.date}-${item.title}`}
+                className="grid gap-1 pb-6 pl-6 last:pb-0 sm:grid-cols-[6rem_1fr] sm:gap-6"
+              >
+                <p className="text-sm text-zinc-500">{item.date}</p>
+                <p className="text-sm">
+                  <span className="font-semibold">{item.title}</span>
+                  {item.detail && (
+                    <span className="text-zinc-400"> · {item.detail}</span>
+                  )}
+                </p>
+              </li>
+            ))}
+          </ol>
         </section>
       </FadeInSection>
 

@@ -54,7 +54,7 @@ export default function PersonalDetailsCard({ lang }: { lang: Lang }) {
               rel="noopener noreferrer"
               className="text-brand-blue-light hover:underline"
             >
-              @RicaV42
+              @ricv_build
             </a>
           </dd>
         </div>
@@ -68,6 +68,32 @@ export default function PersonalDetailsCard({ lang }: { lang: Lang }) {
               className="text-brand-blue-light hover:underline"
             >
               richael-v
+            </a>
+          </dd>
+        </div>
+        <div className="flex justify-between gap-4">
+          <dt className="text-zinc-500">TikTok</dt>
+          <dd className="text-right">
+            <a
+              href={site.tiktok}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-blue-light hover:underline"
+            >
+              @ricav42
+            </a>
+          </dd>
+        </div>
+        <div className="flex justify-between gap-4">
+          <dt className="text-zinc-500">Instagram</dt>
+          <dd className="text-right">
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-blue-light hover:underline"
+            >
+              @ricav42
             </a>
           </dd>
         </div>

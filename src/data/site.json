@@ -3,40 +3,42 @@
     "name": "Richael",
     "firstName": "Richael",
     "lastName": "",
-    "tagline": "Building AI that remembers",
+    "tagline": "Build to unlock human potential.",
     "status": "AI & GPU Systems",
     "location": "Auckland, New Zealand",
-    "bio": "Year 11 student building GPU kernels, fine-tuned language models, and full-stack applications with real users, with a background in mathematics and modelling competitions.",
+    "bio": "I'm a 16 y.o student in New Zealand. I build apps, write about general insight/predictions, optimize kernels, and conduct RL research.",
     "email": "huangd6666@gmail.com",
     "github": "https://github.com/dh8116/",
-    "x": "https://x.com/RicaV42",
+    "x": "https://x.com/ricv_build",
     "avatar": "/avatar.jpeg",
     "linkedin": "https://www.linkedin.com/in/richael-v/",
     "call": "https://cal.com/dh-8116/chat",
-    "coffee": "https://buymeacoffee.com/ricav42"
+    "coffee": "https://buymeacoffee.com/ricav42",
+    "tiktok": "https://www.tiktok.com/@ricav42",
+    "instagram": "https://www.instagram.com/ricav42/"
   },
   "projects": [
     {
       "slug": "soulor-ai",
       "name": "Soulor AI",
-      "description": "Soulor helps troubled individuals and businesses improve soft skills by multi-perspective social situation analysis, evidence-based judgments, conversation simulations with persona, analyses and scored reports, and coaches and companions with full context. Live in six languages with 15 users; billing and a team plan are live.",
+      "description": "Practise hard conversations before you have them. Soulor gives multiple readings of a situation, helps rehearse them with a persona, then scores and analyses.",
       "tags": [
-        "Cross-Mode Engine",
-        "Relationship Staging",
-        "Bias Adaptation",
-        "Stateful Sampling"
+        "Seven perspectives",
+        "Persona simulation",
+        "Scored rehearsal",
+        "Multi-provider gateway"
       ],
       "url": "https://soulor.app/"
     },
     {
       "slug": "vnportal",
       "name": "VNportal",
-      "description": "VNportal is a vinyl and music platform built on real-time audio. Find a record, play what sits behind it, then mix it, cut it into a DAW, or play a rhythm game charted from its own detected beats — and generate single instruments, bar-locked to the tempo you set.",
+      "description": "A music and collection recreation platform. Find a record, put them together, mix it with others, or play/recreate its own game.",
       "tags": [
-        "Controllable Audio Synthesis",
-        "Onset Charting",
-        "Source Cascade",
-        "Stem Synthesis"
+        "Two-deck mixing",
+        "Beat detection",
+        "Rhythm game",
+        "Stem generation"
       ],
       "url": "https://vnportal.vercel.app/"
     }
@@ -44,23 +46,23 @@
   "aboutCards": [
     {
       "period": "2026 – 2028 · Auckland",
-      "title": "Year 11 Student",
-      "description": "Graduating 2028. IB: Math AA HL, Physics HL, Computer Science HL, English A, Chinese A. Courses: CS50 and Evan Chen's math olympiad course."
+      "title": "16 y.o Student",
+      "description": "Graduating 2028. IB Math AA HL, Physics HL, Computer Science HL"
     },
     {
       "period": "Competition",
       "title": "Mathematics & Modelling",
-      "description": "HiMCM and IMMC Honorable Mentions, co-writing modelling papers on deadline. AIME 10/15, AMC 12 Honor Roll (top 5%), AMC High Distinction."
+      "description": "AIME 10/15. AMC 12 Honor Roll (top 5%). Honorable Mentions in HiMCM & IMMC regional. High Distinction in the A(ustralian)MC."
     },
     {
       "period": "Ongoing",
       "title": "AI Research & Development",
-      "description": "Using Claude, VS Code, and Modal to read frontier model papers, write and benchmark GPU kernels, fine-tune and serve language models, and ship web apps."
+      "description": "11 Triton kernels, benchmarked against PyTorch. LoRA fine-tune of Qwen3-14B for $1.30 of compute."
     },
     {
       "period": "Volunteer",
-      "title": "Worldwide Math Community",
-      "description": "Volunteering in Mustang Math Community in Technology and Curriculum Development, contributing technical skills, creative thinking, and mathematical problem-solving experience."
+      "title": "Mustang Math",
+      "description": "Tech and curriculum development."
     }
   ],
   "skills": [
@@ -87,21 +89,71 @@
   ],
   "currentlyLearning": [
     {
-      "label": "Reading",
-      "title": "Kimi K3 technical report",
-      "detail": "Part 10 of a part-by-part read.",
-      "href": "https://dh8116.github.io/blog"
-    },
-    {
       "label": "Building",
-      "title": "Triton GPU kernels",
-      "detail": "Week 11: one fused flash attention backward, 2.1-2.6x slower than week 10's three kernels (which still beat SDPA 1.39-1.57x).",
-      "href": "https://dh8116.github.io/blog/fused-flash-attention-backward"
+      "title": "Triton kernel 12",
+      "detail": "Flash attention backward, not benchmarked yet."
     },
     {
       "label": "Researching",
-      "title": "RLVR verifier research",
-      "detail": "When a persistently wrong verifier hurts GRPO."
+      "title": "RLVR verifier errors",
+      "detail": "What happens to RL when error is persistent?"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "May 2026",
+      "title": "Start mapping ideas & getting into AI.",
+      "detail": ""
+    },
+    {
+      "date": "Jun 2026",
+      "title": "Soulor",
+      "detail": "Start building."
+    },
+    {
+      "date": "Jun 2026",
+      "title": "VNportal",
+      "detail": "Start building."
+    },
+    {
+      "date": "Jul 2026",
+      "title": "Start building portfolio (this site).",
+      "detail": ""
+    },
+    {
+      "date": "Jul 2026",
+      "title": "1st GPU kernel",
+      "detail": "Vector add in Triton."
+    },
+    {
+      "date": "Aug 2026",
+      "title": "RLVR paper",
+      "detail": "Leading a team of five."
+    },
+    {
+      "date": "Aug 2026",
+      "title": "Content",
+      "detail": "Start posting online (personal brand + app)."
+    },
+    {
+      "date": "Sep 2026",
+      "title": "9th kernel",
+      "detail": "Vector add to fused SwiGLU MLP."
+    },
+    {
+      "date": "Oct 2026",
+      "title": "Soulor",
+      "detail": "Launch on Product Hunt & Hacker News, live on soulor.app."
+    },
+    {
+      "date": "Nov 2026",
+      "title": "10th kernel",
+      "detail": "Flash attention, 1.39-1.57x faster than PyTorch on T4"
+    },
+    {
+      "date": "Dec 2026",
+      "title": "Fellow",
+      "detail": "Idea validation."
     }
   ]
 }

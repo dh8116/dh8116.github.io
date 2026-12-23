@@ -1,9 +1,9 @@
 {
   "siteZh": {
-    "tagline": "构建会记住你的 AI",
+    "tagline": "为释放人的潜能而构建。",
     "status": "AI 与 GPU 系统",
     "location": "新西兰 奥克兰",
-    "bio": "11 年级学生，做 GPU kernel、微调语言模型，以及有真实用户的全栈应用，有数学与建模竞赛的经历。"
+    "bio": "我是新西兰的一名 16 岁学生。我做应用，写一些对各类话题的见解和预测，优化 kernel，也做强化学习研究。"
   },
   "projectStatusZh": {
     "Live": "已上线",
@@ -11,20 +11,20 @@
   },
   "projectsZh": {
     "soulor-ai": {
-      "description": "Soulor 通过多视角的社交情境分析、基于证据的判断、与人设的对话模拟、分析和评分报告，以及了解完整上下文的教练和陪伴角色，帮助个人和企业提升软技能。已支持六种语言，有 15 位用户；付费和团队版已上线。",
+      "description": "在艰难的对话发生之前先练一遍。Soulor 会对一个情境给出多种解读，帮你和模拟人设排练，然后打分并分析。",
       "tags": [
-        "跨模式引擎",
-        "关系阶段推进",
-        "偏置自适应",
-        "状态化采样"
+        "七种视角",
+        "人设模拟",
+        "排练评分",
+        "多供应商网关"
       ]
     },
     "vnportal": {
-      "description": "VNportal 是一个建立在实时音频之上的黑胶与音乐平台。找到一张唱片，听见它背后的声音，然后混音、切进 DAW，或者玩一局由它自身节拍生成谱面的节奏游戏——也可以生成单件乐器，严格锁在你设定的速度的小节上。",
+      "description": "一个音乐与收藏的再创作平台。找到一张唱片，把它们放在一起，和别的混音，或者玩一局、再创作它自己的游戏。",
       "tags": [
-        "可控音频合成",
-        "起音谱面生成",
-        "音源级联",
+        "双碟机混音",
+        "节拍检测",
+        "节奏游戏",
         "分轨生成"
       ]
     }
@@ -32,23 +32,23 @@
   "aboutCardsZh": [
     {
       "period": "2026 – 2028 · 奥克兰",
-      "title": "11 年级学生",
-      "description": "2028 年毕业。IB：Math AA HL、Physics HL、Computer Science HL、English A、Chinese A。课程：CS50 和 Evan Chen 的数学奥赛课。"
+      "title": "16 岁学生",
+      "description": "2028 年毕业。IB：Math AA HL、Physics HL、Computer Science HL"
     },
     {
       "period": "竞赛",
       "title": "数学与建模",
-      "description": "HiMCM 和 IMMC 荣誉奖，在截止时间内合写建模论文。AIME 10/15，AMC 12 Honor Roll（前 5%），澳大利亚数学竞赛 High Distinction。"
+      "description": "AIME 10/15。AMC 12 Honor Roll（前 5%）。HiMCM 和 IMMC 区域赛荣誉奖。澳大利亚数学竞赛 High Distinction。"
     },
     {
       "period": "持续进行",
       "title": "AI 研究与开发",
-      "description": "用 Claude、VS Code、Modal 读前沿模型论文、编写并基准测试 GPU kernel、微调和部署语言模型，并把 Web 应用做出来上线。"
+      "description": "11 个 Triton kernel，都与 PyTorch 做了基准对比。用 1.30 美元的算力对 Qwen3-14B 做了 LoRA 微调。"
     },
     {
       "period": "志愿",
-      "title": "国际数学社区",
-      "description": "在 Mustang Math Community 做技术与课程开发方面的志愿工作，贡献技术能力、创意思考和数学解题经验。"
+      "title": "Mustang Math",
+      "description": "技术与课程开发。"
     }
   ],
   "skillsZh": [
@@ -75,19 +75,71 @@
   ],
   "currentlyLearningZh": [
     {
-      "label": "在读",
-      "title": "Kimi K3 技术报告",
-      "detail": "逐节读到第 10 部分。"
-    },
-    {
       "label": "在写",
-      "title": "Triton GPU kernel",
-      "detail": "第 11 周：融合成一个 kernel 的 flash attention 反向，比第 10 周的三个 kernel 慢 2.1-2.6 倍（三 kernel 版仍比 SDPA 快 1.39-1.57 倍）。"
+      "title": "第 12 个 Triton kernel",
+      "detail": "Flash attention 反向，还没有做基准测试。"
     },
     {
       "label": "在研究",
-      "title": "RLVR 验证器研究",
-      "detail": "持续出错的验证器何时会伤害 GRPO 训练。"
+      "title": "RLVR 验证器错误",
+      "detail": "当错误持续存在时，强化学习会怎样？"
+    }
+  ],
+  "timelineZh": [
+    {
+      "date": "2026 年 5 月",
+      "title": "开始梳理想法，进入 AI 领域。",
+      "detail": ""
+    },
+    {
+      "date": "2026 年 6 月",
+      "title": "Soulor",
+      "detail": "开始构建。"
+    },
+    {
+      "date": "2026 年 6 月",
+      "title": "VNportal",
+      "detail": "开始构建。"
+    },
+    {
+      "date": "2026 年 7 月",
+      "title": "开始搭建作品集（就是这个网站）。",
+      "detail": ""
+    },
+    {
+      "date": "2026 年 7 月",
+      "title": "第 1 个 GPU kernel",
+      "detail": "用 Triton 写的向量加法。"
+    },
+    {
+      "date": "2026 年 8 月",
+      "title": "RLVR 论文",
+      "detail": "带领一个五人团队。"
+    },
+    {
+      "date": "2026 年 8 月",
+      "title": "内容",
+      "detail": "开始在网上发内容（个人品牌 + 应用）。"
+    },
+    {
+      "date": "2026 年 9 月",
+      "title": "第 9 个 kernel",
+      "detail": "从向量加法到融合 SwiGLU MLP。"
+    },
+    {
+      "date": "2026 年 10 月",
+      "title": "Soulor",
+      "detail": "在 Product Hunt 和 Hacker News 上发布，soulor.app 上线。"
+    },
+    {
+      "date": "2026 年 11 月",
+      "title": "第 10 个 kernel",
+      "detail": "Flash attention，在 T4 上比 PyTorch 快 1.39–1.57 倍"
+    },
+    {
+      "date": "2026 年 12 月",
+      "title": "Fellow",
+      "detail": "想法验证。"
     }
   ]
 }

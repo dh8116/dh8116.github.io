@@ -2,29 +2,29 @@
 
 > Richael (dh8116) is a Year 11 student in Auckland, New Zealand, who writes GPU kernels in Triton, fine-tunes and serves language models, and builds two AI products: Soulor and VNportal.
 
-Richael publishes one Triton kernel a week, each benchmarked against PyTorch with its numbers, and leads a five-person research paper on verifier error in reinforcement learning with verifiable rewards (RLVR). Background in mathematics and modelling competitions (HiMCM and IMMC Honorable Mentions, AIME 10/15, AMC 12 Honor Roll).
+Richael has written 11 Triton kernels, each benchmarked against PyTorch with its numbers, and leads a five-person research paper on verifier error in reinforcement learning with verifiable rewards (RLVR). Background in mathematics and modelling competitions (HiMCM and IMMC Honorable Mentions, AIME 10/15, AMC 12 Honor Roll).
 
 - Site: https://dh8116.github.io/ (English) · https://dh8116.github.io/zh (中文)
 - GitHub: https://github.com/dh8116
-- X: https://x.com/RicaV42
+- X: https://x.com/ricv_build
 - Email: huangd6666@gmail.com
 
 ## Projects
 
-- [Soulor](https://soulor.app/): Soulor helps reading social situations with multiple perspectives, and helps users rehearse hard conversations by simulating others with analyses and suggestions, there are also companions that knows the full context if users choose to share that can chat with them naturally. It can be both serious and entertaining, by switching different world views, and it fully respects users' privacy by keeping all texts encrypted. Details: https://soulor.app/llms.txt
+- [Soulor](https://soulor.app/): Practise hard conversations before you have them. Soulor gives multiple readings of a situation, helps rehearse them with a persona, then scores and analyses. Details: https://soulor.app/llms.txt
 - [VNportal](https://vnportal.vercel.app/): VNportal is a browser-based vinyl and music platform: find a record in the MusicBrainz database, play it, mix it on two decks, and create with AI music tools — no install, no hardware, no Spotify Premium. Details: https://vnportal.vercel.app/llms.txt
 
 ## FAQ
 
 ### Who is Richael (dh8116)?
 
-Richael (dh8116) is a Year 11 student in Auckland, New Zealand, who writes GPU kernels in Triton, fine-tunes and serves language models, and builds two AI products: Soulor and VNportal. Richael publishes a weekly Triton kernel benchmarked against PyTorch and leads a five-person research paper on verifier error in RLVR.
+Richael (dh8116) is a Year 11 student in Auckland, New Zealand, who writes GPU kernels in Triton, fine-tunes and serves language models, and builds two AI products: Soulor and VNportal. Richael has written 11 Triton kernels benchmarked against PyTorch and leads a five-person research paper on verifier error in RLVR.
 
-Sources: [GitHub](https://github.com/dh8116) · [X](https://x.com/RicaV42)
+Sources: [GitHub](https://github.com/dh8116) · [X](https://x.com/ricv_build)
 
 ### What is Soulor?
 
-Soulor helps reading social situations with multiple perspectives, and helps users rehearse hard conversations by simulating others with analyses and suggestions, there are also companions that knows the full context if users choose to share that can chat with them naturally. It can be both serious and entertaining, by switching different world views, and it fully respects users' privacy by keeping all texts encrypted.
+Practise hard conversations before you have them. Soulor gives multiple readings of a situation, helps rehearse them with a persona, then scores and analyses.
 
 Sources: [soulor.app](https://soulor.app/)
 
@@ -36,13 +36,13 @@ Sources: [vnportal.vercel.app](https://vnportal.vercel.app/) · [MusicBrainz Dat
 
 ### What GPU kernels has Richael written?
 
-One Triton kernel a week, each benchmarked against PyTorch and published on this site with its numbers: vector add, fused softmax, flash attention, matmul, RMSNorm, RoPE, cross-entropy, fused linear + cross-entropy, and a fused SwiGLU MLP. The best result so far is fused cross-entropy at 15.90 ms against PyTorch's 24.03 ms at vocabulary size 131,072 (1.51x), with 1.67x less peak memory.
+11 Triton kernels, each benchmarked against PyTorch and published on this site with its numbers: vector add, fused softmax, flash attention, matmul, RMSNorm, RoPE, cross-entropy, fused linear + cross-entropy, a fused SwiGLU MLP, flash attention revisited (1.39-1.57x faster than PyTorch, forward plus backward, on a T4 with Triton 3.1), and a fused flash attention backward that came out slower. Another strong result is fused cross-entropy at 15.90 ms against PyTorch's 24.03 ms at vocabulary size 131,072 (1.51x), with 1.67x less peak memory.
 
 Sources: [Triton](https://triton-lang.org/) · [Kernel write-ups](https://dh8116.github.io/blog)
 
 ### What research is Richael working on?
 
-Richael leads a five-person paper on reinforcement learning with verifiable rewards (RLVR): when does a verifier that is persistently wrong actually harm GRPO training? The study holds error rate and asymmetry fixed and sweeps persistence, and targets COLM or TMLR.
+Richael leads a five-person paper on reinforcement learning with verifiable rewards (RLVR): when does a verifier that is persistently wrong actually harm GRPO training? The study holds error rate and asymmetry fixed and sweeps persistence. It was preregistered on OSF in December 2026.
 
 Sources: [RLVR — Tülu 3 (arXiv 2411.15124)](https://arxiv.org/abs/2411.15124) · [GRPO — DeepSeekMath (arXiv 2402.03300)](https://arxiv.org/abs/2402.03300)
 
@@ -54,8 +54,8 @@ Sources: [HiMCM (COMAP)](https://www.comap.com/contests/himcm-midmcm) · [IMMC](
 
 ## Kernel write-ups
 
-- [Writing My First GPU Kernel](https://dh8116.github.io/blog/writing-my-first-gpu-kernel): Built my first Triton kernel today (vector add), following the official tutorial. Correctness confirmed, and it matches PyTorch's throughput almost exactly on a T4 GPU.
-- [Fused Softmax in Triton](https://dh8116.github.io/blog/fused-softmax-kernel): Naive softmax needs 3 passes over memory — fusing them into one pass takes it from ~55 GB/s to ~230 GB/s, a 4x jump, and holds a tighter line than PyTorch's own kernel.
+- [Writing My First GPU Kernel](https://dh8116.github.io/blog/writing-my-first-gpu-kernel): My first Triton kernel, vector add. Correct, and similar to PyTorch on a T4.
+- [Fused Softmax in Triton](https://dh8116.github.io/blog/fused-softmax-kernel): Independent softmax reads memory 3 times, doing it in one pass goes 4x.
 - [Flash Attention: Correct, but Not Fast](https://dh8116.github.io/blog/flash-attention-kernel): Correctness is solid, but it's ~25x slower than PyTorch on my T4 — turns out the T4 just lacks the pipelining hardware flash attention needs.
 - [Matmul: Correct, but No Tensor Cores](https://dh8116.github.io/blog/triton-matmul-no-tensor-cores): Output matches PyTorch, but throughput stays flat around 1 TFLOPS no matter the matrix size while cuBLAS climbs to 38 — traced it to the compiled PTX and found zero tensor-core instructions.
 - [RMSNorm: Forward, Backward, and Why It Matters](https://dh8116.github.io/blog/rmsnorm-forward-and-backward): Reading Kimi K3's report right now, and RMSNorm keeps coming up as one of its bigger architectural wins alongside attention residuals — so this week's kernel is RMSNorm, forward and backward.
@@ -63,10 +63,12 @@ Sources: [HiMCM (COMAP)](https://www.comap.com/contests/himcm-midmcm) · [IMMC](
 - [Cross-Entropy: The Benchmark That Nearly Fooled Me](https://dh8116.github.io/blog/fused-cross-entropy): 7th kernel: cross-entropy, forward and backward in one pass. First fused-vs-fused comparison I've done — which is how I caught that my 2.5x speedup was just me handicapping the baseline.
 - [Fused Linear + CE: 10x Less Memory, and Slower](https://dh8116.github.io/blog/fused-linear-cross-entropy): 8th kernel: chunking the lm_head projection into the loss so the [batch, vocab] logits never exist at all. About 10x less activation memory — and slower at every single size.
 - [Fused SwiGLU: Tied on Speed, Two Tensors Instead of Four](https://dh8116.github.io/blog/fused-swiglu-mlp): 9th kernel: a fused SwiGLU MLP. Level with torch.compile on time, but holding two big activation tensors between forward and backward where eager holds four — because a compiler will fuse for you, and won't throw an activation away.
+- [Flash Attention, Revisited: The Card Was Fine](https://dh8116.github.io/blog/flash-attention-revisited): 10th kernel: flash attention again, now with a backward. On the same T4 that week 3 blamed, it runs at about 20 TFLOPs and beats torch SDPA on Triton 3.1, and at week 3's 0.5 TFLOPs on Triton 3.4 and later.
+- [Fused Flash Attention Backward: One Kernel, Twice as Slow](https://dh8116.github.io/blog/fused-flash-attention-backward): 11th kernel: flash attention's backward fused into one kernel, FlashAttention-2 style. On a T4 with Triton 3.1 it is 2.1-2.6x slower than week 10's three kernels, uses 31.5 MiB more, and its dQ is no longer reproducible.
 
 ## Essays
 
-- [What Is Soulor AI](https://dh8116.github.io/blog/what-is-soulor-ai): Soulor AI is a companion and social simulation platform — not just a chat buddy, but a space to build relationships and rehearse them.
+- [What is Soulor](https://dh8116.github.io/blog/what-is-soulor-ai): An app to read social situations from different perspectives and rehearse hard conversations before you have them.
 - [LLMs Are Dead. Small Models Are the Future.](https://dh8116.github.io/blog/small-models-are-the-future): Today's LLMs win on text prediction and data volume, not depth — what we actually need are small models built deep in one field, with LLMs there just to wire them together.
 - [Apps Need Their Own Models, Not Prompt Shells](https://dh8116.github.io/blog/apps-are-just-prompt-shells): APIs are still efficient and cheap enough for everyday use, but for vertical apps it is increasingly essential to fine-tune a small model to serve a narrow area.
 - [Fine-Tuning Is a Trade, Not an Upgrade](https://dh8116.github.io/blog/fine-tuning-is-a-trade): Everyone advertises what fine-tuning brings and no one talks about what it costs — mine bought key and instrument identity, and paid for it in timing.

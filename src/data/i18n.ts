@@ -61,6 +61,7 @@ export type Ui = {
     about: SectionHeading;
     skills: SectionHeading;
     projects: SectionHeading;
+    timeline: SectionHeading;
     resume: SectionHeading;
     writing: SectionHeading;
     allPosts: string;
@@ -108,6 +109,7 @@ export const ui: Record<Lang, Ui> = {
       about: { eyebrow: "My", title: "About" },
       skills: { eyebrow: "My", title: "Skills" },
       projects: { eyebrow: "My", title: "Projects" },
+      timeline: { eyebrow: "Project", title: "Timeline" },
       resume: { eyebrow: "My", title: "Resume" },
       writing: { eyebrow: "Latest", title: "Writing" },
       allPosts: "All posts",
@@ -153,6 +155,7 @@ export const ui: Record<Lang, Ui> = {
       about: { eyebrow: "关于", title: "我" },
       skills: { eyebrow: "我的", title: "技能" },
       projects: { eyebrow: "我的", title: "项目" },
+      timeline: { eyebrow: "项目", title: "时间线" },
       resume: { eyebrow: "我的", title: "简历" },
       writing: { eyebrow: "最新", title: "文章" },
       allPosts: "全部文章",
