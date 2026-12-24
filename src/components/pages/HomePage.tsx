@@ -14,6 +14,8 @@ import { type Lang, localePath, ui } from "@/data/i18n";
 import PersonalDetailsCard from "@/components/PersonalDetailsCard";
 import FadeInSection from "@/components/FadeInSection";
 import SkillPills from "@/components/SkillPills";
+import SocialLinks from "@/components/SocialLinks";
+import ProjectArt from "@/components/ProjectArt";
 import DiscussPreview from "@/components/discuss/DiscussPreview";
 import { discussUi } from "@/data/discuss";
 import JsonLd, {
@@ -66,68 +68,24 @@ export default function HomePage({ lang }: { lang: Lang }) {
             {site.tagline}
           </p>
           <p className="max-w-xl leading-relaxed text-zinc-400">{site.bio}</p>
-          <div className="flex flex-wrap gap-4 pt-2">
-            <a
-              href="#projects"
-              className="rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-blue-light"
-            >
+          <div className="flex flex-wrap gap-3 pt-2">
+            <a href="#projects" className="home-btn home-btn-solid group">
               {t.home.viewProjects}
-            </a>
-            <a
-              href={site.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-white"
-            >
-              GitHub
-            </a>
-            <a
-              href={site.x}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
-            >
-              X
-            </a>
-            <a
-              href={`mailto:${site.email}`}
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
-            >
-              {t.home.email}
-            </a>
-            <a
-              href={site.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
-            >
-              LinkedIn
-            </a>
-            <a
-              href={site.tiktok}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
-            >
-              TikTok
-            </a>
-            <a
-              href={site.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
-            >
-              Instagram
+              <span aria-hidden className="transition-transform duration-300 group-hover:translate-y-0.5">
+                &darr;
+              </span>
             </a>
             <a
               href={site.call}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-black/20 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:border-brand-blue-light hover:text-brand-blue-light"
+              className="home-btn group"
             >
               {lang === "zh" ? "约个通话" : "Book a call"}
+              <Arrow />
             </a>
           </div>
+          <SocialLinks lang={lang} />
         </FadeInSection>
         <div className="group relative h-56 w-56 overflow-hidden rounded-3xl border border-black/10 bg-card transition-all duration-200 hover:-translate-y-1 hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10 sm:h-64 sm:w-64">
           <Image
@@ -144,8 +102,8 @@ export default function HomePage({ lang }: { lang: Lang }) {
       <FadeInSection>
         <section id="about" className="scroll-mt-24 py-16">
           <SectionHeading lang={lang} heading={t.home.about} />
-          <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_320px]">
-            <div className="grid self-start auto-rows-fr gap-6 sm:grid-cols-2">
+          <div className="mt-10 grid gap-6 lg:grid-cols-[1fr_320px]">
+            <div className="grid gap-6 sm:auto-rows-fr sm:grid-cols-2">
               {aboutCards.map((card) => (
                 <div
                   key={card.title}
@@ -161,32 +119,33 @@ export default function HomePage({ lang }: { lang: Lang }) {
                 </div>
               ))}
             </div>
-            <div className="flex flex-col gap-6">
-              <PersonalDetailsCard lang={lang} />
-              <div className="rounded-2xl border border-black/10 bg-card p-6">
-                <h3 className="text-lg font-semibold">{t.currently}</h3>
-                <div className="mt-4 flex flex-col gap-4">
-                  {currentlyLearning.map((item) => (
-                    <div key={item.title}>
-                      <p className="text-xs font-medium uppercase tracking-widest text-brand-blue-light">
-                        {item.label}
-                      </p>
-                      <p className="mt-1 text-sm">
-                        {item.href ? (
-                          <a
-                            href={item.href}
-                            className="font-semibold underline-offset-4 hover:underline"
-                          >
-                            {item.title}
-                          </a>
-                        ) : (
-                          <span className="font-semibold">{item.title}</span>
-                        )}
-                        <span className="text-zinc-400"> · {item.detail}</span>
-                      </p>
-                    </div>
-                  ))}
-                </div>
+            <PersonalDetailsCard lang={lang} />
+            <div className="rounded-2xl border border-black/10 bg-card p-6 lg:col-span-2">
+              <h3 className="flex items-center gap-3 text-lg font-semibold">
+                <span aria-hidden className="home-live" />
+                {t.currently}
+              </h3>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2 sm:gap-6">
+                {currentlyLearning.map((item) => (
+                  <div key={item.title}>
+                    <p className="text-xs font-medium uppercase tracking-widest text-brand-blue-light">
+                      {item.label}
+                    </p>
+                    <p className="mt-1 text-sm">
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          className="font-semibold underline-offset-4 hover:underline"
+                        >
+                          {item.title}
+                        </a>
+                      ) : (
+                        <span className="font-semibold">{item.title}</span>
+                      )}
+                      <span className="text-zinc-400"> · {item.detail}</span>
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -207,50 +166,54 @@ export default function HomePage({ lang }: { lang: Lang }) {
             {projects.map((project) => (
               <div
                 key={project.slug}
-                className="flex flex-col rounded-2xl border border-black/10 bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
+                className="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-card transition-all duration-200 hover:-translate-y-1 hover:scale-[1.01] hover:border-brand-blue/50 hover:shadow-xl hover:shadow-brand-blue/10"
               >
-                <div className="flex items-center justify-between">
-                  <h3 className="text-xl font-semibold">{project.name}</h3>
-                  {project.status && (
-                    <span className="rounded-full border border-brand-yellow/40 px-2.5 py-1 text-xs font-medium text-brand-yellow">
-                      {getStatusLabel(lang, project.status)}
-                    </span>
-                  )}
-                </div>
-                <p className="mt-3 flex-1 text-sm text-zinc-400">
-                  {project.description}
-                </p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full bg-brand-blue/10 px-2.5 py-1 text-xs text-brand-blue-light"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-                <div className="mt-5 flex gap-4 text-sm font-medium">
-                  {project.url && (
-                    <a
-                      href={project.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-brand-blue-light hover:underline"
-                    >
-                      {t.projects.visit} &rarr;
-                    </a>
-                  )}
-                  {project.repo && (
-                    <a
-                      href={project.repo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-brand-yellow hover:underline"
-                    >
-                      {t.projects.source} &rarr;
-                    </a>
-                  )}
+                <ProjectArt slug={project.slug} />
+                <div className="flex flex-1 flex-col p-6">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-xl font-semibold">{project.name}</h3>
+                    {project.status && (
+                      <span className="rounded-full border border-brand-yellow/40 px-2.5 py-1 text-xs font-medium text-brand-yellow">
+                        {getStatusLabel(lang, project.status)}
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-3 flex-1 text-sm text-zinc-400">
+                    {project.description}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full bg-brand-blue/10 px-2.5 py-1 text-xs text-brand-blue-light"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="mt-5 flex gap-4 text-sm font-medium">
+                    {project.url && (
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="home-btn group"
+                      >
+                        {t.projects.visit}
+                        <Arrow />
+                      </a>
+                    )}
+                    {project.repo && (
+                      <a
+                        href={project.repo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-brand-yellow hover:underline"
+                      >
+                        {t.projects.source} &rarr;
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             ))}
@@ -261,7 +224,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
       <FadeInSection>
         <section id="timeline" className="scroll-mt-24 py-16">
           <SectionHeading lang={lang} heading={t.home.timeline} />
-          <ol className="mt-10 border-l border-black/10">
+          <ol className="home-timeline mt-10">
             {timeline.map((item) => (
               <li
                 key={`${item.date}-${item.title}`}
@@ -306,7 +269,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <a
               href={RESUME_PDF}
               download={RESUME_FILENAME}
-              className="inline-block rounded-full border border-brand-yellow px-5 py-2.5 text-sm font-semibold text-brand-yellow transition-colors hover:bg-brand-yellow hover:text-white"
+              className="home-btn"
             >
               {t.resume.download}
             </a>
@@ -320,9 +283,10 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <SectionHeading lang={lang} heading={t.home.writing} />
             <Link
               href={localePath("/blog", lang)}
-              className="text-sm font-medium text-brand-blue-light hover:underline"
+              className="group inline-flex items-center gap-2 text-sm font-medium text-brand-blue-light"
             >
-              {t.home.allPosts} &rarr;
+              {t.home.allPosts}
+              <Arrow />
             </Link>
           </div>
           <div className="mt-8 flex flex-col gap-6">
@@ -359,6 +323,14 @@ export default function HomePage({ lang }: { lang: Lang }) {
         </section>
       </FadeInSection>
     </div>
+  );
+}
+
+function Arrow() {
+  return (
+    <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+      &rarr;
+    </span>
   );
 }
 
