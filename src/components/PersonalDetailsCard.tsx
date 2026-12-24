@@ -6,9 +6,9 @@ export default function PersonalDetailsCard({ lang }: { lang: Lang }) {
   const t = ui[lang].details;
 
   return (
-    <div className="rounded-2xl border border-black/10 bg-card p-6">
+    <div className="flex flex-col rounded-2xl border border-black/10 bg-card p-6">
       <h3 className="text-lg font-semibold">{t.heading}</h3>
-      <dl className="mt-4 flex flex-col gap-3 text-sm">
+      <dl className="mt-4 flex flex-1 flex-col justify-between gap-3 text-sm">
         <div className="flex justify-between gap-4">
           <dt className="text-zinc-500">{t.name}</dt>
           <dd className="text-right text-zinc-300">{site.name}</dd>

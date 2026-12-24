@@ -126,3 +126,252 @@ body {
     animation: none;
   }
 }
+
+/* --- Homepage ------------------------------------------------------------ */
+
+/* Buttons fill from the left on hover and give a little when pressed. */
+.home-btn,
+.home-icon {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid rgb(0 0 0 / 0.2);
+  border-radius: 999px;
+  color: #27272a;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition:
+    color 0.3s,
+    border-color 0.3s,
+    transform 0.15s;
+}
+
+.home-btn {
+  padding: 0.625rem 1.25rem;
+}
+
+.home-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.home-btn::before,
+.home-icon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #18181b;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.home-icon::before {
+  transform: scaleY(0);
+  transform-origin: bottom;
+}
+
+.home-btn-solid {
+  background: #18181b;
+  border-color: #18181b;
+  color: #ffffff;
+}
+
+.home-btn-solid::before {
+  background: #3f3f46;
+}
+
+@media (hover: hover) {
+  .home-btn:hover,
+  .home-icon:hover {
+    color: #ffffff;
+    border-color: #18181b;
+  }
+
+  .home-btn:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .home-icon:hover::before {
+    transform: scaleY(1);
+  }
+}
+
+.home-btn:active,
+.home-icon:active {
+  transform: scale(0.96);
+}
+
+.home-btn:focus-visible,
+.home-icon:focus-visible {
+  outline: 2px solid #18181b;
+  outline-offset: 3px;
+}
+
+/* The dot beside "Currently". */
+.home-live {
+  position: relative;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #18181b;
+}
+
+.home-live::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #18181b;
+  opacity: 0;
+}
+
+/* Timeline: a pale rail with a dot per entry. Where scroll-driven animation is
+   supported the dark line draws itself down the rail as you scroll. */
+.home-timeline {
+  position: relative;
+  view-timeline-name: --home-timeline;
+}
+
+.home-timeline::before,
+.home-timeline::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.4rem;
+  bottom: 2.1rem;
+  width: 1px;
+  background: #d4d4d8;
+}
+
+@media (min-width: 40rem) {
+  .home-timeline::before,
+  .home-timeline::after {
+    bottom: 0.8rem;
+  }
+}
+
+.home-timeline::after {
+  background: #18181b;
+  transform-origin: top;
+}
+
+.home-timeline > li {
+  position: relative;
+}
+
+.home-timeline > li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0.35rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #18181b;
+  box-shadow: 0 0 0 4px var(--background);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-live::after {
+    animation: home-live 2.4s ease-out infinite;
+  }
+
+  .home-typing {
+    animation: home-typing 1.8s ease-in-out infinite;
+  }
+
+  .home-record {
+    transform-origin: 104px 60px;
+    animation: home-record 9s linear infinite;
+  }
+
+  .home-beat {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: home-beat 1.4s ease-in-out infinite alternate;
+  }
+
+  @supports (animation-timeline: view()) {
+    .home-timeline::after {
+      animation: home-draw linear both;
+      animation-timeline: --home-timeline;
+      animation-range: cover 20% cover 65%;
+    }
+
+    .home-timeline > li::before {
+      animation: home-dot linear both;
+      animation-timeline: view();
+      animation-range: cover 15% cover 35%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-btn,
+  .home-icon,
+  .home-btn::before,
+  .home-icon::before {
+    transition: none;
+  }
+}
+
+@keyframes home-live {
+  from {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  70%,
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}
+
+@keyframes home-typing {
+  0%,
+  60%,
+  100% {
+    opacity: 0.4;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes home-record {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes home-beat {
+  from {
+    transform: scaleY(0.45);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes home-draw {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes home-dot {
+  from {
+    background: #d4d4d8;
+    transform: scale(0.7);
+  }
+}
