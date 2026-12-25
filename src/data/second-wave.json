@@ -92,6 +92,22 @@
     {
       "label": "Nathan Lambert, Interconnects: the human factors of RSI",
       "url": "https://www.interconnects.ai/p/rsis-human-factors"
+    },
+    {
+      "label": "a16z, Big Ideas 2027: Part 2 (Alex Immerman, Experiencemaxxing)",
+      "url": "https://a16z.com/newsletter/big-ideas-2027-part-2/"
+    },
+    {
+      "label": "Swangky: N64 Rainbow Road x Clarity mashup, and its comments",
+      "url": "https://www.youtube.com/watch?v=mWttfEUMxdk"
+    },
+    {
+      "label": "TechCrunch: Jeff Dean's new startup Discovery Loop raises $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "label": "Dealroom: AI unicorns, updated December 2026 (my count by HQ city and founding year)",
+      "url": "https://dealroom.co/unicorns/ai/"
     }
   ],
   "chapters": [
@@ -230,32 +246,40 @@
       "title": "What changes: where people build, what they build, who funds it",
       "blocks": [
         {
-          "headline": "Chatbots can make studying worse.",
+          "headline": "SF tests on itself.",
           "paragraphs": [
-            "Ask a chatbot for the answer and you skip the part where you learn. I've watched it happen to classmates and to myself. The tool is fine. The order is wrong."
+            "Many startups in San Francisco test their products on local communities first, who already have credentials, resources and warm introductions. They are good at adopting early and giving feedback, but relying on their response can hide real problems that people outside face.",
+            "Outbound automation is one example. Many startups provide tools to automate outreach, mostly through email and LinkedIn. When people in SF test, a high reply rate may be partly led by their credentials. People outside don't have that advantage, so their results are only content-led. I sent roughly 288 cold outbounds from New Zealand. About 9% of my 110 emails got a reply, 4.8% of my 84 LinkedIn messages, and 13.5% from the rest on social media dms. This is a small sample, and it doesn't show how an SF founder would have done. Still, the platforms these tools focus on have lower results. My understanding is that there is so much slop on them that people look for credentials and connections before checking the content.",
+            "It is indeed much better for a product to test on small groups first, and founders everywhere carry it in local groups. The bias is worse in SF because credentials and connections in the startup industry are more concentrated there than anywhere else."
           ]
         },
         {
-          "headline": "Most AI edtech teaches the old way, faster.",
+          "headline": "Ratings don't say why.",
           "paragraphs": [
-            "Course apps, AI tutors and interactive classes keep the same loop: teach, then test. They speed it up. They don't change it. That's why they're first in line in chapter one."
+            "Many founders care about outcome numbers first (as \"outcomemaxxing\" by Alex Immerman, a16z): downloads, retention, visits and ratings. They care about user feedback too, but mostly when chasing results, so they may not realise what else they need to ask about user experience. Someone with expertise in another field can notice it.",
+            "Take music as an example. In December 2026, a mashup of Mario Kart's \"Rainbow Road\" and Zedd's \"Clarity\" got about 1.9k likes on YouTube. Tools can match the key and BPM, which makes tunes fit, but it doesn't essentially make them belong together. Someone pointed out that one part (2:20 to 2:34) sounds \"a little awkward\". For me, it's because the vocal sounds a bit cut off from its original backing track, losing some of its natural tone. In the part mentioned, the melody moves higher, making the flaw more obvious, as the vocal becomes sharper while the backing stays soft. Mashups can be mechanically correct but still not good as a song. Founders can let users rate products from 1 to 5 to know whether people like them, but not why.",
+            "Features and workflows are very easy to copy, and the high density of startups in San Francisco makes that even more accessible. Knowing what to care about is unique."
           ]
         },
         {
-          "headline": "Learn by building, with AI beside you.",
+          "headline": "You don't need to move to start.",
           "paragraphs": [
-            "Flip the order. Start a real project, or work in a real business, and learn what it demands as it demands it. Use AI to fill gaps, explain what broke and check your work. You learn faster, and you learn what's current, because the project is current."
+            "People good at music already have the core knowledge to build an app for it, the domain expertise. It can't be improved by just moving to another place. What has changed over time are the others. I built and launched an app from New Zealand independently. Several years ago, I would need one person for development, one for growth and one for outreach. AI helped me with all of them, and also taught me most of what I didn't know, including how to start with each part, specifically.",
+            "What I missed was not ability, but the overall strategy. Only midway did I find YC Startup School, whose videos told me to validate the idea and talk to potential customers before building, when I was already over-engineering. The advice is free online, but my feed was full of motivational clips and people larping about building with Claude. The app didn't work out in the end, and it wasn't due to a specific reason. It could have been my approach, the problem, the timeline, or lack of traction.",
+            "AI has made building easier for everyone, so another app without a fresh idea is just one more slop in a crowded market. One who knows music starts with knowledge not many others have, and their audience is in music communities all over the world, not just in SF."
           ]
         },
         {
-          "headline": "Schools have to change too.",
+          "headline": "By 2028.",
           "paragraphs": [
-            "Traditional schools, the new online schools and session-based tutoring are all built on the old loop. As pure coding jobs shrink into checking AI's work, what people need most is judgement: knowing when the output is wrong. That's learned by doing, and it's what I'm building toward."
+            "By 2028, people will build, or at least start, companies anywhere in the world rather than stacking into one place. They will build more creative products in deeper categories, based on sharp and fresh contrarian truth, as Peter Thiel describes.",
+            "Funding is still concentrated. The Bay Area took about 64% of US venture funding through September, because a few founders with prior experience and credentials get much more than average startups. Jeff Dean left Google after 27 years, and his new startup raised a $1.2 billion seed round within months. But starting now costs less, so people can show real results before raising capital. That will probably shift investment baselines towards product signals and expertise.",
+            "Therefore, by the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year, or I'm wrong."
           ]
         }
       ],
       "x": {
-        "text": "Asking a chatbot for the answer skips the part where you learn.\n\nLearning has to flip: build first, learn what the project demands. The Second Wave, part 4.",
+        "text": "Founders can let users rate products from 1 to 5 to know whether people like them, but not why.\n\nKnowing what to care about is unique. The Second Wave, part 4.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-4",
         "postedUrl": ""
       }
