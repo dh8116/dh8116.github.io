@@ -114,19 +114,20 @@
     {
       "id": "introduction",
       "label": "Introduction",
-      "title": "Outside SF, the wave arrives late",
+      "title": "From one city to builders all around the world",
       "blocks": [
         {
-          "headline": "You can use the same tool as any successful founders. You just find out how to use it much later.",
+          "headline": "I built an app from New Zealand. It didn't work out.",
           "paragraphs": [
-            "Everyone accesses the same tool on the same day. Codex, Claude, the latest open model, they launch worldwide at once. What isn't spread worldwide is the environment around them. How the best developers use tools, which ideas are worth chasing, how the environment is changing into, what the people closest to the frontier expect next year. That information lives in a small community within San Francisco and leaks out slowly, through podcasts, X threads and small talks most people never see. By the time info reach everyone else, they are at least several months old."
+            "In 2026, I built and launched an app from New Zealand independently. It didn't work out in the end, and I'm shutting it down.",
+            "It is generally believed that AI will continue to develop around programming and coding, to eventually every field. Nowadays, that development is centralized in San Francisco, led by several big companies. I believe there are flaws in this first wave. Many people are building around a few ideas, mostly thin wrappers, and moving to one place leads to homogenization. Startups there test on people who already have credentials and connections, so they miss what people outside face."
           ]
         },
         {
-          "headline": "Outside SF, three delays stack up.",
+          "headline": "The second wave spreads out in two ways.",
           "paragraphs": [
-            "You get the workflows late, long after they became normal. You get the picture of the world late, because your feed is full of people selling courses while the real builders stay out of view. And you get the predictions late, so you plan for a world that's already ending. This is as true in EU, Asia, anywhere else in the world as in most of the United States.",
-            "In the first quarter of 2026, four companies raised about two-thirds of all the venture capital in the world, and AI took roughly 80% of it. The AI economy is one loop of companies, investors and talent, and it still runs mostly in one city. This essay is about what happens when that first loop breaks, and why the second wave can be built from anywhere, even while it's still funded from a few places."
+            "The second wave will spread out in two ways: from the AI and startup field to experts in every other field, and from one city, San Francisco, to builders all around the world.",
+            "By the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year. If not, I'm wrong."
           ]
         }
       ]
