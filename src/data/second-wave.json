@@ -135,43 +135,6 @@
     {
       "id": "chapter-1",
       "label": "I",
-      "title": "The claim: what the second wave is",
-      "blocks": [
-        {
-          "headline": "The money has already chosen.",
-          "paragraphs": [
-            "In the first half of 2026, OpenAI and Anthropic alone took 43% of all startup funding on Earth. In the first quarter, four companies took about two-thirds. What's left gets split across thousands of startups, and most of it goes to founders investors already know. Less money for small companies means fewer of them start and more of them die. A wave with that shape doesn't spread. It narrows."
-          ]
-        },
-        {
-          "headline": "Everyone is building the same five apps.",
-          "paragraphs": [
-            "Most founders start from where they stand. Students build edtech. Developers build dev tools. People who scroll all day build a calmer Instagram. So the same ideas show up again and again. AI dictation has Wispr Flow at a $2 billion valuation, chased by Willow, Monologue, Aqua and Superwhisper. I've seen three \"Instagram without Reels\" apps in one month. A crowded market with the same idea is the first place a crash hits."
-          ]
-        },
-        {
-          "headline": "The platform ships your feature for free.",
-          "paragraphs": [
-            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One public tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025. Read the rows and 12 of the 18 are big companies retiring their own products. The six startups that died or pivoted sat in crowded spaces: an assistant, a coding agent, developer search, an audio app, a workflow tool, a model-comparison app. Ollie's founder said they \"couldn't keep up\" with newer rivals. It's a small, hand-checked list, but the pattern is the one this chapter describes. Of 23 well-funded AI wrapper startups, only two say they make a profit."
-          ]
-        },
-        {
-          "headline": "What falls first.",
-          "paragraphs": [
-            "Classic AI edtech goes first: flashcards, tutors and course apps that Claude, meeting agents and note takers already replace. Then thin wrappers, small website builders and generic dev tools. Many won't even be bought. They'll just stop.",
-            "The leaders of the first wave stay big, the way Yahoo stayed big, but they become the ground everyone builds on, and the next leaders come from somewhere else. The internet didn't lose in 2001. The first wave of internet companies did. Google took over after the crash, and Facebook started three years later."
-          ]
-        }
-      ],
-      "x": {
-        "text": "The first AI wave is breaking. Four companies took two-thirds of the world's venture money, and everyone else is building the same five apps.\n\nThe Second Wave, part 1.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-1",
-        "postedUrl": ""
-      }
-    },
-    {
-      "id": "chapter-2",
-      "label": "II",
       "title": "What I saw: six months inside the first wave, ending in a shutdown",
       "blocks": [
         {
@@ -202,20 +165,20 @@
         }
       ],
       "x": {
-        "text": "I built an app for six months. I launched everywhere, got a bunch of sales emails, and no one signed up.\n\nI knew who it was for. I couldn't find them again. The Second Wave, part 2.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
+        "text": "I built an app for six months. I launched everywhere, got a bunch of sales emails, and no one signed up.\n\nI knew who it was for. I couldn't find them again. The Second Wave, part 1.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-1",
         "postedUrl": ""
       }
     },
     {
-      "id": "chapter-3",
-      "label": "III",
+      "id": "chapter-2",
+      "label": "II",
       "title": "Why the first wave stops: same categories, same architecture",
       "blocks": [
         {
           "headline": "Ideas from your job are the ones everyone has.",
           "paragraphs": [
-            "There are millions of students, teachers and developers, and they all know their own work well. So they all see the same problem in it and build the same tool. That's why chapter one's markets are so crowded."
+            "There are millions of students, teachers and developers, and they all know their own work well. So they all see the same problem in it and build the same tool. That's why those markets are so crowded."
           ]
         },
         {
@@ -235,17 +198,23 @@
           "paragraphs": [
             "Companies that publish their numbers and show how they use AI. Agents with access to whole processes and several roles, not a chat box, reachable from a phone or anywhere. Funding that starts with agents pitching and introducing people to each other, once they filter for real fit and talk like humans. YC partners say an AI could run their whole loop, from reading applications to demo day, by early 2027."
           ]
+        },
+        {
+          "headline": "The platform ships your feature for free.",
+          "paragraphs": [
+            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One public tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025. Read the rows and 12 of the 18 are big companies retiring their own products. The six startups that died or pivoted sat in crowded spaces: an assistant, a coding agent, developer search, an audio app, a workflow tool, a model-comparison app. Ollie's founder said they \"couldn't keep up\" with newer rivals. It's a small, hand-checked list, but the pattern is the one this chapter describes. Of 23 well-funded AI wrapper startups, only two say they make a profit."
+          ]
         }
       ],
       "x": {
-        "text": "Ideas from your job are the ones everyone has. Ideas from what you love are rarer.\n\nAn idea can be copied. A workflow can't. The Second Wave, part 3.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-3",
+        "text": "Ideas from your job are the ones everyone has. Ideas from what you love are rarer.\n\nAn idea can be copied. A workflow can't. The Second Wave, part 2.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
         "postedUrl": ""
       }
     },
     {
-      "id": "chapter-4",
-      "label": "IV",
+      "id": "chapter-3",
+      "label": "III",
       "title": "What changes: where people build, what they build, who funds it",
       "blocks": [
         {
@@ -282,14 +251,14 @@
         }
       ],
       "x": {
-        "text": "Founders can let users rate products from 1 to 5 to know whether people like them, but not why.\n\nKnowing what to care about is unique. The Second Wave, part 4.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-4",
+        "text": "Founders can let users rate products from 1 to 5 to know whether people like them, but not why.\n\nKnowing what to care about is unique. The Second Wave, part 3.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-3",
         "postedUrl": ""
       }
     },
     {
-      "id": "chapter-5",
-      "label": "V",
+      "id": "chapter-4",
+      "label": "IV",
       "title": "Who loses: the Yahoo call",
       "blocks": [
         {
@@ -321,57 +290,14 @@
         }
       ],
       "x": {
-        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe money stays central. The building doesn't have to. The Second Wave, part 5.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
+        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe money stays central. The building doesn't have to. The Second Wave, part 4.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-4",
         "postedUrl": ""
       }
     },
     {
-      "id": "chapter-6",
-      "label": "VI",
-      "title": "What to do if you're outside SF",
-      "blocks": [
-        {
-          "headline": "Today's models write one token at a time.",
-          "paragraphs": [
-            "Even the best reasoning models produce text one piece after another, each piece based on the last. That's how they were built, and a lot of their cost and slowness comes from it."
-          ]
-        },
-        {
-          "headline": "My hypothesis: models should work on meaning.",
-          "paragraphs": [
-            "Read the input in chunks. Pull out the focus, the summary and what the person is trying to do, the way people notice what's repeated and what matters. Do it across text, sound, voice and images. A chatbot built like this answers what you're focused on and your next step, not just the literal question."
-          ]
-        },
-        {
-          "headline": "There are early signs.",
-          "paragraphs": [
-            "TypeSafe's Jev, released in September 2026, returns typed decisions in one parallel pass instead of generating text, trained with a method they call Reinforcement Learning for Calibrated Decisions. Meta's Large Concept Models predict whole sentence-level ideas. The Byte Latent Transformer groups bytes into patches. Yann LeCun's JEPA predicts in a space of meaning. None of them is the whole picture yet."
-          ]
-        },
-        {
-          "headline": "The money already believes it.",
-          "paragraphs": [
-            "Jev's founder, Diogo Almeida, worked on the research behind ChatGPT at OpenAI. TypeSafe says Jev answers in 70 to 500 milliseconds, where frontier LLMs take seconds to minutes, and that on its own workflow tests it ran 194 times faster and 445 times cheaper. Those are the company's numbers, on tests its own team built, and it says so itself. In October, a16z led an $870 million Series A in TypeSafe at a $7.5 billion valuation, less than a month after its seed round. Investors are betting on decision models. Whether they beat text models on everyday work is still an open question, and an easy one for anyone to test."
-          ]
-        },
-        {
-          "headline": "Small models per area, wired in.",
-          "paragraphs": [
-            "One small model per domain, called by a big model only when needed. Jev already works this way. Compute and energy aren't problems builders can solve. Algorithms and checking are. The RLVR research I'm doing with four others points the same way: reinforcement learning only scales as far as we can check the answers.",
-            "The papers that work builds on show why. On coding tasks, a checker that made random mistakes up to 20% of the time left training within about a point of a perfect one. On arithmetic, a checker that always accepted the same kinds of wrong answers caused anything from a plateau to a collapse, and the overall error rate didn't predict which. On a real leaky test suite, held-out scores moved by only 0.2 points, yet about half of the wrong programs the reward paid for were genuine bugs. How often a checker is wrong matters less than how it's wrong."
-          ]
-        }
-      ],
-      "x": {
-        "text": "Today's models write one token at a time. My hypothesis: the next ones work on meaning.\n\nEarly signs are already here. The Second Wave, part 6.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-6",
-        "postedUrl": ""
-      }
-    },
-    {
-      "id": "chapter-7",
-      "label": "VII",
+      "id": "chapter-5",
+      "label": "V",
       "title": "Predictions with percentages",
       "blocks": [
         {
@@ -407,8 +333,8 @@
         }
       ],
       "x": {
-        "text": "Ten calls for 2027 to 2029, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 7.",
-        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-7",
+        "text": "Ten calls for 2027 to 2029, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 5.",
+        "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
         "postedUrl": ""
       }
     }
@@ -428,7 +354,7 @@
     {
       "id": "replies",
       "date": "2027-01-04",
-      "label": "Reply under 1-2 big AI-funding posts with a line from chapter I",
+      "label": "Reply under 1-2 big AI-funding posts with a line from chapter II",
       "done": false
     },
     {
@@ -458,7 +384,7 @@
     {
       "id": "cited",
       "date": "2027-01-05",
-      "label": "Send part 1 to the people it cites (tracker authors)",
+      "label": "Once part 2 is posted, send it to the people it cites (tracker authors)",
       "done": false
     },
     {
@@ -482,7 +408,7 @@
       "handle": "",
       "group": "warm",
       "chapter": "chapter-1",
-      "draft": "Launching a 7-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
+      "draft": "Launching a 5-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
       "status": "todo"
     },
     {
@@ -490,55 +416,55 @@
       "handle": "",
       "group": "warm",
       "chapter": "chapter-1",
-      "draft": "Launching a 7-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
+      "draft": "Launching a 5-part essay today on why the AI wave reaches builders outside SF late. You've followed my work, so wanted you to see it first:",
       "status": "todo"
     },
     {
       "name": "Aryan Agarwal (AI Graveyard tracker)",
       "handle": "",
       "group": "cited",
-      "chapter": "chapter-1",
-      "draft": "I cited your AI shutdown tracker in part 1 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
+      "chapter": "chapter-2",
+      "draft": "I cited your AI shutdown tracker in part 2 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
       "status": "todo"
     },
     {
       "name": "Author of the AI wrapper revenue tracker (brandbakery)",
       "handle": "",
       "group": "cited",
-      "chapter": "chapter-1",
-      "draft": "I cited your wrapper revenue tracker in part 1 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
+      "chapter": "chapter-2",
+      "draft": "I cited your wrapper revenue tracker in part 2 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
       "status": "todo"
     },
     {
       "name": "Garry Tan",
       "handle": "@garrytan",
       "group": "sf",
-      "chapter": "chapter-2",
+      "chapter": "chapter-1",
       "draft": "Your point about the W25 batch and 95% AI-generated codebases anchors part 2 of my essay on why builders outside SF survive the crash:",
-      "status": "todo"
+      "status": "skip"
     },
     {
       "name": "Diana Hu",
       "handle": "",
       "group": "sf",
-      "chapter": "chapter-3",
-      "draft": "Your Startup School episode on AI-native companies is in part 3 of my essay on what the second AI wave looks like from outside SF:",
+      "chapter": "chapter-2",
+      "draft": "Your Startup School episode on AI-native companies is in part 2 of my essay on what the second AI wave looks like from outside SF:",
       "status": "todo"
     },
     {
       "name": "Diogo Almeida (TypeSafe)",
       "handle": "",
       "group": "cited",
-      "chapter": "chapter-6",
+      "chapter": "chapter-1",
       "draft": "Jev is my main early sign in part 6 of my essay, on models that work on meaning instead of tokens. Would value your read:",
-      "status": "todo"
+      "status": "skip"
     },
     {
       "name": "Dinos Papargyriou",
       "handle": "@deepdinos",
       "group": "sf",
-      "chapter": "chapter-5",
-      "draft": "Part 5 of my essay is about the gap you're closing for Greeks in SF: outside SF, your feed is your city.",
+      "chapter": "chapter-4",
+      "draft": "Part 4 of my essay is about the gap you're closing for Greeks in SF: outside SF, your feed is your city.",
       "status": "todo"
     }
   ]
