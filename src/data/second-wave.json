@@ -334,7 +334,7 @@
         {
           "headline": "The leaders, 2028 to 2030.",
           "paragraphs": [
-            "4. By the end of 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (50%)",
+            "4. By the end of 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (80%)",
             "5. The share of companies making several million dollars a year with fewer than 10 people at least doubles from 2025 to 2028. (75%)",
             "6. Junior and general full-stack developer postings fall close to zero by 2028, and nine in ten developer jobs ask for senior experience. (55%)"
           ]
@@ -343,13 +343,13 @@
           "headline": "The frontier, 2029.",
           "paragraphs": [
             "7. A frontier lab ships a product built, as its main model, on a model that doesn't generate one token at a time. (60%)",
-            "8. The leading AI-first personal device isn't made by Apple. (50%)"
+            "8. The most used AI assistant deals with a new message or email before you've checked the notification on your phone, without you asking each time. (50%)"
           ]
         },
         {
           "headline": "The builders, 2029.",
           "paragraphs": [
-            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it. (30%)",
+            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it. (60%)",
             "10. A worldwide community for builders in every field, not just software developers, passes a million members. (25%)",
             "The number after each call is how sure I am. If I'm calibrated, about half of the 50% calls come true, so I expect to miss some. I'll post a scorecard for these every year."
           ]
