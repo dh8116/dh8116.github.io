@@ -175,32 +175,34 @@
       "title": "What I saw: six months inside the first wave, ending in a shutdown",
       "blocks": [
         {
-          "headline": "Building got cheap.",
+          "headline": "I started without a vision.",
           "paragraphs": [
-            "Agents now write most of the code. Garry Tan says a quarter of YC's Winter 2025 batch had codebases that were 95% AI-generated. Retell reached $100 million a year in revenue on a $4.6 million seed and is profitable. A product that needed a team of ten in 2023 now needs one person who knows how to direct agents. That's true for the first version. Reliability, support and the trust big customers want still take people, and that's where most small teams get stuck."
+            "I built the app for six months. In the first several weeks I had many versions built from ChatGPT, Gemini or Claude, without having a vision of what it is. It was just another companion app, only meant to be better. I was in New Zealand, not San Francisco, and I still built what everyone else was building.",
+            "Then I found I had nothing to stand out from Character.AI or ChatGPT, so I added features like multiple readings of the same message. Then I shifted the target audience. When I was scrolling, I saw people in the comments saying they lost good people or relationships because they said something wrong, or that they don't know how to say things: getting to know someone, showing they care, disagreeing. So I added a simulation, where they could rehearse it first."
           ]
         },
         {
-          "headline": "Compute is rentable.",
+          "headline": "The only people who noticed were selling something.",
           "paragraphs": [
-            "You don't need a server room. Anyone can rent a GPU by the hour. Every kernel I've written ran on a free Colab T4 or a few dollars on Modal. My fused cross-entropy kernel runs in 15.9 ms where PyTorch takes 24.0 ms, with 1.67x less memory, on that free T4. The code and the numbers are public, so you can rerun them. The hardware gap is shrinking into a know-how gap: which machine to rent, which tools to use, how to set them up, how to prompt them."
+            "Then I started posting. My videos got 0 views at the start, then 100+ each, and literally no one engaged. I launched everywhere, including Product Hunt and Hacker News, and got about 500 views in two weeks. I started to get a bunch of sales emails, but no one signed up."
           ]
         },
         {
-          "headline": "You don't need the money that's missing.",
+          "headline": "I learned from the wrong feed.",
           "paragraphs": [
-            "The crash hits companies that needed a big raise just to exist. Builders who don't need one keep going. Emergent passed $15 million a year in revenue with 15 people. That kind of revenue per person didn't exist before. The same is true at the top. Nathan Lambert, who writes Interconnects, thinks better organisation is why the top Chinese labs keep up with far fewer resources, and that the drive to work long, consistent hours is still a bottleneck on AI progress. When money is scarce, how a team is run and how hard it pushes decide more. When money narrows to a few companies, cheap building is what lets everyone else stay in."
+            "I started building in public, and found and followed many sales and posting videos on Instagram. After some weeks I realised most of them were inaccurate, not up to date, or just FOMO. Then I moved to X, but I got 30+ views per post."
           ]
         },
         {
-          "headline": "Every gap becomes an info gap.",
+          "headline": "I knew who it was for. I couldn't find them again.",
           "paragraphs": [
-            "Compute is rentable. Code is cheap. Connections are moving online. What's left is knowing what to build, how the best people build it, and who to build it with. That gap is the subject of the rest of this essay."
+            "After that I was mostly doing cold DMs, email and LinkedIn outreach, and posting. Some people replied, but there was not much feedback or interest. The people I built it for were the ones I found several months ago when scrolling. When I wanted to DM them one by one, I couldn't find them just by searching keywords.",
+            "It literally faded, without any real users or sign-ups outside a few founders I knew. They were mostly focusing on their own thing, and it wasn't designed for them."
           ]
         }
       ],
       "x": {
-        "text": "The crash takes out companies that needed a big raise to exist. Builders who don't need one keep going.\n\nWhy building cheap is the way through. The Second Wave, part 2.",
+        "text": "I built an app for six months. I launched everywhere, got a bunch of sales emails, and no one signed up.\n\nI knew who it was for. I couldn't find them again. The Second Wave, part 2.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
         "postedUrl": ""
       }
