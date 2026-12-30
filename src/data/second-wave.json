@@ -120,6 +120,22 @@
     {
       "label": "Steven Zhang on X: the copied app is open sourced",
       "url": "https://x.com/stevenzhang/status/2138074861264330821"
+    },
+    {
+      "label": "Digital Trends: ChatGPT Skydive watches your whole screen live",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/"
+    },
+    {
+      "label": "Inc.: Persona raises $10 million for an AI assistant you can wear",
+      "url": "https://www.inc.com/aaron-mok/this-19-year-old-founder-just-raised-10-million-to-build-an-ai-assistant-you-can-wear/91416946"
+    },
+    {
+      "label": "The Next Web: Friend's AI necklace comes back",
+      "url": "https://thenextweb.com/news/friend-ai-pendant-relaunch-speaker-double-price"
+    },
+    {
+      "label": "Computerworld: Microsoft delays Recall over privacy and security concerns",
+      "url": "https://www.computerworld.com/article/2147736/microsoft-delays-recall-launch-amid-privacy-and-security-concerns.html"
     }
   ],
   "chapters": [
@@ -268,38 +284,36 @@
     {
       "id": "chapter-4",
       "label": "IV",
-      "title": "Who loses: the Yahoo call",
+      "title": "Who loses: the chat box",
       "blocks": [
         {
-          "headline": "Money stays central. Building doesn't.",
+          "headline": "The chat box is the Yahoo of the first wave.",
           "paragraphs": [
-            "The second wave won't spread the money out. In 2025 the ten biggest US venture funds took 32.9% of all the capital raised, up from 13% in 2021. Only 101 first-time funds closed, the fewest since 2007, and the number of VC firms fell for the first time on record, from 3,054 to 2,984. Fewer funds, bigger funds, the same few winners. I don't expect that to change for as far ahead as anyone can see.",
-            "What changes is who builds. Solo founders started 36% of new startups on Carta in the first half of 2025, up from 24% in 2019, even though solo-led companies got only 14.7% of the money raised in priced rounds. Base44 started as one person in an apartment in Israel, with AI as the engineering team. Wix bought it for $80 million when it was six months old. Lovable reached $100 million a year in revenue in eight months from Stockholm. Its CEO was told to move to Silicon Valley and said no: \"you can build a global AI company from this country.\""
+            "Yahoo was where many people started on the internet, until they started somewhere else. Today, many people start with AI in a chat box, and ChatGPT is the biggest example. I'm not betting against OpenAI or its models. The company that built the chat box may also build what replaces it."
           ]
         },
         {
-          "headline": "SF is an accelerator, not a gate.",
+          "headline": "It only knows what you type.",
           "paragraphs": [
-            "People there work together in person. They're neighbours. They meet new people every week and hear new opinions over dinner. Investors still lean on personal connections. That speeds things up, and it doesn't move online easily. But it isn't what lets you in. You don't need it to start. You need to go looking for better information on purpose."
+            "Most chatbots have no new context and no new message themselves, unless you set a reminder before. You need to type in what changed, or what you want, to activate them. Many new personal assistants are still chatbot-led. That's how I got the same chat app as everyone else: the box was waiting for me to know what to ask."
           ]
         },
         {
-          "headline": "Outside SF, your feed is your city.",
+          "headline": "The next one collects the context itself.",
           "paragraphs": [
-            "You find people through what you see online, and most of what you find is second tier: amateurs, course sellers, advice that misleads. My own posts reach New Zealand and Australian viewers first. The beginner advice I grew up on (copy one viral hook, plug brands that don't fit, auto-post trial reels) gets accounts shadowbanned. Tier-one builders never see that advice.",
-            "The feed is fixable. Pick one account and train it on purpose: builders, researchers, investors, people who ship. AI closes the general gap, and it may soon close more of it: Scott Phoenix, talking with Justin Kan, described an AI that reads 400 sources and tells you what's going on, instead of one algorithm choosing what you see. X closes the niche gap. It takes effort most people won't spend, and that effort is the whole difference."
+            "What comes next will collect the context by itself, through the screen, camera, microphone and the data you already have, when tokens aren't expensive. It still has a long way to go. But part of the access is already there: OpenAI's Skydive can see your whole screen while you use it."
           ]
         },
         {
-          "headline": "What's missing is one place for every builder.",
+          "headline": "What's left is trust.",
           "paragraphs": [
-            "Developers already have one. More than 180 million developers build on GitHub, and 36 million joined in 2025 alone. India added over 5 million and now has the largest open source contributor base in the world. One worldwide place, open to anyone, where your work is your introduction. Most builders have nothing like it.",
-            "What they have instead is thousands of small Discords, Slacks and group chats, each talking to the same few hundred people, so a new one struggles to get anyone to join. YC founders have Bookface, and it works because it's closed. An open version needs a different filter: anyone can join, and you earn your way into the best rooms by showing your work, not by having raised money. It will never be fully open, because people keep some things secret. Building it is part of the second wave."
+            "It will have the same privacy concerns as social media, but much deeper than messages. There are already AI wristbands you talk to, and necklaces that listen to what's around you. If they want, tools like these could track you 24/7, and use it much more efficiently than in 2024, because AI has developed so much since. Back then, Microsoft's Recall only took screenshots, and it was still delayed and made opt-in after a backlash. I think the next ones will probably be opt-in too.",
+            "By the end of 2030, the most used AI product in the world won't be one where you start by typing into a chat box. If it is, I'm wrong."
           ]
         }
       ],
       "x": {
-        "text": "Outside SF, your feed is your city. Most of it is course sellers.\n\nThe money stays central. The building doesn't have to. The Second Wave, part 4.",
+        "text": "The chat box is the Yahoo of the first wave. It only knows what you type.\n\nWhat comes next collects the context itself. What's left is trust. The Second Wave, part 4.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-4",
         "postedUrl": ""
       }
@@ -318,9 +332,9 @@
           ]
         },
         {
-          "headline": "The leaders, 2028.",
+          "headline": "The leaders, 2028 to 2030.",
           "paragraphs": [
-            "4. ChatGPT is still the default for everyday conversation, but no longer leads in business use, developer use or revenue. The Yahoo of this wave. (60%)",
+            "4. By the end of 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (50%)",
             "5. The share of companies making several million dollars a year with fewer than 10 people at least doubles from 2025 to 2028. (75%)",
             "6. Junior and general full-stack developer postings fall close to zero by 2028, and nine in ten developer jobs ask for senior experience. (55%)"
           ]
@@ -342,7 +356,7 @@
         }
       ],
       "x": {
-        "text": "Ten calls for 2027 to 2029, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 5.",
+        "text": "Ten calls for 2027 to 2030, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 5.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
         "postedUrl": ""
       }
@@ -474,7 +488,7 @@
       "group": "sf",
       "chapter": "chapter-4",
       "draft": "Part 4 of my essay is about the gap you're closing for Greeks in SF: outside SF, your feed is your city.",
-      "status": "todo"
+      "status": "skip"
     }
   ]
 }
