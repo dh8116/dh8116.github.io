@@ -116,6 +116,10 @@
     {
       "label": "Cult of Mac: Claude brings free dictation to almost every Mac app",
       "url": "https://www.cultofmac.com/news/claude-brings-free-ai-powered-dictation-almost-every-mac-app"
+    },
+    {
+      "label": "Steven Zhang on X: the copied app is open sourced",
+      "url": "https://x.com/stevenzhang/status/2138074861264330821"
     }
   ],
   "chapters": [
@@ -204,7 +208,8 @@
         {
           "headline": "Then someone copies it.",
           "paragraphs": [
-            "Most copycats can't be stopped easily. It's very easy to copy an app now, from the features to the workflow and design. In December 2026, a designer posted a subscription calendar on X. It got millions of views, so they opened a waitlist for the app. Two days later, another developer announced nearly the same calendar, already on the App Store. Apple moved to take the copy down, but that was a very famous case. A founder without many followers might not even be noticed.",
+            "Most copycats can't be stopped easily. It's very easy to copy an app now, from the features to the workflow and design. In December 2026, a designer posted a subscription calendar on X. It got millions of views, so they opened a waitlist for the app. Two days later, another developer announced nearly the same calendar, already on the App Store. Apple moved to take the copy down. Then its developer open sourced it, so now anyone can use it for free.",
+            "That was a very famous case. The same week, a smaller founder posted a screenshot of another app and called it \"genuinely identical\" to theirs. A founder without many followers might not even be noticed.",
             "Big companies do it too. The same month, Claude added free dictation to almost any Mac app, which is the main thing apps like Wispr Flow sell.",
             "The first wave doesn't stop because people can't build. Everybody can build an app now. It stops because nobody can tell the apps apart."
           ]
