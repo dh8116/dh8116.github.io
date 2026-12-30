@@ -108,6 +108,14 @@
     {
       "label": "Dealroom: AI unicorns, updated December 2026 (my count by HQ city and founding year)",
       "url": "https://dealroom.co/unicorns/ai/"
+    },
+    {
+      "label": "SaaSCity: timeline of the copied subscription calendar",
+      "url": "https://saascity.io/blog/is-building-in-public-still-worth-it"
+    },
+    {
+      "label": "Cult of Mac: Claude brings free dictation to almost every Mac app",
+      "url": "https://www.cultofmac.com/news/claude-brings-free-ai-powered-dictation-almost-every-mac-app"
     }
   ],
   "chapters": [
@@ -173,41 +181,37 @@
     {
       "id": "chapter-2",
       "label": "II",
-      "title": "Why the first wave stops: same categories, same architecture",
+      "title": "Why the first wave stops",
       "blocks": [
         {
-          "headline": "Ideas from your job are the ones everyone has.",
+          "headline": "AI builds what you ask for.",
           "paragraphs": [
-            "There are millions of students, teachers and developers, and they all know their own work well. So they all see the same problem in it and build the same tool. That's why those markets are so crowded."
+            "When I started, and nearly all the way during the app, I was just asking AI what I should do. I outsourced literally everything to Claude, from building to uploading. I asked, \"Can you build an app with a chat feature?\" Then it was update the UI, fix some bugs, fix some errors. I got a chat app, because that's what I asked for. Anyone who asks for the same thing will get nearly the same app."
           ]
         },
         {
-          "headline": "Ideas from what you love are rarer.",
+          "headline": "Then it agrees with you.",
           "paragraphs": [
-            "Music, painting, photography, landscapes, customer feedback, the human side of a company. When someone who cares about one of these also knows what models can do, they build things nobody else would think of. Like small music or small writing, these ideas come from daily inspiration, not a job description. It's harder: it takes creativity and real knowledge of what AI and engineering can do. It's also what doesn't turn into slop."
+            "AI models mostly take my latest message into consideration. If I say, \"What about we do this?\", it says yes, we can do it this way. If I ask it to explore first, it only partly agrees, because some of my idea is outdated. Only recently did I build an \"infer mode\" that makes it look at what already exists, and what fits my situation, before it answers me. For most of six months, it was just agreeing with me."
           ]
         },
         {
-          "headline": "An idea can be copied. A workflow can't.",
+          "headline": "The feed teaches everyone the same thing.",
           "paragraphs": [
-            "The iPhone wasn't the first touchscreen phone. It changed how people used phones every day. If someone copies your idea, they get the feature, not your understanding of how people work. The builder who designs the whole workflow, for people who have never had it before, keeps the lead."
+            "If AI can't tell you what's worth building, you look online. What many ordinary people see is agencies, cold emails, cold calls, and people selling courses, full of hooks but not telling the really important things. If you only build an app around the course they sell, you're not going to exceed it. Better resources exist, but they don't appear in those viral videos."
           ]
         },
         {
-          "headline": "What the second wave looks like.",
+          "headline": "Then someone copies it.",
           "paragraphs": [
-            "Companies that publish their numbers and show how they use AI. Agents with access to whole processes and several roles, not a chat box, reachable from a phone or anywhere. Funding that starts with agents pitching and introducing people to each other, once they filter for real fit and talk like humans. YC partners say an AI could run their whole loop, from reading applications to demo day, by early 2027."
-          ]
-        },
-        {
-          "headline": "The platform ships your feature for free.",
-          "paragraphs": [
-            "Huxe, an AI audio app, shut down the day after Spotify shipped the same thing. Every frontier model update quietly ships what hundreds of small apps charge for: notes, summaries, voice, website builders. One public tracker logged 18 AI product shutdowns in 2026 so far, against 10 in all of 2025. Read the rows and 12 of the 18 are big companies retiring their own products. The six startups that died or pivoted sat in crowded spaces: an assistant, a coding agent, developer search, an audio app, a workflow tool, a model-comparison app. Ollie's founder said they \"couldn't keep up\" with newer rivals. It's a small, hand-checked list, but the pattern is the one this chapter describes. Of 23 well-funded AI wrapper startups, only two say they make a profit."
+            "Most copycats can't be stopped easily. It's very easy to copy an app now, from the features to the workflow and design. In December 2026, a designer posted a subscription calendar on X. It got millions of views, so they opened a waitlist for the app. Two days later, another developer announced nearly the same calendar, already on the App Store. Apple moved to take the copy down, but that was a very famous case. A founder without many followers might not even be noticed.",
+            "Big companies do it too. The same month, Claude added free dictation to almost any Mac app, which is the main thing apps like Wispr Flow sell.",
+            "The first wave doesn't stop because people can't build. Everybody can build an app now. It stops because nobody can tell the apps apart."
           ]
         }
       ],
       "x": {
-        "text": "Ideas from your job are the ones everyone has. Ideas from what you love are rarer.\n\nAn idea can be copied. A workflow can't. The Second Wave, part 2.",
+        "text": "A designer opened a waitlist for their app. Two days later, someone else had nearly the same one on the App Store.\n\nEverybody can build an app now. Nobody can tell them apart. The Second Wave, part 2.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
         "postedUrl": ""
       }
@@ -425,7 +429,7 @@
       "group": "cited",
       "chapter": "chapter-2",
       "draft": "I cited your AI shutdown tracker in part 2 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
-      "status": "todo"
+      "status": "skip"
     },
     {
       "name": "Author of the AI wrapper revenue tracker (brandbakery)",
@@ -433,7 +437,7 @@
       "group": "cited",
       "chapter": "chapter-2",
       "draft": "I cited your wrapper revenue tracker in part 2 of an essay on why the first AI wave is breaking. Thought you'd want to see how it's used:",
-      "status": "todo"
+      "status": "skip"
     },
     {
       "name": "Garry Tan",
@@ -449,7 +453,7 @@
       "group": "sf",
       "chapter": "chapter-2",
       "draft": "Your Startup School episode on AI-native companies is in part 2 of my essay on what the second AI wave looks like from outside SF:",
-      "status": "todo"
+      "status": "skip"
     },
     {
       "name": "Diogo Almeida (TypeSafe)",
