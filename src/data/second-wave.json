@@ -324,39 +324,33 @@
       "title": "Predictions with percentages",
       "blocks": [
         {
-          "headline": "The crash, 2027.",
+          "headline": "By the end of 2027.",
           "paragraphs": [
-            "1. More AI products shut down in 2027 than in 2026. Check: the public shutdown trackers. (80%)",
-            "2. At least half of today's funded AI dictation apps shut down, get sold or pivot by the end of 2027. (55%)",
-            "3. Most of today's AI edtech apps that only wrap a chatbot (flashcards, tutors, course apps) shut down, get sold or pivot by the end of 2027, and AI education gets rebuilt around doing. (75%)"
+            "1. More AI products shut down in 2027 than in 2026. (80%)",
+            "2. At least half of today's AI apps get replaced by something free in ChatGPT, Claude or Gemini, then shut down, get sold or pivot. (75%)",
+            "3. The average subscription price of new AI apps falls by at least 50% from today. (65%)"
           ]
         },
         {
-          "headline": "The leaders, 2028 to 2030.",
+          "headline": "By the end of 2028.",
           "paragraphs": [
-            "4. By the end of 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (80%)",
-            "5. The share of companies making several million dollars a year with fewer than 10 people at least doubles from 2025 to 2028. (75%)",
-            "6. Junior and general full-stack developer postings fall close to zero by 2028, and nine in ten developer jobs ask for senior experience. (55%)"
+            "4. The easy wave is over. Fewer new apps are submitted to the App Store in 2028 than in 2027, because people move on to the next wave. (80%)",
+            "5. Traditional senior job posts in fields AI is good at, like software, data, accounting, economics, planning and tutoring, fall to 30% of today's number, while pay for new kinds of jobs, like forward deployed engineer (FDE), goes up fast. (80%)",
+            "6. At least half of new $1B startups are started by one person. (70%)"
           ]
         },
         {
-          "headline": "The frontier, 2029.",
+          "headline": "By the end of 2029 and 2030.",
           "paragraphs": [
-            "7. A frontier lab ships a product built, as its main model, on a model that doesn't generate one token at a time. (60%)",
-            "8. The most used AI assistant deals with a new message or email before you've checked the notification on your phone, without you asking each time. (50%)"
-          ]
-        },
-        {
-          "headline": "The builders, 2029.",
-          "paragraphs": [
-            "9. More new billion-dollar AI companies founded in 2027 and 2028 are based outside the Bay Area than inside it. (60%)",
-            "10. A worldwide community for builders in every field, not just software developers, passes a million members. (25%)",
-            "The number after each call is how sure I am. If I'm calibrated, about half of the 50% calls come true, so I expect to miss some. I'll post a scorecard for these every year."
+            "7. By 2029, the most used AI assistant deals with a new message or email before you've checked the notification on your phone, without you asking each time. (50%)",
+            "8. By 2029, an open community for builders in every field, like Discord with karma, passes a million members. (25%)",
+            "9. By 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (80%)",
+            "The number after each call is how sure I am. I expect to miss some. I'll post a scorecard every year."
           ]
         }
       ],
       "x": {
-        "text": "Ten calls for 2027 to 2030, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 5.",
+        "text": "Nine calls for 2027 to 2030, each one checkable. I'll post a scorecard every year.\n\nThe Second Wave, part 5.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-5",
         "postedUrl": ""
       }
