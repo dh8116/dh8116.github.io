@@ -10,7 +10,7 @@ export function EssayArticle({ essay }: { essay: Essay }) {
     <article className="font-serif mx-auto max-w-3xl px-6 py-20">
       <header data-shot="cover" className="pb-12">
         <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
-          {site.name} · December 2026
+          {site.name} · January 2027
         </p>
         <h1 className="mt-4 text-5xl font-bold tracking-tight text-zinc-50 sm:text-6xl">
           {essay.title}

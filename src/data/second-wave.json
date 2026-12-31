@@ -2,96 +2,12 @@
   "published": false,
   "title": "The Second Wave",
   "subtitle": "The first AI wave is breaking. The second one can be built from anywhere.",
-  "date": "2027-01-05",
+  "date": "2027-01-12",
   "note": "These are my own views. They're built from public reporting, talks and interviews, what I've seen building products and running research from outside San Francisco, and conversations with people I know. None of it comes from inside information. Where I give a number, the source is listed below.",
   "sources": [
     {
-      "label": "Crunchbase News: global venture funding concentrated in AI, Q1 2026",
-      "url": "https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026/"
-    },
-    {
-      "label": "SiliconANGLE: PitchBook-NVCA Venture Monitor, H1 2026",
-      "url": "https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/"
-    },
-    {
-      "label": "TechCrunch: Wispr raises $280M at a $2B valuation",
-      "url": "https://techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation/"
-    },
-    {
-      "label": "AI Graveyard: AI tool and agent shutdowns since 2023",
+      "label": "AI Graveyard: AI tool and agent shutdowns (how I'll check prediction 1)",
       "url": "https://gravity.fast/data/ai-tool-shutdown-tracker/"
-    },
-    {
-      "label": "Funded AI wrapper startups: revenue and profit tracker",
-      "url": "https://www.brandbakery.tech/pulse/ai-wrapper-startups-revenue-funding-tracker"
-    },
-    {
-      "label": "Garry Tan: Personal AGI is how you stay under your own power",
-      "url": "https://www.ycrootaccess.com/p/garry-tan-own-your-intelligence"
-    },
-    {
-      "label": "YC: Building and structuring an AI-native company",
-      "url": "https://www.youtube.com/watch?v=Z3JyAqh4ixg"
-    },
-    {
-      "label": "TypeSafe: Introducing System One models and Jev",
-      "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
-    },
-    {
-      "label": "NVCA 2026 Yearbook (PitchBook data): fund concentration, first-time funds, number of VC firms",
-      "url": "https://nvca.org/wp-content/uploads/2026/04/NVCA-2026-Yearbook-4.9.26.pdf"
-    },
-    {
-      "label": "Carta, Solo Founders Report 2025",
-      "url": "https://carta.com/data/solo-founders-report"
-    },
-    {
-      "label": "TechCrunch, six-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash",
-      "url": "https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash"
-    },
-    {
-      "label": "TechCrunch, eight months in, Swedish unicorn Lovable crosses the $100M ARR milestone",
-      "url": "https://techcrunch.com/2025/07/23/eight-months-in-swedish-unicorn-lovable-crosses-the-100m-arr-milestone"
-    },
-    {
-      "label": "TechCrunch, as Lovable hits $200M ARR, its CEO credits staying in Europe",
-      "url": "https://finance.yahoo.com/news/lovable-hits-200m-arr-ceo-120950232.html"
-    },
-    {
-      "label": "GitHub, Octoverse 2025",
-      "url": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/"
-    },
-    {
-      "label": "Triton kernels: fused cross-entropy and other kernels, code and T4 benchmarks",
-      "url": "https://github.com/dh8116/triton-kernels"
-    },
-    {
-      "label": "Progress (Fifty Years): Justin Kan on the Coming Backlash Against Silicon Valley",
-      "url": "https://www.youtube.com/watch?v=Tgu09luvHHw"
-    },
-    {
-      "label": "Gravity, AI tool and agent shutdown tracker: data.csv (CC BY 4.0), counted 13 Nov 2026",
-      "url": "https://gravity.fast/data/ai-tool-shutdown-tracker/data.csv"
-    },
-    {
-      "label": "Silicon Valley Investclub: TypeSafe AI raises $870 million at a $7.5 billion valuation",
-      "url": "https://siliconvalleyinvestclub.com/2026/10/09/typesafe-ai-raises-870-million-at-a-7-5-billion-valuation/"
-    },
-    {
-      "label": "Plesner, Guzmán and Athalye, An Imperfect Verifier is Good Enough: Learning with Noisy Rewards (arXiv 2604.07666)",
-      "url": "https://arxiv.org/abs/2604.07666"
-    },
-    {
-      "label": "Egashira et al., Delay, Plateau, or Collapse: Evaluating the Impact of Systematic Verification Error on RLVR (arXiv 2605.02909)",
-      "url": "https://arxiv.org/abs/2605.02909"
-    },
-    {
-      "label": "Zhang, When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in RLVR (arXiv 2607.11022)",
-      "url": "https://arxiv.org/abs/2607.11022"
-    },
-    {
-      "label": "Nathan Lambert, Interconnects: the human factors of RSI",
-      "url": "https://www.interconnects.ai/p/rsis-human-factors"
     },
     {
       "label": "a16z, Big Ideas 2027: Part 2 (Alex Immerman, Experiencemaxxing)",
@@ -159,7 +75,7 @@
           "headline": "The second wave spreads out in two ways.",
           "paragraphs": [
             "The second wave will spread out in two ways: from the AI and startup field to experts in every other field, and from one city, San Francisco, to builders all around the world.",
-            "By the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year. If not, I'm wrong."
+            "By the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year, by my own count from Dealroom's list. If not, I'm wrong."
           ]
         }
       ]
@@ -179,7 +95,7 @@
         {
           "headline": "The only people who noticed were selling something.",
           "paragraphs": [
-            "Then I started posting. My videos got 0 views at the start, then 100+ each, and literally no one engaged. I launched everywhere, including Product Hunt and Hacker News, and got about 500 views in two weeks. I started to get a bunch of sales emails, but no one signed up."
+            "Then I started posting. My videos got 0 views at the start, then 100+ each, and literally no one engaged. I launched everywhere, including Product Hunt and Hacker News, and got about 500 views in two weeks. I started to get a bunch of sales emails, but almost no one signed up."
           ]
         },
         {
@@ -198,7 +114,7 @@
         }
       ],
       "x": {
-        "text": "I built an app for six months. I launched everywhere, got a bunch of sales emails, and no one signed up.\n\nI knew who it was for. I couldn't find them again. The Second Wave, part 1.",
+        "text": "I built an app for six months. I launched everywhere, got a bunch of sales emails, and almost no one signed up.\n\nI knew who it was for. I couldn't find them again. The Second Wave, part 1.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-1",
         "postedUrl": ""
       }
@@ -251,7 +167,7 @@
           "headline": "SF tests on itself.",
           "paragraphs": [
             "Many startups in San Francisco test their products on local communities first, who already have credentials, resources and warm introductions. They are good at adopting early and giving feedback, but relying on their response can hide real problems that people outside face.",
-            "Outbound automation is one example. Many startups provide tools to automate outreach, mostly through email and LinkedIn. When people in SF test, a high reply rate may be partly led by their credentials. People outside don't have that advantage, so their results are only content-led. I sent roughly 288 cold outbounds from New Zealand. About 9% of my 110 emails got a reply, 4.8% of my 84 LinkedIn messages, and 13.5% from the rest on social media dms. This is a small sample, and it doesn't show how an SF founder would have done. Still, the platforms these tools focus on have lower results. My understanding is that there is so much slop on them that people look for credentials and connections before checking the content.",
+            "Outbound automation is one example. Many startups provide tools to automate outreach, mostly through email and LinkedIn. When people in SF test, a high reply rate may be partly led by their credentials. People outside don't have that advantage, so their results are only content-led. I sent about 300 cold outbounds from New Zealand. About 8% of my 110 emails got a reply, 4.8% of my 84 LinkedIn messages, and 13.5% from the rest on social media dms. This is a small sample, and it doesn't show how an SF founder would have done. Still, the platforms these tools focus on have lower results. My understanding is that there is so much slop on them that people look for credentials and connections before checking the content.",
             "It is indeed much better for a product to test on small groups first, and founders everywhere carry it in local groups. The bias is worse in SF because credentials and connections in the startup industry are more concentrated there than anywhere else."
           ]
         },
@@ -276,7 +192,7 @@
           "paragraphs": [
             "By 2028, people will build, or at least start, companies anywhere in the world rather than stacking into one place. They will build more creative products in deeper categories, based on sharp and fresh contrarian truth, as Peter Thiel describes.",
             "Funding is still concentrated. The Bay Area took about 64% of US venture funding through September, because a few founders with prior experience and credentials get much more than average startups. Jeff Dean left Google after 27 years, and his new startup raised a $1.2 billion seed round within months. But starting now costs less, so people can show real results before raising capital. That will probably shift investment baselines towards product signals and expertise.",
-            "Therefore, by the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year, or I'm wrong."
+            "Therefore, by the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year by my own count from Dealroom's list, or I'm wrong."
           ]
         }
       ],
@@ -370,20 +286,20 @@
     }
   ],
   "teaser": {
-    "date": "2027-01-02",
-    "text": "I spent six months building an app from New Zealand.\n\nI launched everywhere. In two weeks I got about 500 views, a bunch of sales emails, and no one signed up.\n\nI'm shutting it down, and I wrote about what I think comes next. Out Tuesday.",
+    "date": "2027-01-09",
+    "text": "I spent six months building an app from New Zealand.\n\nI launched everywhere. In two weeks I got about 500 views, a bunch of sales emails, and almost no one signed up.\n\nI'm shutting it down, and I wrote about what I think comes next. Out Tuesday.",
     "postedUrl": ""
   },
   "checklist": [
     {
       "id": "teaser",
-      "date": "2027-01-02",
+      "date": "2027-01-09",
       "label": "Post the plain-text teaser on @RicaV42 (no images, no 'coming soon')",
       "done": false
     },
     {
       "id": "replies",
-      "date": "2027-01-04",
+      "date": "2027-01-11",
       "label": "Reply under 1-2 big AI-funding posts with a line from chapter II",
       "done": false
     },
@@ -395,31 +311,31 @@
     },
     {
       "id": "outreach",
-      "date": "2027-01-04",
+      "date": "2027-01-11",
       "label": "Run 'continue-outreach: Second Wave launch' to fill and send the outreach list",
       "done": false
     },
     {
       "id": "public",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "label": "07:00 switch the essay public, wait for 'live', check /second-wave",
       "done": false
     },
     {
       "id": "part1",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "label": "07:20 post part 1 with both images, reply with the chapter link, paste the URL",
       "done": false
     },
     {
       "id": "cited",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "label": "Once part 2 is posted, send it to the people it cites (tracker authors)",
       "done": false
     },
     {
       "id": "linkedin",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "label": "LinkedIn version of part 1, formal, no emoji",
       "done": false
     }
