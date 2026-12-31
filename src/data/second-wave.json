@@ -136,6 +136,10 @@
     {
       "label": "Computerworld: Microsoft delays Recall over privacy and security concerns",
       "url": "https://www.computerworld.com/article/2147736/microsoft-delays-recall-launch-amid-privacy-and-security-concerns.html"
+    },
+    {
+      "label": "The Registry: Bay Area captures 64.2% of US venture funding through Q3 2026",
+      "url": "https://news.theregistrysf.com/bay-area-captures-64-2-of-u-s-venture-funding-through-q3-nearly-double-its-historical-share-as-ai-capital-feeds-office-leasing/"
     }
   ],
   "chapters": [
@@ -263,7 +267,7 @@
           "headline": "You don't need to move to start.",
           "paragraphs": [
             "People good at music already have the core knowledge to build an app for it, the domain expertise. It can't be improved by just moving to another place. What has changed over time are the others. I built and launched an app from New Zealand independently. Several years ago, I would need one person for development, one for growth and one for outreach. AI helped me with all of them, and also taught me most of what I didn't know, including how to start with each part, specifically.",
-            "What I missed was not ability, but the overall strategy. Only midway did I find YC Startup School, whose videos told me to validate the idea and talk to potential customers before building, when I was already over-engineering. The advice is free online, but my feed was full of motivational clips and people larping about building with Claude. The app didn't work out in the end, and it wasn't due to a specific reason. It could have been my approach, the problem, the timeline, or lack of traction.",
+            "What I missed was not ability, but the overall strategy. Only midway did I find YC Startup School, whose videos told me to validate the idea and talk to potential customers before building, when I was already over-engineering. The advice is free online, but my feed was full of motivational clips and people larping about building with Claude. The app didn't work out in the end, and it wasn't due to one single reason. It could have been my approach, the problem, the timeline, or lack of traction.",
             "AI has made building easier for everyone, so another app without a fresh idea is just one more slop in a crowded market. One who knows music starts with knowledge not many others have, and their audience is in music communities all over the world, not just in SF."
           ]
         },
@@ -347,6 +351,14 @@
             "8. By 2029, an open community for builders in every field, like Discord with karma, passes a million members. (25%)",
             "9. By 2030, the most used AI product in the world isn't one where you start by typing into a chat box. (80%)",
             "The number after each call is how sure I am. I expect to miss some. I'll post a scorecard every year."
+          ]
+        },
+        {
+          "headline": "If you're starting now.",
+          "paragraphs": [
+            "It's good to start early, but not when you don't have a clear picture. Don't ask AI to build a whole app after watching random motivation clips about starting businesses. Know what you need to do, why, and how it could succeed. Search for it on purpose, on Google, YouTube or with AI, from idea to distribution. You won't know everything at the start, and changing direction is part of the journey, but shifting midway is much harder.",
+            "Don't depend on your feed to tell you what to prioritise now. Time is limited, and your feed is probably made up of hooks, FOMO and demands you don't need, made to get attention or sell a product instead of helping you. Curate a better one, centred around yourself and your specific journey. Better still, drop the scrolling, and use X or YouTube to get into higher communities and know better people. The exact way is different for everyone. It's never a playbook, but that's the part most valuable for you.",
+            "I think there's still a big gap between what current apps do and what the best models can do. Credentials and degrees matter less than before. Standing out is harder with so much AI slop, so people with real ideas, and the mindset to see them through, have an opportunity. You can take it from anywhere."
           ]
         }
       ],
