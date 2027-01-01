@@ -56,6 +56,10 @@
     {
       "label": "The Registry: Bay Area captures 64.2% of US venture funding through Q3 2026",
       "url": "https://news.theregistrysf.com/bay-area-captures-64-2-of-u-s-venture-funding-through-q3-nearly-double-its-historical-share-as-ai-capital-feeds-office-leasing/"
+    },
+    {
+      "label": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (November 2026)",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
     }
   ],
   "chapters": [
@@ -127,7 +131,7 @@
         {
           "headline": "AI builds what you ask for.",
           "paragraphs": [
-            "When I started, and nearly all the way during the app, I was just asking AI what I should do. I outsourced literally everything to Claude, from building to uploading. I asked, \"Can you build an app with a chat feature?\" Then it was update the UI, fix some bugs, fix some errors. I got a chat app, because that's what I asked for. Anyone who asks for the same thing will get nearly the same app."
+            "When I started, and nearly all the way during the app, I was just asking AI how to build it. I outsourced literally everything to Claude, from building to uploading. I asked, \"Can you build an app with a chat feature?\" Then it was update the UI, fix some bugs, fix some errors. I got a chat app, because that's what I asked for. Anyone who asks for the same thing will get nearly the same app."
           ]
         },
         {
@@ -148,12 +152,13 @@
             "Most copycats can't be stopped easily. It's very easy to copy an app now, from the features to the workflow and design. In December 2026, a designer posted a subscription calendar on X. It got millions of views, so they opened a waitlist for the app. Two days later, another developer announced nearly the same calendar, already on the App Store. Apple moved to take the copy down. Then its developer open sourced it, so now anyone can use it for free.",
             "That was a very famous case. The same week, a smaller founder posted a screenshot of another app and called it \"genuinely identical\" to theirs. A founder without many followers might not even be noticed.",
             "Big companies do it too. The same month, Claude added free dictation to almost any Mac app, which is the main thing apps like Wispr Flow sell.",
-            "The first wave doesn't stop because people can't build. Everybody can build an app now. It stops because nobody can tell the apps apart."
+            "But my app was the same as everyone's before anyone could copy it. I thought Character.AI and other apps weren't very useful, so I wanted to build a better one. Everyone was saying you need your own idea, so I made a list of about five, and the features were my own thoughts. It was still just another companion app.",
+            "If your idea is a better version of an app that already exists, you've copied it before you build anything. That's what ends the first wave."
           ]
         }
       ],
       "x": {
-        "text": "A designer opened a waitlist for their app. Two days later, someone else had nearly the same one on the App Store.\n\nEverybody can build an app now. Nobody can tell them apart. The Second Wave, part 2.",
+        "text": "If your idea is a better version of an app that already exists, you've copied it before you build anything.\n\nI know because I did it with my own AI companion app. The Second Wave, part 2.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
         "postedUrl": ""
       }
@@ -176,7 +181,8 @@
           "paragraphs": [
             "Many founders care about outcome numbers first (as \"outcomemaxxing\" by Alex Immerman, a16z): downloads, retention, visits and ratings. They care about user feedback too, but mostly when chasing results, so they may not realise what else they need to ask about user experience. Someone with expertise in another field can notice it.",
             "Take music as an example. In December 2026, a mashup of Mario Kart's \"Rainbow Road\" and Zedd's \"Clarity\" got about 1.9k likes on YouTube. Tools can match the key and BPM, which makes tunes fit, but it doesn't essentially make them belong together. Someone pointed out that one part (2:20 to 2:34) sounds \"a little awkward\". For me, it's because the vocal sounds a bit cut off from its original backing track, losing some of its natural tone. In the part mentioned, the melody moves higher, making the flaw more obvious, as the vocal becomes sharper while the backing stays soft. Mashups can be mechanically correct but still not good as a song. Founders can let users rate products from 1 to 5 to know whether people like them, but not why.",
-            "Features and workflows are very easy to copy, and the high density of startups in San Francisco makes that even more accessible. Knowing what to care about is unique."
+            "A computer can check the key and BPM in a second, and I think AI is best at things like that, which are quick to check. But it takes someone with experience in music to predict what listeners will hear, and whether it fits. People build that taste from experience and previous projects, so they can feel what's wrong before anyone tells them.",
+            "Features and workflows are very easy to copy, and the high density of startups in San Francisco makes that even more accessible. What lasts is real users, personal connections and their trust."
           ]
         },
         {
