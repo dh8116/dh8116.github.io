@@ -1,6 +1,6 @@
 {
   "published": false,
-  "title": "The Second Wave",
+  "title": "The Second Wave Won't Start in San Francisco",
   "subtitle": "The first AI wave is breaking. The second one can be built from anywhere.",
   "date": "2027-01-12",
   "note": "These are my own views. They're built from public reporting, talks and interviews, what I've seen building products and running research from outside San Francisco, and conversations with people I know. None of it comes from inside information. Where I give a number, the source is listed below.",
@@ -22,7 +22,7 @@
       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
     },
     {
-      "label": "Dealroom: AI unicorns, updated December 2026 (my count by HQ city and founding year)",
+      "label": "Dealroom: AI unicorns, December 2026 (my count by current HQ city: of 34 founded since 2024, 15 are based outside the Bay Area)",
       "url": "https://dealroom.co/unicorns/ai/"
     },
     {
@@ -90,7 +90,7 @@
       "title": "What I saw: six months inside the first wave, ending in a shutdown",
       "blocks": [
         {
-          "headline": "I started without a vision.",
+          "headline": "I wanted a better Character.AI.",
           "paragraphs": [
             "I built the app for six months. In the first several weeks I had many versions built from ChatGPT, Gemini or Claude, without having a vision of what it is. It was just another companion app, only meant to be better. I was in New Zealand, not San Francisco, and I still built what everyone else was building.",
             "Then I found I had nothing to stand out from Character.AI or ChatGPT, so I added features like multiple readings of the same message. Then I shifted the target audience. When I was scrolling, I saw people in the comments saying they lost good people or relationships because they said something wrong, or that they don't know how to say things: getting to know someone, showing they care, disagreeing. So I added a simulation, where they could rehearse it first."
@@ -147,18 +147,19 @@
           ]
         },
         {
-          "headline": "Then someone copies it.",
+          "headline": "I copied it before anyone copied me.",
           "paragraphs": [
             "Most copycats can't be stopped easily. It's very easy to copy an app now, from the features to the workflow and design. In December 2026, a designer posted a subscription calendar on X. It got millions of views, so they opened a waitlist for the app. Two days later, another developer announced nearly the same calendar, already on the App Store. Apple moved to take the copy down. Then its developer open sourced it, so now anyone can use it for free.",
             "That was a very famous case. The same week, a smaller founder posted a screenshot of another app and called it \"genuinely identical\" to theirs. A founder without many followers might not even be noticed.",
             "Big companies do it too. The same month, Claude added free dictation to almost any Mac app, which is the main thing apps like Wispr Flow sell.",
             "But my app was the same as everyone's before anyone could copy it. I thought Character.AI and other apps weren't very useful, so I wanted to build a better one. Everyone was saying you need your own idea, so I made a list of about five, and the features were my own thoughts. It was still just another companion app.",
-            "If your idea is a better version of an app that already exists, you've copied it before you build anything. That's what ends the first wave."
+            "When people come up with an idea, they picture the outcome first: what it will do, and how it's better than existing ones. They often have no idea how the inside works. Before AI, that's why they couldn't build it. Now they outsource the whole thing to AI, which mostly uses existing methods, so they end up with a thin wrapper. I pictured a better Character.AI, but my app's performance was locked by ChatGPT's.",
+            "If you only know what's better on the outside, you've copied it before you build anything. That's what ends the first wave."
           ]
         }
       ],
       "x": {
-        "text": "If your idea is a better version of an app that already exists, you've copied it before you build anything.\n\nI know because I did it with my own AI companion app. The Second Wave, part 2.",
+        "text": "If you only know what's better on the outside, you've copied it before you build anything.\n\nI know because I did it with my own AI companion app. The Second Wave, part 2.",
         "reply": "Full chapter: https://dh8116.github.io/second-wave#chapter-2",
         "postedUrl": ""
       }
@@ -166,7 +167,7 @@
     {
       "id": "chapter-3",
       "label": "III",
-      "title": "What changes: where people build, what they build, who funds it",
+      "title": "What changes: where people build, and what they build",
       "blocks": [
         {
           "headline": "SF tests on itself.",
@@ -186,7 +187,7 @@
           ]
         },
         {
-          "headline": "You don't need to move to start.",
+          "headline": "I didn't need to move. I needed better advice.",
           "paragraphs": [
             "People good at music already have the core knowledge to build an app for it, the domain expertise. It can't be improved by just moving to another place. What has changed over time are the others. I built and launched an app from New Zealand independently. Several years ago, I would need one person for development, one for growth and one for outreach. AI helped me with all of them, and also taught me most of what I didn't know, including how to start with each part, specifically.",
             "What I missed was not ability, but the overall strategy. Only midway did I find YC Startup School, whose videos told me to validate the idea and talk to potential customers before building, when I was already over-engineering. The advice is free online, but my feed was full of motivational clips and people larping about building with Claude. The app didn't work out in the end, and it wasn't due to one single reason. It could have been my approach, the problem, the timeline, or lack of traction.",
@@ -194,9 +195,9 @@
           ]
         },
         {
-          "headline": "By 2028.",
+          "headline": "60% by 2028.",
           "paragraphs": [
-            "By 2028, people will build, or at least start, companies anywhere in the world rather than stacking into one place. They will build more creative products in deeper categories, based on sharp and fresh contrarian truth, as Peter Thiel describes.",
+            "By 2028, people will build, or at least start, companies anywhere in the world rather than stacking into one place. They will build more creative products in deeper categories, based on sharp and fresh insight.",
             "Funding is still concentrated. The Bay Area took about 64% of US venture funding through September, because a few founders with prior experience and credentials get much more than average startups. Jeff Dean left Google after 27 years, and his new startup raised a $1.2 billion seed round within months. But starting now costs less, so people can show real results before raising capital. That will probably shift investment baselines towards product signals and expertise.",
             "Therefore, by the end of 2028, at least 60% of AI startups under three years old that are worth $1B or more will be based outside the Bay Area, up from 44% this year by my own count from Dealroom's list, or I'm wrong."
           ]
@@ -234,7 +235,7 @@
         {
           "headline": "What's left is trust.",
           "paragraphs": [
-            "It will have the same privacy concerns as social media, but much deeper than messages. There are already AI wristbands you talk to, and necklaces that listen to what's around you. If they want, tools like these could track you 24/7, and use it much more efficiently than in 2024, because AI has developed so much since. Back then, Microsoft's Recall only took screenshots, and it was still delayed and made opt-in after a backlash. I think the next ones will probably be opt-in too.",
+            "Chatbots already carry privacy issues, because people type personal things into them. Many new assistants and wearables, like AI wristbands and necklaces, still work like a chatbot, but they could track you 24/7 if they want. So you take a bigger privacy risk, and you still have to ask. In 2024, Microsoft's Recall only took screenshots, and it was still made opt-in after a backlash. I think the next ones will probably be opt-in too.",
             "By the end of 2030, the most used AI product in the world won't be one where you start by typing into a chat box. If it is, I'm wrong."
           ]
         }
@@ -262,7 +263,7 @@
           "headline": "By the end of 2028.",
           "paragraphs": [
             "4. The easy wave is over. Fewer new apps are submitted to the App Store in 2028 than in 2027, because people move on to the next wave. (80%)",
-            "5. Traditional senior job posts in fields AI is good at, like software, data, accounting, economics, planning and tutoring, fall to 30% of today's number, while pay for new kinds of jobs, like forward deployed engineer (FDE), goes up fast. (80%)",
+            "5. Traditional senior job posts in fields AI is good at, like software, data, accounting, economics, planning and tutoring, fall to 30% of today's number, while new kinds of jobs, like forward deployed engineer (FDE), get paid more than them. Both have to happen for me to be right. (80%)",
             "6. At least half of new $1B startups are started by one person. (70%)"
           ]
         },
@@ -278,9 +279,7 @@
         {
           "headline": "If you're starting now.",
           "paragraphs": [
-            "It's good to start early, but not when you don't have a clear picture. Don't ask AI to build a whole app after watching random motivation clips about starting businesses. Know what you need to do, why, and how it could succeed. Search for it on purpose, on Google, YouTube or with AI, from idea to distribution. You won't know everything at the start, and changing direction is part of the journey, but shifting midway is much harder.",
-            "Don't depend on your feed to tell you what to prioritise now. Time is limited, and your feed is probably made up of hooks, FOMO and demands you don't need, made to get attention or sell a product instead of helping you. Curate a better one, centred around yourself and your specific journey. Better still, drop the scrolling, and use X or YouTube to get into higher communities and know better people. The exact way is different for everyone. It's never a playbook, but that's the part most valuable for you.",
-            "I think there's still a big gap between what current apps do and what the best models can do. Credentials and degrees matter less than before. Standing out is harder with so much AI slop, so people with real ideas, and the mindset to see them through, have an opportunity. You can take it from anywhere."
+            "Don't ask AI to build a whole app after watching random motivation clips. Know what you need to do, why, and how it could succeed, and don't depend on your feed to tell you. The exact way is different for everyone. It's never a playbook, but you can find it from anywhere."
           ]
         }
       ],
